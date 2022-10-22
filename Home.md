@@ -23,75 +23,167 @@ Für jeden zu überwachenden Wert, dies kann z.B. eine Temperatur, eine Spannung
 Ein Beispiel:
 Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, dann soll Alarm 1 aktiv werden. Für das Relais 1 wurde eingestellt, dass es schaltet, wenn Alarm 1 aktiv wird um einen Lüfter zu aktivieren. Gleichzeitig kann ich aber auch einstellen, dass bei Alarm 1 der Wechselrichter seinen Ladestrom reduziert, da er für die hohe Wärmebelastung verantwortlich ist.
 
-# Dashboard 
+#Web UI
+## Allgemeine Informationen zur Bedienung
+**Speichern der Einstellungen**
+Die geänderten Einstellungen können mit dem „S"-Button, der in jeder Zeile der Einstellungen ist, gespeichert werden.
+Zu beachten ist, dass auch nur die Einstellung in der jeweiligen Zeile des „S"-Button gespeichert wird.
+
+## Dashboard
 Nach dem Aufrufen der Webseite (über die IP oder bsc.info) kommt als Startseite das Dashboard mit ein paar grundlegenden Informationen.
 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/01_main.png?raw=true)
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/01_main.png?raw=true)<br><br>
 
-Kacheln:
-* System: Solange auf der Kachel „running“ steht, laufen die einzelnen Tasks fehlerfrei. Sollte ein interner Task seine vorgegebene maximale Zykluszeit überschreiten kommt hier ein Fehler mit der zugehörigen Tasknummer.
-* MQTT: Gibt an, ob eine Verbindung zu dem MQTT Broker besteht
-* Free Heap: Zeigt den freien Heap und den jemals niedrigsten freien Heap seit Systemstart an
-* Alarme: Status der Alarme; 0=kein Alarm, 1=Alarm
-* Einstellungen: Hier geht es zu den Einstellungen
+| Kachel  | Beschreibung |
+| ------------- | ------------- |
+| System  | Solange auf der Kachel „running" steht, laufen die einzelnen Tasks fehlerfrei. <br>Sollte ein interner Task seine vorgegebene maximale Zykluszeit überschreiten <br>kommt hier ein Fehler mit der zugehörigen Tasknummer.  |
+| MQTT  | Gibt an, ob eine Verbindung zu dem MQTT Broker besteht  |
+| Free Heap  | Zeigt den freien Heap und den jemals niedrigsten freien Heap seit Systemstart an  |
+| Alarme  | Status der Alarme; 0=kein Alarm, 1=Alarm  |
+| Einstellungen  | Hier geht es zu den Einstellungen  |
 
-# Konfiguration
+## Einstellungen
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/02_settings.png?raw=true)
 
-**Speichern der Einstellungen**
-Die geänderten Einstellungen können mit dem „S“-Button, der in jeder Zeile der Einstellungen ist, gespeichert werden. Zu beachten ist, dass auch nur die Einstellung in der jeweiligen Zeile des „S“-Button gespeichert wird.
-
-## System 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/03_settings_system.png?raw=true)
+## System
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/03_settings_system.png?raw=true)<br>
 
 Sobald MQTT aktiviert ist und die zugehörige IP-Adresse und der Port eingestellt ist, sendet der BSC zyklisch die Daten an den MQTT-Broker.
 
-## Schnittstellen 
+## Schnittstellen
+In den Schnittstellen Einstellungen wird erst einmal nur eingestellt was an welcher Schnittstelle angeschlossen ist.
+Hier wird **nicht** eingestellt was z.B. mit den Daten von einem BMS oder Balancer passieren soll, oder wann der Relais-Ausgang 
+schalten soll. Dies wird dann bei den Einstellungen zu den Alarmregeln oder dem Wechselrichter gemacht.
+
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/04_settings_interfaces.png?raw=true)
 
 ### Schnittstellen - Digitalausgänge
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/05_settings_interfaces_do.png?raw=true)
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/05_settings_interfaces_do.png?raw=true)<br>
+Hier können die grundlegenden Einstellungen zu den Digitalausgängen vorgenommen werden.
+* **Auslösung bei**
+<br>Hier wird angegeben bei welchem kommenden Alarm das Relais schalten soll
+* **Auslöseverhalten**
+  * Permanent: Das Relais bleibt angezogen, solange der Alarm ansteht
+  * Impuls: Das Relais schaltet für eine Dauer von x ms. Die Impulsdauer wird unter "Impulsdauer" eingestellt.
+* **Impulsdauer**
+<br>Hier wird die Impulsdauer eingestellt, wenn bei dem Auslöseverhalten "Impuls" eingestellt wurde.
+* **Verzögerung**
+<br>Gibt an um wie viel Sekunden das Schalten des Relais bei einem kommenden Alarm verzögert werden soll.
+
+Die Logik mit den Alarmen zieht sich durch das gesamte System. Es gibt Alarm-Geber, z.B. die Digitaleingänge<br>und es gibt Alarm-Nehmer, z.B. die Digitalausgänge.
 
 ### Schnittstellen - Digitaleingänge
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/06_settings_interfaces_di.png?raw=true)
-
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/06_settings_interfaces_di.png?raw=true)<br>
+Hier können die grundlegenden Einstellungen zu den Digitaleingängen vorgenommen werden.
+* **Eingang invertieren**
+<br>Hier kann der Eingang invertiert werden
+* **Weiterleiten an**
+<br>Hier kann der Alarm eingestellt werden, auf den der Eingang geht. <br>Wenn der Eingang High wird, dann wird der hier eingestellte Alarm aktiv.<br>Ist der Eingang invertiert, dann wird bei einem Low am Eingang der Alarm aktiv.
+ 
 ### Schnittstellen - Serial
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/07_settings_interfaces_serial.png?raw=true)
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/07_settings_interfaces_serial.png?raw=true)<br>
+Hier wird erst einmal nur eingestellt, was an welchem Serialen Port angeschlossen ist.<br>
+Die Daten stehen dem System jetzt intern zur Verfügung und es kann z.B. bei den Alarmregeln darauf zugegriffen werden.<br>
+
+Unterstütze Hardware:
+* JBD BMS (IN)
+
+Das (IN) gibt an, dass er sich um einen Eingang handelt, d.h. der Controller holt sich die Daten vom angeschlossenen Device.
 
 ### Schnittstellen - Onewire
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/08_settings_interfaces_ow.png?raw=true)
-
-Der BSC scannt, sobald diese Konfigurationsseite aufgerufen ist, zyklisch den Bus nach ow-Devices und zeigt diese am  unteren Ende der Seite an. Die Fett dargestellten Devices sind neue Devices, die noch nicht im BSC gespeichert sind.
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/08_settings_interfaces_ow.png?raw=true)<br>
+Hier werden die Adressen der Onewire Temperatursensoren festgelegt.<br>
+Der Controller scannt, sobald diese Onewire- Konfigurationsseite aufgerufen ist, zyklisch den Bus nach Onewire-Devices <br>
+und zeigt diese am  unteren Ende der Seite an. Die Fett dargestellten Devices sind neue Devices, die noch nicht <br>
+in der Onewire-Konfigurationsseite gespeichert sind. Dadurch lassen sich neu angeschlossene Sensoren leichter identifizieren.<br>
 
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/09_settings_interfaces_ow2.png?raw=true)
 
 ### Schnittstellen – Onewire II
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/10_settings_interfaces_ow3.png?raw=true)
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/10_settings_interfaces_ow3.png?raw=true)<br>
+Hier kann ein Offset zu den jeweiligen Onewire-Temperatursensoren eingestellt werden.
 
 ### Schnittstellen - Bluetooth
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/11_settings_interfaces_bt.png?raw=true)
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/11_settings_interfaces_bt.png?raw=true)<br>
+Hier können bis zu 5 Bluetooth Devices festgelegt werden, von denen der Controller Daten holt.<br>
+Dazu muss der Device-Typ und die MAC-Adresse eingestellt werden.<br>
 
-Der BSC scannt, sobald diese Konfigurationsseite aufgerufen ist, zyklisch nach neuen BT-Devices und zeigt die letzten 5 am unteren Ende der Seite an.
+Der Controller scannt, sobald diese Konfigurationsseite aufgerufen ist, zyklisch nach neuen BT-Devices <br>
+und zeigt die letzten 5 gefundenen am unteren Ende der Seite an.<br>
+
+Unterstützte Hardware:
+* NEEY Balancer 4A
 
 ## Alarmregeln 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/12_settings_alarmrules.png?raw=true)
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/13_settings_alarmrules_bms.png?raw=true)
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/14_settings_alarmrules_temp.png?raw=true)
+In den Alarmregeln kann jetzt eingestellt werden, welche Daten von welchen Devices überwacht werden sollen.<br>
 
+**Allgemeine Informationen**<br>
+BMS 0 bis 4 sind die fünf Bluetooth-Devices.<br>
+BMS 5 bis 7 sind die drei Serielle-Devices.<br>
+Die Zählung bleibt immer gleich, egal ob alle Devices belegt sind.<br>
+<br>
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/12_settings_alarmrules.png?raw=true)
+
+### Alarmregeln - BMS
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/13_settings_alarmrules_bms.png?raw=true)<br>
+Hier können die Daten von den Bluetooth und Serial BMS/Balancer überwacht werden. Folgende Überwachungsfunktionen sind vorhanden:<br>
+
+| Überwachungsfunktion | Option | Beschreibung |
+| :------------ | :------------ | :------------ |
+| **Keine Daten vom BMS** |  |  |
+|  | Alarm keine Daten | Aktivieren/Deaktivieren der Überwachungsfunktion |
+|  | Aktion bei Alarm | Gibt an welcher Alarm ausgelöst werden soll |
+|  | Alarm keine Daten | Wenn x Sekunden keine Daten kommen, dann wird Alarm ausgelöst  |
+| **Spannungsüberwachung Zelle Min/Max** |  |  |
+|  | Spg.-Überwachung | Aktivieren/Deaktivieren der Überwachungsfunktion |
+|  | Aktion bei Alarm | Gibt an welcher Alarm ausgelöst werden soll |
+|  | Anzahl Zellen Monitoring | Anzahl der Zellen die Überwacht werden sollen.<br>Es wird immer bei der ersten Zelle begonnen. |
+|  | Zellspannung Min | Überwachungs-Untergrenze |
+|  | Zellspannung Max | Überwachungs-Obergrenze |
+| **Spannungsüberwachung Gesamt Min/Max** |  |  |
+|  | Aktion bei Alarm | Gibt an welcher Alarm ausgelöst werden soll |
+|  | Spannung Min | Überwachungs-Untergrenze |
+|  | Spannung Max | Überwachungs-Obergrenze |
+
+### Alarmregeln - Temperatur
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/14_settings_alarmrules_temp.png?raw=true)<br>
+Hier können die Einstellungen für die Temperaturüberwachung der Onewire Temperatursensoren vorgenommen werden.<br>
+
+| Option | Beschreibung |
+| :------------ | :------------ |
+| Sensornummer von<br>Sensornummer bis  | Hier kann der Bereich (von/bis) der Onewire-Sensoren eingegeben werden, die Überwacht werden sollen.<br>Die Sensornummern beziehen sich auf die Nummern der Onewire-Sensoren.  |
+| Überwachung | Hier kann eine Überwachungsfunktion eingestellt werden.<br>Je nach Überwachungsfunktion haben die Felder Wert 1+2 eine andere Funktion |
+| Referenzsensor <br>Wert 1<br>Wert 2 | Spezifische Funktion, je nach eingestellter Überwachung |
+| Auslösung | Gibt an welcher Alarm ausgelöst werden soll.<br>Foraussetzung ist, dass eine Überwachungsfunktion ausgewählt wurde |
+<br>
+**Überwachungsfunktionen:**
+* **nicht belegt**
+Die Überwachung ist deaktiviert
+
+* **Maximalwert-Überschreitung**
+Es wird überwacht ob einer der Sensoren den maximal erlaubten Temperaturwert überschreitet.<br>
+Die maximale erlaubte Temperatur wird mit dem "Wert 1" festgelegt.
+ * Referenzsensor: -
+ *  Wert 1: Maximal erlaubte Temperatur
+ *  Wert 2: -
+
+* **Maximalwert-Überschreitung (Referenz)**
+Es wird überwacht ob einer der Sensoren den maximal erlaubten Temperaturwert überschreitet.<br>
+Die maximale erlaubte Temperatur gibt der unter "Referenzsensor" festgelegte Sensor vor.
+ * Referenzsensor:  Sensornummer des Onewire-Temperatursensors
+ *  Wert 1: Maximal erlaubte Temperaturdifferenz
+ *  Wert 2: -
+
+* **Differenzwert-Überwachung**
+Es wird die maximale Temperaturabweichung der Sensoren untereinander überwacht. <br>
+Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der Alarm ausgelöst.
+ * Referenzsensor: -
+ *  Wert 1: Maximal erlaubte Temperaturdifferenz
+ *  Wert 2: -
 
 ## Wechselrichter 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/15_settings_inverter.png?raw=true)
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/15_settings_inverter.png?raw=true)<br>
 
 
 ## Update 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/16_settings_update.png?raw=true)
-
-
-
-
-
-
-
-
-
-
+![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/16_settings_update.png?raw=true)<br>
