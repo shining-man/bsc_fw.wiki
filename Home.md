@@ -23,7 +23,7 @@ Für jeden zu überwachenden Wert, dies kann z.B. eine Temperatur, eine Spannung
 Ein Beispiel:
 Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, dann soll Alarm 1 aktiv werden. Für das Relais 1 wurde eingestellt, dass es schaltet, wenn Alarm 1 aktiv wird um einen Lüfter zu aktivieren. Gleichzeitig kann ich aber auch einstellen, dass bei Alarm 1 der Wechselrichter seinen Ladestrom reduziert, da er für die hohe Wärmebelastung verantwortlich ist.
 
-#Web UI
+# Web UI
 ## Allgemeine Informationen zur Bedienung
 **Speichern der Einstellungen**
 Die geänderten Einstellungen können mit dem „S"-Button, der in jeder Zeile der Einstellungen ist, gespeichert werden.
@@ -119,7 +119,7 @@ In den Alarmregeln kann jetzt eingestellt werden, welche Daten von welchen Devic
 
 **Allgemeine Informationen**<br>
 BMS 0 bis 4 sind die fünf Bluetooth-Devices.<br>
-BMS 5 bis 7 sind die drei Serielle-Devices.<br>
+BMS 5 bis 7 sind die drei Seriellen-Devices.<br>
 Die Zählung bleibt immer gleich, egal ob alle Devices belegt sind.<br>
 <br>
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/12_settings_alarmrules.png?raw=true)
