@@ -86,6 +86,12 @@ Hier können die grundlegenden Einstellungen zu den Digitaleingängen vorgenomme
 Hier wird erst einmal nur eingestellt, was an welchem Serialen Port angeschlossen ist.<br>
 Die Daten stehen dem System jetzt intern zur Verfügung und es kann z.B. bei den Alarmregeln darauf zugegriffen werden.<br>
 
+Zuordnung (Software => Hardware):
+* Serial 0 => U1
+* Serial 1 => U2
+* Serial 2 => U3
+
+
 Unterstütze Hardware:
 * JBD BMS (IN)
 
@@ -156,7 +162,7 @@ Hier können die Einstellungen für die Temperaturüberwachung der Onewire Tempe
 | Überwachung | Hier kann eine Überwachungsfunktion eingestellt werden.<br>Je nach Überwachungsfunktion haben die Felder Wert 1+2 eine andere Funktion |
 | Referenzsensor <br>Wert 1<br>Wert 2 | Spezifische Funktion, je nach eingestellter Überwachung |
 | Auslösung | Gibt an welcher Alarm ausgelöst werden soll.<br>Foraussetzung ist, dass eine Überwachungsfunktion ausgewählt wurde |
-<br>
+
 **Überwachungsfunktionen:**
 * **nicht belegt**
 Die Überwachung ist deaktiviert
@@ -164,23 +170,23 @@ Die Überwachung ist deaktiviert
 * **Maximalwert-Überschreitung**
 Es wird überwacht ob einer der Sensoren den maximal erlaubten Temperaturwert überschreitet.<br>
 Die maximale erlaubte Temperatur wird mit dem "Wert 1" festgelegt.
- * Referenzsensor: -
- *  Wert 1: Maximal erlaubte Temperatur
- *  Wert 2: -
+  * Referenzsensor: -
+  *  Wert 1: Maximal erlaubte Temperatur
+  *  Wert 2: -
 
 * **Maximalwert-Überschreitung (Referenz)**
 Es wird überwacht ob einer der Sensoren den maximal erlaubten Temperaturwert überschreitet.<br>
 Die maximale erlaubte Temperatur gibt der unter "Referenzsensor" festgelegte Sensor vor.
- * Referenzsensor:  Sensornummer des Onewire-Temperatursensors
- *  Wert 1: Maximal erlaubte Temperaturdifferenz
- *  Wert 2: -
+  * Referenzsensor:  Sensornummer des Onewire-Temperatursensors
+  *  Wert 1: Maximal erlaubte Temperaturdifferenz
+  *  Wert 2: -
 
 * **Differenzwert-Überwachung**
 Es wird die maximale Temperaturabweichung der Sensoren untereinander überwacht. <br>
 Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der Alarm ausgelöst.
- * Referenzsensor: -
- *  Wert 1: Maximal erlaubte Temperaturdifferenz
- *  Wert 2: -
+  * Referenzsensor: -
+  *  Wert 1: Maximal erlaubte Temperaturdifferenz
+  *  Wert 2: -
 
 ## Wechselrichter 
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/15_settings_inverter.png?raw=true)<br>
