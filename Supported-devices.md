@@ -10,14 +10,21 @@
 | JK-B2A20S20P | V11.XW | 11.25H |
 | JK-B2A24S20P | V10.XW | V10.09 |
 
+##  Seplos
+| Typ | HW-Version | SW-Version |
+| ------------ | ------------ | ------------ |
+| Seplos       | 10E | 16.4 |
+
 # Bluetooth Devices
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
-| NEEY Balancer 4A | ? | ? |
+| NEEY Balancer 4A | 2.8.0 | 1.2.1 |
+| NEEY Balancer 4A | 2.8.0 | 1.2.3 |
 
 # Wechselrichter (CAN)
 | BMS | Bemerkung |
 | ------------ | ------------ |
+| DEYE |  |
 | Solis RHI 5G |  |
 | Solis S5-EH1P |  |
-| Victron | not tested |
+| Victron |  |
