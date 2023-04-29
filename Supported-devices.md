@@ -24,7 +24,7 @@
 # Wechselrichter (CAN)
 | BMS | Bemerkung |
 | ------------ | ------------ |
-| DEYE |  |
+| Deye SUN-12K-SG04LP3-EU |  |
 | Solis RHI 5G |  |
 | Solis S5-EH1P |  |
 | Victron |  |
