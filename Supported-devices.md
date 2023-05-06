@@ -13,6 +13,7 @@
 ##  Seplos
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
+| Seplos       | 10C |  |
 | Seplos       | 10E | 16.4 |
 
 # Bluetooth Devices
