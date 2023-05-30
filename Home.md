@@ -9,6 +9,8 @@ Zum Testen kann aber auch ein ESP32-Dev-Kit (z.B. ein NodeMCU mit einem ESP-WROO
 * Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden. Bei der BSC-Hardware muss hierzu auf der dreipoligen Stiftleiste J2 (links oben auf dem Board; mit "Prog" beschriftet) ein USB-Seriell Konverter angeschlossen werden. Bei den ESP32-Dev-Boards ist meistens direkt ein USB-Port vorhanden. Spätere Updates können über die Weboberfläche gemacht werden.
 * Vor dem Flashen der Firmware muss das Board in den Download-Modus versetzt werden. Hierzu die Spannungsversorgung trennnen, dem Jumper J4 stecken und die Spannungsversorgung wieder einschalten. Nach erfolgreichem Flashen muss der Jumper J4 wieder entfernt werden, damit das Board normal anläuft.
 * Wenn PCB Version >= V2.3: Der Jumper J6 darf während des Flashens nicht gesteckt werden, muss aber anschließend wieder gesteckt werden.
+
+## Flashen mit dem Download Tool (only Windows)
 * Die Software zum Flashen (Flash Download Tools) kann von der Hersteller-Webseite des ESP32 bezogen werden.<br>
 Link: https://www.espressif.com/en/support/download/other-tools
   * Die Einstellungen in dem Download-Tool wie in den folgenden Screenshot zu sehen vornehmen:<br>
@@ -16,7 +18,11 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/ESP32_DOWNLOAD_TOOL_02.png?raw=true)
   * Den Upload-Vorgang mit einem Klick auf "Start" starten
 
-* Nach dem Flashen stellt der BSC einen Accesspoint mit dem Namen BSC zur Verfügung.
+## Flashen mit dem esptool (Linux, Windows)
+`esptool.py  --port /dev/ttyUSB0 --chip auto write_flash -ff 80m -fm dio 0x01000 bootloader.bin 0x08000 partitions.bin  0x0e000 boot_app0.bin 0x10000 firmware.bin`
+
+## Verbinden mit dem BSC
+* Nach dem Flashen der Firmware stellt der BSC einen Accesspoint mit dem Namen BSC zur Verfügung.
 * Nach dem Verbinden mit dem Accesspoint ist der BSC unter der IP-Adresse 192.168.4.1 oder bsc.info erreichbar und kann konfiguriert werden.
 
 # Funktionsprinzip der Überwachungsfunktionen
