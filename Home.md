@@ -121,6 +121,7 @@ Hier kann ein Offset zu den jeweiligen Onewire-Temperatursensoren eingestellt we
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/11_settings_interfaces_bt.png?raw=true)<br>
 Hier können bis zu 5 Bluetooth Devices festgelegt werden, von denen der Controller Daten holt.<br>
 Dazu muss der Device-Typ und die MAC-Adresse eingestellt werden.<br>
+Die MAC-Adresse muss in Kleinbuchstaben hinterlegt werden.<br>
 
 Der Controller scannt, sobald diese Konfigurationsseite aufgerufen ist, zyklisch nach neuen BT-Devices <br>
 und zeigt die letzten 5 gefundenen am unteren Ende der Seite an.<br>
