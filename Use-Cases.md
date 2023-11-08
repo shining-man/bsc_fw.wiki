@@ -22,3 +22,21 @@ Kurzfassung:
 
 Troubleshooting:<br>
 Wenn keine Verbindung zum MQTT-Broker zustande kommt, dann hilft es in den Einstellungen mit „Reboot“ den Controller neu zu starten.
+
+# Seplos BMS (Anschlussmöglichkeiten)
+
+Der BSC unterstützt sowohl den Anschluss eines einzigen Seplos Gerätes als auch die Seplos Daisy-Chain, in der mehrere Systeme parallel geschaltet werden können. Dabei wird nur ein serieller Anschluss am BSC verbraucht. 
+
+Bedingungen / Tipps:
+* In der Seplos Software ist die automatische Adressierung deaktiviert (Upload Parameter -> auf der rechten Seite ganz nach unten)
+* Bei Verwendung einer Daisy-Chain sind die DIP Switch auf RS485 Konfiguration zu schalten
+* Bei Verwendung einer Daisy-Chain muss serial2 am BSC verwendet werden.
+  * Hierzu den RJ45 Port oder die PINs X2-7, X2-8 und X2-9 benutzen
+* J6 am BSC stecken (brücken)
+* Jedes Seplos Pack erhält eine fortlaufende Nummer beginnend mit serial2(Pack1), serial3(Pack2) und so weiter.
+
+Nachfolgend werden die Anschlussmöglichkeiten grafisch dargestellt:
+
+![BSC-Seplos-Single-Config](https://github.com/shining-man/bsc_fw/assets/28876168/b2f719eb-5827-44ff-917c-3366956a5262)
+
+![BSC-Seplos-Multi-Config](https://github.com/shining-man/bsc_fw/assets/28876168/10e42f84-4c3d-47b4-b7b1-71515bf6e921)
