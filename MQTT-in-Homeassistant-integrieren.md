@@ -10,9 +10,9 @@ in der configuration.yaml
 
 
 
-dann im config verzeichniss ein unterverzeichniss mqtts erstellen
+Dann im config Verzeichnis ein Unterverzeichnis mqtts erstellen.
 
-das mqtts verzeichniss sieht bei mir so aus: 
+Das mqtts Verzeichniss sieht bei mir so aus: 
 
 
 ![grafik](https://github.com/shining-man/bsc_fw/assets/35333262/23cb4f79-14d4-471c-9add-150e599788b1)
@@ -24,13 +24,13 @@ das mqtts verzeichniss sieht bei mir so aus:
 
 
 
-jede der yaml Dateien wird eingelesen 
+Jede der yaml Dateien wird eingelesen 
 Hatte man vorher eine mqtt.yaml in dem config Verzeichnis und hat das per include eingelesen,
 muss der Eintrag "sensor:" weg !
 In den yaml Dateien darf kein „sensor:“  mehr stehen
-Die restlichen zeilen müssen um eine stelle nach links gerückt werden.
+Die restlichen Zeilen müssen um eine stelle nach links gerückt werden.
 
-anfang meiner bsc-inverter.yaml 
+meine bsc-inverter.yaml 
 
 
 
