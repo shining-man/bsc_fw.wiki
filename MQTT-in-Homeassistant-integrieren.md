@@ -25,8 +25,9 @@ Das mqtts Verzeichniss sieht bei mir so aus:
 
 
 Jede der yaml Dateien wird eingelesen 
-Hatte man vorher eine mqtt.yaml in dem config Verzeichnis und hat das per include eingelesen,
-muss der Eintrag "sensor:" weg !
+Hatte man vorher eine mqtt.yaml in dem config Verzeichnis und hat das per include eingelesen, 
+und will diese Datei weiter verwenden. Kann man die mqtt.yaml einfach in das Verzeichnis mqtts
+kopieren.Der Eintrag "sensor:" weg !
 In den yaml Dateien darf kein „sensor:“  mehr stehen
 Die restlichen Zeilen müssen um eine stelle nach links gerückt werden.
 
