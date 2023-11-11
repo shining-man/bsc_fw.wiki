@@ -24,9 +24,11 @@ das mqtts verzeichniss sieht bei mir so aus:
 
 
 
-jede der yaml dateien wird eingelesen 
-in den yaml dateien darf kein „sensor:“  mehr stehen
-und die zeilen müssen um eine stelle nach links gerückt werden.
+jede der yaml Dateien wird eingelesen 
+Hatte man vorher eine mqtt.yaml in dem config Verzeichnis und hat das per include eingelesen,
+muss der Eintrag "sensor:" weg !
+In den yaml Dateien darf kein „sensor:“  mehr stehen
+Die restlichen zeilen müssen um eine stelle nach links gerückt werden.
 
 anfang meiner bsc-inverter.yaml 
 
