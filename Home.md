@@ -1,7 +1,8 @@
 # Hardware Voraussetzung 
 Um alle Funktionen nutzen zu können ist die zum BSC zugehörige Hardware erforderlich:<br>
-Link zur BSC Hardware: https://github.com/shining-man/bsc_hw <br>
-[Stromlaufplan](https://github.com/shining-man/bsc_hw/blob/main/circuit.pdf?raw=true "Stromlaufplan")
+Links:<br>
+* [BSC Hardware](https://github.com/shining-man/bsc_hw)<br>
+* [Stromlaufplan](https://github.com/shining-man/bsc_hw/blob/main/circuit.pdf?raw=true "Stromlaufplan")
 
 Zum Testen kann aber auch ein ESP32-Dev-Kit (z.B. ein NodeMCU mit einem ESP-WROOM-32) genutzt werden.
 
