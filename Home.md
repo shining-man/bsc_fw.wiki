@@ -10,8 +10,11 @@ Zu finden über folgenden Link:
 https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph
 
 ## Stromversorgung
-* Der Betrieb der BSC-Hardware 2.4 ist in der Auslieferung für 5V ausgelegt
-* Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).
+* Der Betrieb der BSC-Hardware 2.4 ist in der Auslieferung für 5V ausgelegt<br>
+Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).
+* Die Spannungsversorgung kann redundant erfolgen.<br>
+Hierzu gibt es zwei separate Eingänge.<br>
+Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte diese 0,1V/0,2V höher eingestellt werden.
 
 ### Lötjumper trennen
 Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
