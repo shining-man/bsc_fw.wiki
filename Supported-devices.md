@@ -29,3 +29,13 @@
 | Solis RHI 5G |  |
 | Solis S5-EH1P |  |
 | Victron |  |
+| Growatt SPF5000ES |  |
+## Growatt SPF5000ES
+
+Anbindung erfolgt über CAN-Bus.<br>
+Protokolleinstellung am Inverter über Prg 005: "LI".<br>
+Dann bestätigen und im darauf folgenden PRG 36: "L52" definieren.<br>
+
+Nun sollte der SOC usw. abrufbar sein.
+
+![Growarr merge](https://github.com/shining-man/bsc_fw/assets/35748555/a7c893e3-5a5a-4356-957a-5c6bb4d5a2b1)
