@@ -5,10 +5,9 @@ Link zur BSC Hardware: https://github.com/shining-man/bsc_hw <br>
 
 Zum Testen kann aber auch ein ESP32-Dev-Kit (z.B. ein NodeMCU mit einem ESP-WROOM-32) genutzt werden.
 
-# Inbetriebnahme
-* Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden. Bei der BSC-Hardware muss hierzu auf der dreipoligen Stiftleiste J2 (links oben auf dem Board; mit "Prog" beschriftet) ein USB-Seriell Konverter angeschlossen werden. Bei den ESP32-Dev-Boards ist meistens direkt ein USB-Port vorhanden. Spätere Updates können über die Weboberfläche gemacht werden.
-* Vor dem Flashen der Firmware muss das Board in den Download-Modus versetzt werden. Hierzu die Spannungsversorgung trennnen, dem Jumper J4 stecken und die Spannungsversorgung wieder einschalten. Nach erfolgreichem Flashen muss der Jumper J4 wieder entfernt werden, damit das Board normal anläuft.
-* Wenn PCB Version >= V2.3: Der Jumper J6 darf während des Flashens nicht gesteckt werden, muss aber anschließend wieder gesteckt werden.
+## Techtalk über mögliche Anschlussmöglichkeiten
+Zu finden über folgenden Link:
+https://youtu.be/zwu_jJifkF4?si=EdFSo-5LQFGp3G-Y
 
 ## Stromversorgung
 * Der Betrieb der BSC-Hardware 2.4 ist in der Auslieferung für 5V ausgelegt
@@ -36,6 +35,9 @@ Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen n
 ![dc-dc-wandler](https://github.com/shining-man/bsc_fw/assets/28876168/d739e27c-02e6-4883-984e-d27cd2ce8513)
 
 # Flashen des ESP32-Modus
+* Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden. Bei der BSC-Hardware muss hierzu auf der dreipoligen Stiftleiste J2 (links oben auf dem Board; mit "Prog" beschriftet) ein USB-Seriell Konverter angeschlossen werden. Bei den ESP32-Dev-Boards ist meistens direkt ein USB-Port vorhanden. Spätere Updates können über die Weboberfläche gemacht werden.
+* Vor dem Flashen der Firmware muss das Board in den Download-Modus versetzt werden. Hierzu die Spannungsversorgung trennnen, dem Jumper J4 stecken und die Spannungsversorgung wieder einschalten. Nach erfolgreichem Flashen muss der Jumper J4 wieder entfernt werden, damit das Board normal anläuft.
+* Wenn PCB Version >= V2.3: Der Jumper J6 darf während des Flashens nicht gesteckt werden, muss aber anschließend wieder gesteckt werden.
 
 ## Nutzen des Hersteller-Download-Tools (only Windows)
 * Die Software zum Flashen (Flash Download Tools) kann von der Hersteller-Webseite des ESP32 bezogen werden.<br>
@@ -224,7 +226,6 @@ Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der
 
 ## Wechselrichter 
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/15_settings_inverter.png?raw=true)<br>
-
 
 ## Update 
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/16_settings_update.png?raw=true)<br>
