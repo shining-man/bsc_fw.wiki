@@ -14,6 +14,31 @@ Dieses muss händisch erstellt werden.
 Nun müssen die .yaml Dateien an dieser Stelle abgelegt werden.
 HomeAssistant wird jede der Dateien beim Boot einlesen und auswerten.
 
+## Beispielkonfigurationen
+Folgend findet Ihr Beispielkonfigurationen für verschiedene Hardware:
+* BSC intern
+* BMS
+* Inverter
+* Neey-Balancer
+
+Die Dateien müssen zur Integration statt ".txt" in ".yaml" umbenannt werden.
+Leider unterstützt Github .yaml nicht.
+
+Innerhalb der Dateien gibt es pro Sensorwert eine UniqueID welche von jedem definiert werden muss.
+
+Generieren kann man diese beispielsweise mit der "Version 1" auf https://www.uuidgenerator.net/ .
+
+### Dateien
+
+[BSC-Internal.txt](https://github.com/shining-man/bsc_fw/files/13328109/BSC-Internal.txt)
+
+[BSC-BMS1_serial2.txt](https://github.com/shining-man/bsc_fw/files/13328103/BSC-BMS1_serial2.txt)
+
+[BSC-Inverter.txt](https://github.com/shining-man/bsc_fw/files/13328110/BSC-Inverter.txt)
+
+[BSC-Neey1_BLE.txt](https://github.com/shining-man/bsc_fw/files/13328111/BSC-Neey1_BLE.txt)
+
+
 ## Vorhandene MQTT-Konfiguration in neuem Verzeichnis integrieren
 Wenn im Vorhinein eine dedizierte mqtt.yaml im Config-Hauptverzeichnis verwendet wurde, kann diese einfach in das soeben erzeugte Verzeichnis kopiert und genutzt werden.
 
@@ -22,18 +47,3 @@ Hierbei ist zu beachten, dass in den ausgegliederten Konfigurationsdateien der B
 Weiterhin müssen die Definitionen nun eine Tabulatorstelle nach links gerückt werden.
 
 ![grafik](https://github.com/shining-man/bsc_fw/assets/35333262/803e6bcd-530c-4248-ab16-d7d4a0bed276)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
