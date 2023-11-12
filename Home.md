@@ -39,6 +39,7 @@ Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen n
 
 # Flashen des ESP32-Modus
 * Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden.<br>
+Die aktuellen Releases findet man [hier](https://github.com/shining-man/bsc_fw/releases).<br>
 Bei der BSC-Hardware muss hierzu auf der dreipoligen Stiftleiste J2 (links oben auf dem Board; mit "Prog" beschriftet) ein USB-Seriell Konverter mit **3,3V-Pegel** angeschlossen werden.<br>
 Ein 5V-Konverter kann den Controller schädigen.<br>
 
