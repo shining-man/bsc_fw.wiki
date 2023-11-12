@@ -38,7 +38,11 @@ Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen n
 ![dc-dc-wandler](https://github.com/shining-man/bsc_fw/assets/28876168/d739e27c-02e6-4883-984e-d27cd2ce8513)
 
 # Flashen des ESP32-Modus
-* Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden. Bei der BSC-Hardware muss hierzu auf der dreipoligen Stiftleiste J2 (links oben auf dem Board; mit "Prog" beschriftet) ein USB-Seriell Konverter angeschlossen werden. Bei den ESP32-Dev-Boards ist meistens direkt ein USB-Port vorhanden. Spätere Updates können über die Weboberfläche gemacht werden.
+* Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden.<br>
+Bei der BSC-Hardware muss hierzu auf der dreipoligen Stiftleiste J2 (links oben auf dem Board; mit "Prog" beschriftet) ein USB-Seriell Konverter mit **3,3V-Pegel** angeschlossen werden.<br>
+Ein 5V-Konverter kann den Controller schädigen.<br>
+
+Bei den ESP32-Dev-Boards ist meistens direkt ein USB-Port vorhanden. Spätere Updates können über die Weboberfläche gemacht werden.
 * Vor dem Flashen der Firmware muss das Board in den Download-Modus versetzt werden. Hierzu die Spannungsversorgung trennnen, dem Jumper J4 stecken und die Spannungsversorgung wieder einschalten. Nach erfolgreichem Flashen muss der Jumper J4 wieder entfernt werden, damit das Board normal anläuft.
 * Wenn PCB Version >= V2.3: Der Jumper J6 darf während des Flashens nicht gesteckt werden, muss aber anschließend wieder gesteckt werden.
 
