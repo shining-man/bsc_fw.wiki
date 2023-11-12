@@ -7,7 +7,7 @@ Zum Testen kann aber auch ein ESP32-Dev-Kit (z.B. ein NodeMCU mit einem ESP-WROO
 
 ## Techtalk über mögliche Anschlussmöglichkeiten
 Zu finden über folgenden Link:
-https://youtu.be/zwu_jJifkF4?si=EdFSo-5LQFGp3G-Y
+https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph
 
 ## Stromversorgung
 * Der Betrieb der BSC-Hardware 2.4 ist in der Auslieferung für 5V ausgelegt
