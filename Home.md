@@ -6,8 +6,7 @@ Link zur BSC Hardware: https://github.com/shining-man/bsc_hw <br>
 Zum Testen kann aber auch ein ESP32-Dev-Kit (z.B. ein NodeMCU mit einem ESP-WROOM-32) genutzt werden.
 
 ## Techtalk über mögliche Anschlussmöglichkeiten
-Zu finden über folgenden Link:
-https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph
+Zu finden über folgenden [Link](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph).
 
 ## Stromversorgung
 * Der Betrieb der BSC-Hardware 2.4 ist in der Auslieferung für 5V ausgelegt<br>
