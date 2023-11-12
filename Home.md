@@ -10,24 +10,34 @@ Zum Testen kann aber auch ein ESP32-Dev-Kit (z.B. ein NodeMCU mit einem ESP-WROO
 * Vor dem Flashen der Firmware muss das Board in den Download-Modus versetzt werden. Hierzu die Spannungsversorgung trennnen, dem Jumper J4 stecken und die Spannungsversorgung wieder einschalten. Nach erfolgreichem Flashen muss der Jumper J4 wieder entfernt werden, damit das Board normal anläuft.
 * Wenn PCB Version >= V2.3: Der Jumper J6 darf während des Flashens nicht gesteckt werden, muss aber anschließend wieder gesteckt werden.
 
-# Stromversorgung
-* Der Betrieb der BSC-Hardware 2.4 ist für 5V ausgelegt
-* Wenn mehr als 5V als Spannungsversorgung gewünscht ist, sind folgende Bedingungen zu erfüllen:
-  * JP28[Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss getrennt werden (es ist eine feine Brücke vorhanden)
+## Stromversorgung
+* Der Betrieb der BSC-Hardware 2.4 ist in der Auslieferung für 5V ausgelegt
+* Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).
+
+### Lötjumper trennen
+Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
+Dies geschieht am Besten mit einem "Dremel", der nur an der Oberfläche die Kupferschicht entfernt.<br>
+Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen natürlich nicht verletzt werden.
+![loetjumper](https://github.com/shining-man/bsc_fw/assets/35748555/1f0440d4-860c-4d35-8ceb-fcb451247c42)
+
+
+### Folgende Bedingungen sind zu erfüllen
+  * JP28[Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss getrennt werden
   * JP29 [Relais-Spannungsversorgung]
-    * beim Einsatz von 5V Relais keine Änderung an diesem Jumper notwendig
-    * beim Einsatz von 12V Relais die Verbindung 2-1 aufzutrennen (es ist eine feine Brücke vorhanden)
+    * beim Einsatz von 5V Relais ist keine Änderung an diesem Jumper notwendig
+    * beim Einsatz von 12V Relais die Verbindung 2-1 trennen und 1-2 mit dem Lötkolben überbrücken
   * U19 ist mit einem DC-DC Wandler zu bestücken 
-    * bei 12V Eingangsspannung kann z.B. LMO78_05-1.0 verwendet werden
+    * bis 27V Eingangsspannung kann z.B. LMO78_05-1.0 verwendet werden. 
 	* ansonsten ist ein passender DC-DC Wandler abhängig von der Eingangsspannung zu verwenden
-	* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers
+	* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers. Auf Polarität achten!
     * Wenn 5V Relais verwendet werden, bitte beachten, dass diese durch den U19 mitversorgt werden, daher >1A DC-DC Wandler verwenden
     * Hier ein Beispiel der U19 Bestückung
 
 ![dc-dc-wandler](https://github.com/shining-man/bsc_fw/assets/28876168/d739e27c-02e6-4883-984e-d27cd2ce8513)
 
+# Flashen des ESP32-Modus
 
-## Flashen mit dem Download Tool (only Windows)
+## Nutzen des Hersteller-Download-Tools (only Windows)
 * Die Software zum Flashen (Flash Download Tools) kann von der Hersteller-Webseite des ESP32 bezogen werden.<br>
 Link: https://www.espressif.com/en/support/download/other-tools
   * Die Einstellungen in dem Download-Tool wie in den folgenden Screenshot zu sehen vornehmen:<br>
