@@ -1,6 +1,5 @@
-Um die Übersichtlichkeit der configuration.yaml zu wahren, können getrennte MQTT-Config-Dateien genutzt werden.
-
-Sinnvoll ist es z.B. pro angebundener Hardware eine Datei zu generieren.
+Um die Übersichtlichkeit der configuration.yaml zu wahren, können getrennte MQTT-Config-Dateien genutzt werden.<br>
+Sinnvoll ist es z.B. pro angebundener Hardware eine Datei zu generieren.<br>
 
 Folgende Programmzeile ist in der "config/configuration.yaml" zu hinterlegen:
 
@@ -22,10 +21,9 @@ Folgend findet Ihr Beispielkonfigurationen für verschiedene Hardware:
 * Neey-Balancer
 
 Die Dateien müssen zur Integration statt ".txt" in ".yaml" umbenannt werden.
-Leider unterstützt Github .yaml nicht.
+Leider unterstützt Github .yaml nicht.<br>
 
-Innerhalb der Dateien gibt es pro Sensorwert eine UniqueID welche von jedem definiert werden muss.
-
+Innerhalb der Dateien gibt es pro Sensorwert eine UniqueID welche von jedem definiert werden muss.<br>
 Generieren kann man diese beispielsweise mit der "Version 1" auf https://www.uuidgenerator.net/ .
 
 ### Dateien
@@ -40,10 +38,8 @@ Generieren kann man diese beispielsweise mit der "Version 1" auf https://www.uui
 
 
 ## Vorhandene MQTT-Konfiguration in neuem Verzeichnis integrieren
-Wenn im Vorhinein eine dedizierte mqtt.yaml im Config-Hauptverzeichnis verwendet wurde, kann diese einfach in das soeben erzeugte Verzeichnis kopiert und genutzt werden.
-
-Hierbei ist zu beachten, dass in den ausgegliederten Konfigurationsdateien der Befehl "sensor:" nicht mehr vorhanden sein darf.
-
-Weiterhin müssen die Definitionen nun eine Tabulatorstelle nach links gerückt werden.
+Wenn im Vorhinein eine dedizierte mqtt.yaml im Config-Hauptverzeichnis verwendet wurde, kann diese einfach in das soeben erzeugte Verzeichnis kopiert und genutzt werden.<br>
+Hierbei ist zu beachten, dass in den ausgegliederten Konfigurationsdateien der Befehl "sensor:" nicht mehr vorhanden sein darf.<br>
+Weiterhin müssen die Definitionen nun eine Tabulatorstelle nach links gerückt werden.<br>
 
 ![grafik](https://github.com/shining-man/bsc_fw/assets/35333262/803e6bcd-530c-4248-ab16-d7d4a0bed276)
