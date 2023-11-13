@@ -27,7 +27,7 @@ Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen n
   * JP28[Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss getrennt werden
   * JP29 [Relais-Spannungsversorgung]
     * beim Einsatz von 5V Relais ist keine Änderung an diesem Jumper notwendig
-    * beim Einsatz von 12V Relais die Verbindung 2-1 trennen und 3-2 mit dem Lötkolben überbrücken
+    * beim Einsatz von 12V Relais die Verbindung 2-1 trennen und 3-2 mit dem Lötkolben überbrücken<br>
       Hinweis: Beim BSC V2.3 ist die Beschriftung der Jumper von JP29 falsch! Aufgedruckt ist 1 links, aber 1 ist auf der rechten Seite.
   * U19 ist mit einem DC-DC Wandler zu bestücken 
     * bis 27V Eingangsspannung kann z.B. LMO78_05-1.0 verwendet werden. 
