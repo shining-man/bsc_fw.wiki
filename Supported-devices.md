@@ -35,7 +35,7 @@
 
 Anbindung erfolgt über CAN-Bus.<br>
 Als CAN-Protokoll im BSC muss das Pylontech-Protokoll definiert werden (Deye...).<br>
-Das Flag "Send extendet data" muss aktiviert werden.<br>
+Die Checkbox "Send extendet data" muss nicht aktiviert werden.<br>
 
 Protokolleinstellung am Inverter über Prg 005: "LI".<br>
 Dann bestätigen und im darauf folgenden PRG 36: "L52" definieren.<br>
