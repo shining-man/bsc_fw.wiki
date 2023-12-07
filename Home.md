@@ -16,13 +16,6 @@ Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern 
 Hierzu gibt es zwei separate Eingänge.<br>
 Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte diese 0,1V/0,2V höher eingestellt werden.
 
-### Wie trennt man Lötjumper
-Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
-Dies geschieht am Besten mit einem "Dremel", der nur an der Oberfläche die Kupferschicht entfernt.<br>
-Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen natürlich nicht verletzt werden.
-![loetjumper](https://github.com/shining-man/bsc_fw/assets/35748555/1f0440d4-860c-4d35-8ceb-fcb451247c42)
-
-
 ### Folgende Bedingungen sind zu erfüllen
   * JP28[Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss für höhere Versorgungsspannungen größer 5V getrennt werden
   * JP29 [Relais-Spannungsversorgung]
@@ -34,9 +27,14 @@ Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen n
 	* ansonsten ist ein passender DC-DC Wandler abhängig von der Eingangsspannung zu verwenden
 	* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers. Auf Polarität achten!
     * Wenn 5V Relais verwendet werden, bitte beachten, dass diese durch den Spannungsregler U19 mitversorgt werden, daher >1A DC-DC Wandler verwenden
-    * Hier ein Beispiel der U19 Bestückung
-
+    * Hier ein Beispiel der U19 Bestückung:<br>
 ![dc-dc-wandler](https://github.com/shining-man/bsc_fw/assets/28876168/d739e27c-02e6-4883-984e-d27cd2ce8513)
+
+### Wie trennt man Lötjumper
+Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
+Dies geschieht am Besten mit einem "Dremel", der nur an der Oberfläche die Kupferschicht entfernt.<br>
+Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen natürlich nicht verletzt werden.
+![loetjumper](https://github.com/shining-man/bsc_fw/assets/35748555/1f0440d4-860c-4d35-8ceb-fcb451247c42)
 
 # Flashen des ESP32-Modus
 * Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden.<br>
