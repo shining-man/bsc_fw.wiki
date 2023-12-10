@@ -231,8 +231,11 @@ Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der
   *  Wert 1: Maximal erlaubte Temperaturdifferenz
   *  Wert 2: -
 
-## Wechselrichter 
+## Inverter
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/15_settings_inverter.png?raw=true)<br>
+
+In dieser Sektion können Sie neben der Definierung des angeschlossenen Inverters, das Lade- und Entladehandling definieren.<br>
+Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" eingestellten Werte angewendet.
 
 ## Update 
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/16_settings_update.png?raw=true)<br>
