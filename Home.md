@@ -62,10 +62,10 @@ Link: https://www.espressif.com/en/support/download/other-tools
 * Nach dem Verbinden mit dem Accesspoint ist der BSC unter der IP-Adresse 192.168.4.1 oder bsc.info erreichbar und kann konfiguriert werden.
 
 # Funktionsprinzip der Überwachungsfunktionen
-Für jeden zu überwachenden Wert, dies kann z.B. eine Temperatur, eine Spannung, ... sein, kann ein Alarm eingestellt werden, der im Gefahrenfall aktiv wird. Dieser Alarm löst erst einmal keine weitere Aktion aus. Es kann jetzt aber wiederum eingestellt werden, dass das Relais x schalten soll, wenn Alarm x aktiv wird, oder dass der Wechselrichter seinen Ladestrom auf 0 A einstellen soll, wenn Alarm x aktiv wird. Durch diese Logik lässt sich eine flexible Kombination von Alam-Gebern und Alarm-Nehmern zu. Maximal stehen 10 interne Alarme zur Verfügung.
+Für jeden zu überwachenden Wert, dies kann z.B. eine Temperatur, eine Spannung, ... sein, kann ein Trigger eingestellt werden, der im Gefahrenfall aktiv wird. Dieser Trigger löst erst einmal keine weitere Aktion aus. Es kann jetzt aber wiederum eingestellt werden, dass das Relais x schalten soll, wenn Trigger x aktiv wird, oder dass der Wechselrichter seinen Ladestrom auf 0 A einstellen soll, wenn Trigger x aktiv wird. Durch diese Logik lässt sich eine flexible Kombination von Trigger-Gebern und Trigger-Nehmern zu. Maximal stehen 10 interne Trigger zur Verfügung.
 
 Ein Beispiel:
-Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, dann soll Alarm 1 aktiv werden. Für das Relais 1 wurde eingestellt, dass es schaltet, wenn Alarm 1 aktiv wird um einen Lüfter zu aktivieren. Gleichzeitig kann ich aber auch einstellen, dass bei Alarm 1 der Wechselrichter seinen Ladestrom reduziert, da er für die hohe Wärmebelastung verantwortlich ist.
+Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, dann soll Trigger 1 aktiv werden. Für das Relais 1 wurde eingestellt, dass es schaltet, wenn Trigger 1 aktiv wird um einen Lüfter zu aktivieren. Gleichzeitig kann ich aber auch einstellen, dass bei Trigger 1 der Wechselrichter seinen Ladestrom reduziert, da er für die hohe Wärmebelastung verantwortlich ist.
 
 # Web UI
 ## Allgemeine Informationen zur Bedienung
@@ -83,7 +83,7 @@ Nach dem Aufrufen der Webseite (über die IP oder bsc.info) kommt als Startseite
 | System  | Solange auf der Kachel „running" steht, laufen die einzelnen Tasks fehlerfrei. <br>Sollte ein interner Task seine vorgegebene maximale Zykluszeit überschreiten <br>kommt hier ein Fehler mit der zugehörigen Tasknummer.  |
 | MQTT  | Gibt an, ob eine Verbindung zu dem MQTT Broker besteht  |
 | Free Heap  | Zeigt den freien Heap und den jemals niedrigsten freien Heap seit Systemstart an  |
-| Alarme  | Status der Alarme; 0=kein Alarm, 1=Alarm  |
+| Trigger | Status der Trigger; 0=kein Trigger, 1=Trigger |
 | Einstellungen  | Hier geht es zu den Einstellungen  |
 
 ## Einstellungen
@@ -105,16 +105,16 @@ schalten soll. Dies wird dann bei den Einstellungen zu den Alarmregeln oder dem 
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/05_settings_interfaces_do.png?raw=true)<br>
 Hier können die grundlegenden Einstellungen zu den Digitalausgängen vorgenommen werden.
 * **Auslösung bei**
-<br>Hier wird angegeben bei welchem kommenden Alarm das Relais schalten soll
+<br>Hier wird angegeben bei welchem kommenden Trigger das Relais schalten soll
 * **Auslöseverhalten**
-  * Permanent: Das Relais bleibt angezogen, solange der Alarm ansteht
+  * Permanent: Das Relais bleibt angezogen, solange der Trigger ansteht
   * Impuls: Das Relais schaltet für eine Dauer von x ms. Die Impulsdauer wird unter "Impulsdauer" eingestellt.
 * **Impulsdauer**
 <br>Hier wird die Impulsdauer eingestellt, wenn bei dem Auslöseverhalten "Impuls" eingestellt wurde.
 * **Verzögerung**
-<br>Gibt an um wie viel Sekunden das Schalten des Relais bei einem kommenden Alarm verzögert werden soll.
+<br>Gibt an um wie viel Sekunden das Schalten des Relais bei einem kommenden Trigger verzögert werden soll.
 
-Die Logik mit den Alarmen zieht sich durch das gesamte System. Es gibt Alarm-Geber, z.B. die Digitaleingänge<br>und es gibt Alarm-Nehmer, z.B. die Digitalausgänge.
+Die Logik mit den Triggern zieht sich durch das gesamte System. Es gibt Trigger-Geber, z.B. die Digitaleingänge<br>und es gibt Trigger-Nehmer, z.B. die Digitalausgänge.
 
 ### Schnittstellen - Digitaleingänge
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/06_settings_interfaces_di.png?raw=true)<br>
@@ -122,7 +122,7 @@ Hier können die grundlegenden Einstellungen zu den Digitaleingängen vorgenomme
 * **Eingang invertieren**
 <br>Hier kann der Eingang invertiert werden
 * **Weiterleiten an**
-<br>Hier kann der Alarm eingestellt werden, auf den der Eingang geht. <br>Wenn der Eingang High wird, dann wird der hier eingestellte Alarm aktiv.<br>Ist der Eingang invertiert, dann wird bei einem Low am Eingang der Alarm aktiv.
+<br>Hier kann der Trigger eingestellt werden, auf den der Eingang geht. <br>Wenn der Eingang High wird, dann wird der hier eingestellte Trigger aktiv.<br>Ist der Eingang invertiert, dann wird bei einem Low am Eingang der Trigger aktiv.
  
 ### Schnittstellen - Serial
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/07_settings_interfaces_serial.png?raw=true)<br>
@@ -181,17 +181,17 @@ Hier können die Daten von den Bluetooth und Serial BMS/Balancer überwacht werd
 | Überwachungsfunktion | Option | Beschreibung |
 | :------------ | :------------ | :------------ |
 | **Keine Daten vom BMS** |  |  |
-|  | Alarm keine Daten | Aktivieren/Deaktivieren der Überwachungsfunktion |
-|  | Aktion bei Alarm | Gibt an welcher Alarm ausgelöst werden soll |
-|  | Alarm keine Daten | Wenn x Sekunden keine Daten kommen, dann wird Alarm ausgelöst  |
+|  | Trigger keine Daten | Aktivieren/Deaktivieren der Überwachungsfunktion |
+|  | Aktion bei Trigger | Gibt an welcher Trigger ausgelöst werden soll |
+|  | Trigger keine Daten | Wenn x Sekunden keine Daten kommen, dann wird Trigger ausgelöst  |
 | **Spannungsüberwachung Zelle Min/Max** |  |  |
 |  | Spg.-Überwachung | Aktivieren/Deaktivieren der Überwachungsfunktion |
-|  | Aktion bei Alarm | Gibt an welcher Alarm ausgelöst werden soll |
+|  | Aktion bei Trigger | Gibt an welcher Trigger ausgelöst werden soll |
 |  | Anzahl Zellen Monitoring | Anzahl der Zellen die Überwacht werden sollen.<br>Es wird immer bei der ersten Zelle begonnen. |
 |  | Zellspannung Min | Überwachungs-Untergrenze |
 |  | Zellspannung Max | Überwachungs-Obergrenze |
 | **Spannungsüberwachung Gesamt Min/Max** |  |  |
-|  | Aktion bei Alarm | Gibt an welcher Alarm ausgelöst werden soll |
+|  | Aktion bei Trigger | Gibt an welcher Trigger ausgelöst werden soll |
 |  | Spannung Min | Überwachungs-Untergrenze |
 |  | Spannung Max | Überwachungs-Obergrenze |
 
@@ -204,7 +204,7 @@ Hier können die Einstellungen für die Temperaturüberwachung der Onewire Tempe
 | Sensornummer von<br>Sensornummer bis  | Hier kann der Bereich (von/bis) der Onewire-Sensoren eingegeben werden, die Überwacht werden sollen.<br>Die Sensornummern beziehen sich auf die Nummern der Onewire-Sensoren.  |
 | Überwachung | Hier kann eine Überwachungsfunktion eingestellt werden.<br>Je nach Überwachungsfunktion haben die Felder Wert 1+2 eine andere Funktion |
 | Referenzsensor <br>Wert 1<br>Wert 2 | Spezifische Funktion, je nach eingestellter Überwachung |
-| Auslösung | Gibt an welcher Alarm ausgelöst werden soll.<br>Foraussetzung ist, dass eine Überwachungsfunktion ausgewählt wurde |
+| Auslösung | Gibt an welcher Trigger ausgelöst werden soll.<br>Foraussetzung ist, dass eine Überwachungsfunktion ausgewählt wurde |
 
 **Überwachungsfunktionen:**
 * **nicht belegt**
@@ -226,7 +226,7 @@ Die maximale erlaubte Temperatur gibt der unter "Referenzsensor" festgelegte Sen
 
 * **Differenzwert-Überwachung**
 Es wird die maximale Temperaturabweichung der Sensoren untereinander überwacht. <br>
-Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der Alarm ausgelöst.
+Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der Trigger ausgelöst.
   * Referenzsensor: -
   *  Wert 1: Maximal erlaubte Temperaturdifferenz
   *  Wert 2: -
