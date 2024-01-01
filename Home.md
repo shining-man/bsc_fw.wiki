@@ -28,13 +28,13 @@ Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte d
 	* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers. Auf Polarität achten!
     * Wenn 5V Relais verwendet werden, bitte beachten, dass diese durch den Spannungsregler U19 mitversorgt werden, daher >1A DC-DC Wandler verwenden
     * Hier ein Beispiel der U19 Bestückung:<br>
-![dc-dc-wandler](https://github.com/shining-man/bsc_fw/assets/28876168/d739e27c-02e6-4883-984e-d27cd2ce8513)
+_<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ddfbbd90-d21a-4aec-afb4-b1d45bc185b6" width="600">
 
 ### Wie trennt man Lötjumper
 Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
 Dies geschieht am Besten mit einem "Dremel", der nur an der Oberfläche die Kupferschicht entfernt.<br>
-Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen natürlich nicht verletzt werden.
-![loetjumper](https://github.com/shining-man/bsc_fw/assets/35748555/1f0440d4-860c-4d35-8ceb-fcb451247c42)
+Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen natürlich nicht verletzt werden.<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/1f0440d4-860c-4d35-8ceb-fcb451247c42" width="600">
 
 # Flashen des ESP32-Modus
 * Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden.<br>
@@ -74,36 +74,37 @@ Die geänderten Einstellungen können mit dem „S"-Button, der in jeder Zeile d
 Zu beachten ist, dass auch nur die Einstellung in der jeweiligen Zeile des „S"-Button gespeichert wird.
 
 ## Dashboard
-Nach dem Aufrufen der Webseite (über die IP oder bsc.info) kommt als Startseite das Dashboard mit ein paar grundlegenden Informationen.
+Nach dem Aufrufen der Webseite (über die IP oder bsc.info) kommt als Startseite das Dashboard mit ein paar grundlegenden Informationen.<br>
+Über das seitliche Menü kann man zu den jeweiligen Funktionen navigieren.<br>
+Folgend sieht man das erweiterte Menü des BSC, das als "Unterstützer" erreichbar ist.
 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/01_main.png?raw=true)<br><br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/3317b6be-4851-4805-8773-6b4946cb0428" width="950"><br><br>
 
 | Kachel  | Beschreibung |
 | ------------- | ------------- |
 | System  | Solange auf der Kachel „running" steht, laufen die einzelnen Tasks fehlerfrei. <br>Sollte ein interner Task seine vorgegebene maximale Zykluszeit überschreiten <br>kommt hier ein Fehler mit der zugehörigen Tasknummer.  |
 | MQTT  | Gibt an, ob eine Verbindung zu dem MQTT Broker besteht  |
 | Free Heap  | Zeigt den freien Heap und den jemals niedrigsten freien Heap seit Systemstart an  |
-| Trigger | Status der Trigger; 0=kein Trigger, 1=Trigger |
-| Einstellungen  | Hier geht es zu den Einstellungen  |
+| BT-Devices| Status der angeschlossenen BT-Geräte wie z.B. ein Neey Balancer; "c" bedeutet Connected|
+| Trigger | Status der zehn möglichen Trigger; 0=kein Trigger, 1=Trigger |
 
-## Einstellungen
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/02_settings.png?raw=true)
+## Livedaten
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/9c815f0a-4fda-4262-9410-1671bd00741e" width="950">
 
 ## System
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/03_settings_system.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/6b7b30f3-f15e-4313-8b73-759e294d3ca7" width="950">
 
+Hier findet man alle System-Internen Einstellmöglichkeiten, wie z.B. Benutzernamen und Passwörter zu den WLAN und MQTT Logins.<br>
 Sobald MQTT aktiviert ist und die zugehörige IP-Adresse und der Port eingestellt ist, sendet der BSC zyklisch die Daten an den MQTT-Broker.
 
 ## Schnittstellen
-In den Schnittstellen Einstellungen wird erst einmal nur eingestellt was an welcher Schnittstelle angeschlossen ist.
+In den Schnittstellen Einstellungen wird eingestellt was an welcher Schnittstelle angeschlossen ist.<br>
 Hier wird **nicht** eingestellt was z.B. mit den Daten von einem BMS oder Balancer passieren soll, oder wann der Relais-Ausgang 
 schalten soll. Dies wird dann bei den Einstellungen zu den Alarmregeln oder dem Wechselrichter gemacht.
 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/04_settings_interfaces.png?raw=true)
-
-### Schnittstellen - Digitalausgänge
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/05_settings_interfaces_do.png?raw=true)<br>
-Hier können die grundlegenden Einstellungen zu den Digitalausgängen vorgenommen werden.
+### Schnittstellen - Relaisausgänge
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/2c46fd3f-c4f3-4658-b81a-c7ffabbacd17" width="950"><br>
+Hier können die grundlegenden Einstellungen zu den Relaisausgängen vorgenommen werden.
 * **Auslösung bei**
 <br>Hier wird angegeben bei welchem kommenden Trigger das Relais schalten soll
 * **Auslöseverhalten**
@@ -114,10 +115,10 @@ Hier können die grundlegenden Einstellungen zu den Digitalausgängen vorgenomme
 * **Verzögerung**
 <br>Gibt an um wie viel Sekunden das Schalten des Relais bei einem kommenden Trigger verzögert werden soll.
 
-Die Logik mit den Triggern zieht sich durch das gesamte System. Es gibt Trigger-Geber, z.B. die Digitaleingänge<br>und es gibt Trigger-Nehmer, z.B. die Digitalausgänge.
+Die Logik mit den Triggern zieht sich durch das gesamte System. Es gibt Trigger-Geber, z.B. die Digitaleingänge<br>und es gibt Trigger-Nehmer, z.B. die Relaisausgänge.
 
 ### Schnittstellen - Digitaleingänge
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/06_settings_interfaces_di.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/48764631-d52c-4876-99e6-6b27a0e525d0" width="950"><br>
 Hier können die grundlegenden Einstellungen zu den Digitaleingängen vorgenommen werden.
 * **Eingang invertieren**
 <br>Hier kann der Eingang invertiert werden
@@ -125,23 +126,21 @@ Hier können die grundlegenden Einstellungen zu den Digitaleingängen vorgenomme
 <br>Hier kann der Trigger eingestellt werden, auf den der Eingang geht. <br>Wenn der Eingang High wird, dann wird der hier eingestellte Trigger aktiv.<br>Ist der Eingang invertiert, dann wird bei einem Low am Eingang der Trigger aktiv.
  
 ### Schnittstellen - Serial
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/07_settings_interfaces_serial.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/62a647b7-26d1-44f3-a008-5c57ce7ac8d9" width="950"><br>
 Hier wird erst einmal nur eingestellt, was an welchem Serialen Port angeschlossen ist.<br>
 Die Daten stehen dem System jetzt intern zur Verfügung und es kann z.B. bei den Alarmregeln darauf zugegriffen werden.<br>
 
-Zuordnung (Software => Hardware):
+**Zuordnung (Software => Hardware)**
 * Serial 0 => U1
 * Serial 1 => U2
 * Serial 2 => U3
 
 
-Unterstütze Hardware:
-* JBD BMS (IN)
-
-Das (IN) gibt an, dass er sich um einen Eingang handelt, d.h. der Controller holt sich die Daten vom angeschlossenen Device.
+**Unterstütze Hardware<br>**
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/c27dd43c-e649-454e-b0de-3b7c2cfa2663" width="400"><br>
 
 ### Schnittstellen - Onewire
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/08_settings_interfaces_ow.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/cda6f7c4-b102-43b3-aea1-22ac83b78e88" width="950"><br>
 Hier werden die Adressen der Onewire Temperatursensoren festgelegt.<br>
 Der Controller scannt, sobald diese Onewire- Konfigurationsseite aufgerufen ist, zyklisch den Bus nach Onewire-Devices <br>
 und zeigt diese am  unteren Ende der Seite an. Die Fett dargestellten Devices sind neue Devices, die noch nicht <br>
@@ -150,19 +149,19 @@ in der Onewire-Konfigurationsseite gespeichert sind. Dadurch lassen sich neu ang
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/09_settings_interfaces_ow2.png?raw=true)
 
 ### Schnittstellen – Onewire II
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/10_settings_interfaces_ow3.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/086cb1bb-1374-4271-86e5-d69fd3d084f9" width="950"><br>
 Hier kann ein Offset zu den jeweiligen Onewire-Temperatursensoren eingestellt werden.
 
 ### Schnittstellen - Bluetooth
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/11_settings_interfaces_bt.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/1dc74a72-3997-4c42-b19e-4f5674ef5835" width="950"><br>
 Hier können bis zu 5 Bluetooth Devices festgelegt werden, von denen der Controller Daten holt.<br>
 Dazu muss der Device-Typ und die MAC-Adresse (in Kleinbuchstaben) eingestellt werden.<br>
 
 Der Controller scannt, sobald diese Konfigurationsseite aufgerufen ist, zyklisch nach neuen BT-Devices <br>
 und zeigt die letzten 5 gefundenen am unteren Ende der Seite an.<br>
 
-Unterstützte Hardware:
-* NEEY Balancer 4A
+**Unterstützte Hardware<br>**
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/86ef95f1-2552-419d-9dd7-1c4cc6f75cf2" width="400"><br>
 
 ## Alarmregeln 
 In den Alarmregeln kann jetzt eingestellt werden, welche Daten von welchen Devices überwacht werden sollen.<br>
@@ -170,12 +169,10 @@ In den Alarmregeln kann jetzt eingestellt werden, welche Daten von welchen Devic
 **Allgemeine Informationen**<br>
 BMS 0 bis 4 sind die fünf Bluetooth-Devices.<br>
 BMS 5 bis 7 sind die drei Seriellen-Devices.<br>
-Die Zählung bleibt immer gleich, egal ob alle Devices belegt sind.<br>
-<br>
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/12_settings_alarmrules.png?raw=true)
+Die Zählung bleibt immer gleich, egal ob alle Devices belegt sind.<br><br>
 
 ### Alarmregeln - BMS
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/13_settings_alarmrules_bms.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/bc729346-b291-4ecf-8054-04cfee69ba9e" width="950"><br>
 Hier können die Daten von den Bluetooth und Serial BMS/Balancer überwacht werden. Folgende Überwachungsfunktionen sind vorhanden:<br>
 
 | Überwachungsfunktion | Option | Beschreibung |
@@ -196,7 +193,7 @@ Hier können die Daten von den Bluetooth und Serial BMS/Balancer überwacht werd
 |  | Spannung Max | Überwachungs-Obergrenze |
 
 ### Alarmregeln - Temperatur
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/14_settings_alarmrules_temp.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/dead139d-b406-44e6-9ed0-415d80c91fd2" width="950"><br>
 Hier können die Einstellungen für die Temperaturüberwachung der Onewire Temperatursensoren vorgenommen werden.<br>
 
 | Option | Beschreibung |
@@ -232,10 +229,12 @@ Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der
   *  Wert 2: -
 
 ## Inverter
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/15_settings_inverter.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/8cd0fb75-0360-4da1-af3e-84b9b319aa38" width="950"><br>
 
 In dieser Sektion können Sie neben der Definierung des angeschlossenen Inverters, das Lade- und Entladehandling definieren.<br>
-Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" eingestellten Werte angewendet.
+Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" eingestellten Werte angewendet.<br>
+Das "DEYE" genannte CAN-Bus-Protokoll ist kompatibel mit allen Pylontech kompatiblen Geräten wie z.B. auch Growatt.<br>
+
 
 ## Update 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/16_settings_update.png?raw=true)<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/6916eb40-3152-4763-b1d6-7a23e922ece1" width="400"><br>
