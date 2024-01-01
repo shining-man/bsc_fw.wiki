@@ -16,6 +16,12 @@
 | Seplos       | 10C |  |
 | Seplos       | 10E | 16.4 |
 
+##  Gobel
+| Typ | HW-Version | SW-Version |
+| ------------ | ------------ | ------------ |
+| GP-SR1-RN150 | ? | |
+| GP-SR1-PC200<br>(needs testing) | ? | | 
+
 # Bluetooth Devices
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
