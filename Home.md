@@ -237,7 +237,27 @@ Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der
 In dieser Sektion können Sie neben der Definierung des angeschlossenen Inverters, das Lade- und Entladehandling definieren.<br>
 Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" eingestellten Werte angewendet.<br>
 Das "DEYE" genannte CAN-Bus-Protokoll ist kompatibel mit allen Pylontech kompatiblen Geräten wie z.B. auch Growatt.<br>
+Weiterhin kann mit der Funktion "Trigger bei SoC" externe Gerät je nach SoC-Wert geschalten werden.<br>
 
+### Trigger bei SoC
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/48b206df-fa1c-48c5-a2d3-371c1b5bc956" width="950"><br><br>
+
+**Zwei Beispiele hierzu:**<br><br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/93171dc3-2868-4f6f-8d68-969c1e9e1b85" width="450"><br>
+
+
+Hier triggert...<br>
+
+* Rule0 ein Relais für einen MPPT-Ladecontroller<br>
+  * <= 89% einschalten
+  * &gt;= 90% ausschalten
+
+* Rule1 ein Relais für ein Ladegerät eines Offgrid-Systems<br>
+  * <= 10% einschalten
+  * &gt;= 25% ausschalten
+
+Das Ladegerät geht bei 0% an, bis die 25% erreicht sind und schaltet dann aus. Erst bei 10% und kleiner wird es wieder gestartet.<br>
+Somit hat man eine Hysterese von 15%.
 
 ## Update 
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/6916eb40-3152-4763-b1d6-7a23e922ece1" width="400"><br>
