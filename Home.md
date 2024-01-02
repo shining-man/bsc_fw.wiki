@@ -144,12 +144,13 @@ Die Daten stehen dem System jetzt intern zur Verfügung und es kann z.B. bei den
 
 ### Schnittstellen - Onewire
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/cda6f7c4-b102-43b3-aea1-22ac83b78e88" width="950"><br>
-Hier werden die Adressen der Onewire Temperatursensoren festgelegt.<br>
-Der Controller scannt, sobald diese Onewire- Konfigurationsseite aufgerufen ist, zyklisch den Bus nach Onewire-Devices <br>
-und zeigt diese am  unteren Ende der Seite an. Die Fett dargestellten Devices sind neue Devices, die noch nicht <br>
-in der Onewire-Konfigurationsseite gespeichert sind. Dadurch lassen sich neu angeschlossene Sensoren leichter identifizieren.<br>
+Hier werden die Adressen der Onewire Temperatursensoren festgelegt.<br><br>
 
-![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/09_settings_interfaces_ow2.png?raw=true)
+Der Controller scannt, sobald diese Onewire- Konfigurationsseite aufgerufen ist, zyklisch den Bus nach Onewire-Devices und zeigt diese am  unteren Ende der Seite an.<br>
+Die Fett dargestellten Devices am unteren Rand sind neue Devices, die noch nicht in der Onewire-Konfigurationsseite gespeichert sind.<br>
+Dadurch lassen sich neu angeschlossene Sensoren leichter identifizieren.<br>
+
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/c7d49d2b-5236-453a-b2ce-ea92aba0ad96" width="950"><br>
 
 ### Schnittstellen – Onewire II
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/086cb1bb-1374-4271-86e5-d69fd3d084f9" width="950"><br>
