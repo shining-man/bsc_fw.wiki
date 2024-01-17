@@ -16,6 +16,12 @@
 | Seplos       | 10C |  |
 | Seplos       | 10E | 16.4 |
 
+##  Sylcin (z.B. Taico Akku)
+| Typ | HW-Version | SW-Version |
+| ------------ | ------------ | ------------ |
+| Sylcin       | ? | ? |
+
+
 ##  Gobel
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
