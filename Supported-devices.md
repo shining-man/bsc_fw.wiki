@@ -21,6 +21,7 @@
 | ------------ | ------------ | ------------ |
 | Sylcin       | ? | ? |
 
+Anschluss von mehreren Akkus über Serial 2 vom BMS ist möglich. Die Adressierung 1 aufwärts (ohne lücken) über die Dipschalter einstellen. BSC mit der Schnittstelle RS485-1 (nicht RS485-2) verbinden. Jeder weitere Akku muss auch parallel an den jeweiligen RS485-1 angeklemmt werden. Beim RS485-1 wird immer Pin 5 und 6 verwendet. Beim RS485 Anfang und Ende des Bus mit einem 120Ohm Widerstand terminieren. 
 
 ##  Gobel
 | Typ | HW-Version | SW-Version |
