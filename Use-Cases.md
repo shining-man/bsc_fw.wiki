@@ -52,3 +52,5 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich.
 * Beim RS485 Anfang und Ende des Bus mit einem 120Ohm Widerstand terminieren. 
 * J6 am BSC stecken (brücken)
 
+Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
+
