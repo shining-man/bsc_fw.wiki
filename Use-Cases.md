@@ -51,6 +51,8 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich.
 * Beim RS485-1 wird immer Pin 5 und 6 verwendet. 
 * Beim RS485 Anfang und Ende des Bus mit einem 120Ohm Widerstand terminieren. 
 * J6 am BSC stecken (brücken)
+* Einstellen des Sylcin BMS unter Serial 2
+* Anzahl der Packs in den Einstellungen festlegen (siehe Bilder Seplos BMS)
 
 Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
