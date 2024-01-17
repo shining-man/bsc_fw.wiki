@@ -40,3 +40,15 @@ Nachfolgend werden die Anschlussmöglichkeiten grafisch dargestellt:
 ![BSC-Seplos-Single-Config](https://github.com/shining-man/bsc_fw/assets/28876168/b2f719eb-5827-44ff-917c-3366956a5262)
 
 ![BSC-Seplos-Multi-Config](https://github.com/shining-man/bsc_fw/assets/28876168/10e42f84-4c3d-47b4-b7b1-71515bf6e921)
+
+# Sylcin BMS (Anschlussmöglichkeiten)
+
+Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich. 
+
+* Die Adressierung 1 aufwärts (ohne lücken) über die Dipschalter einstellen. 
+* BSC mit der Schnittstelle RS485-1 (nicht RS485-2) verbinden. 
+* Jeder weitere Akku muss auch parallel an den jeweiligen RS485-1 angeklemmt werden. 
+* Beim RS485-1 wird immer Pin 5 und 6 verwendet. 
+* Beim RS485 Anfang und Ende des Bus mit einem 120Ohm Widerstand terminieren. 
+* J6 am BSC stecken (brücken)
+
