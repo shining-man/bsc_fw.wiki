@@ -109,7 +109,7 @@ Folgend sieht man das erweiterte Menü des BSC, das als "Unterstützer" erreichb
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/6a37e885-0204-441d-b0f8-9c7f2bc87444" width="300">
 
 ## System
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/6b7b30f3-f15e-4313-8b73-759e294d3ca7" width="950">
+<img src="https://github.com/shining-man/bsc_fw/assets/109786660/704ad1b8-e9fe-4a54-9e89-704b112b3e8e" width="950">
 
 Hier findet man alle System-Internen Einstellmöglichkeiten, wie z.B. Benutzernamen und Passwörter zu den WLAN und MQTT Logins.<br>
 Sobald MQTT aktiviert ist und die zugehörige IP-Adresse und der Port eingestellt ist, sendet der BSC zyklisch die Daten an den MQTT-Broker.
