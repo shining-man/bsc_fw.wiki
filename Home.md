@@ -68,10 +68,24 @@ Ein Beispiel:
 Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, dann soll Trigger 1 aktiv werden. Für das Relais 1 wurde eingestellt, dass es schaltet, wenn Trigger 1 aktiv wird um einen Lüfter zu aktivieren. Gleichzeitig kann ich aber auch einstellen, dass bei Trigger 1 der Wechselrichter seinen Ladestrom reduziert, da er für die hohe Wärmebelastung verantwortlich ist.
 
 # Web UI
+## Allgemeines
+Es gibt zwei Version des WebUI's. Das Standart WebUI und ein WebUI für Unterstützer. 
+Das WebUI für Unterstützer kann in den Systemeinstellungen mit dem Hacken "Ich bin Unterstützer" aktiviert werden. Aber bitte auch nur aktivieren, wenn ihr Unterstützer seit.
+
+![grafik](https://github.com/shining-man/bsc_fw/assets/109786660/d43fba32-99eb-4291-b4db-2313242acaaa)
+
+Im weiteren ist das neue WebUI angebildet.
+
 ## Allgemeine Informationen zur Bedienung
-**Speichern der Einstellungen**
+**Speichern der Einstellungen**<br>
+Das Speichern unterscheidet sich in den WebUI's.<br>
+
+Standart WebUI:<br>
 Die geänderten Einstellungen können mit dem „S"-Button, der in jeder Zeile der Einstellungen ist, gespeichert werden.
-Zu beachten ist, dass auch nur die Einstellung in der jeweiligen Zeile des „S"-Button gespeichert wird.
+Zu beachten ist, dass auch nur die Einstellung in der jeweiligen Zeile des „S"-Button gespeichert wird.<br>
+
+WebUI für Unterstützer:<br>
+Hier können alle Änderungen über den "Save"-Button in der Headline gespeichert werden. Es muss nicht jeder Änderung einzeln gespeichert werden.
 
 ## Dashboard
 Nach dem Aufrufen der Webseite (über die IP oder bsc.info) kommt als Startseite das Dashboard mit ein paar grundlegenden Informationen.<br>
