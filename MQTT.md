@@ -1,3 +1,18 @@
+# Virtual Trigger
+
+Es gibt 10 virtuelle Trigger (vtrigger) die per MQTT gesteuert werden können. Die virtuellen Trigger gehen 1:1 auf die normalen Trigger.<br>
+Beispiel: Wird der vtrigger 1 aktiviert, dann wird auch Trigger 1 aktiv.  
+
+`{Device Name}/input/vtrigger/{Trigger Nummer}`
+
+{Device Name}: Der Device Name aus den System-Settings<br>
+{Trigger Nummer}: Triggernummer von 1 bis 10
+
+Payload:<br>
+0 -> Trigger Low<br>
+1 -> Trigger High
+
+# MQTT in Homeassistant integrieren
 Um die Übersichtlichkeit der configuration.yaml zu wahren, können getrennte MQTT-Config-Dateien genutzt werden.<br>
 Sinnvoll ist es z.B. pro angebundener Hardware eine Datei zu generieren.<br>
 
