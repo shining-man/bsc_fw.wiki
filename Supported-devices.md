@@ -41,6 +41,7 @@
 | Solis S5-EH1P |  |
 | Victron |  |
 | Growatt SPF5000ES |  |
+| Goodwe GW5048ES |  |
 
 ## Growatt SPF5000ES
 
