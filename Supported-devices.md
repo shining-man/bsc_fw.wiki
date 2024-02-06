@@ -56,7 +56,7 @@ Nun sollte der SOC usw. abrufbar sein.
 ![Growarr merge](https://github.com/shining-man/bsc_fw/assets/35748555/a7c893e3-5a5a-4356-957a-5c6bb4d5a2b1)
 
 
-#  GW5048ES
+#  Goodwe GW5048ES
 
 Anbindung BSC <> Inverter über canbus
 
