@@ -60,11 +60,11 @@ Nun sollte der SOC usw. abrufbar sein.
 
 Anbindung BSC <> WEchselrichter über CAN-bus<br>
 Einstellung im BSC: Deye<br>
-Akku Einstellung am Inverter:  Goodwe 3x Secu-A5.4L<br> 
 
-Protokolleinstellung am Inverter nicht nötig
+Akku Einstellung am Wechselrichter:  Goodwe 3x Secu-A5.4L<br> 
+Protokolleinstellung am Wechselrichter nicht nötig
 
-BMS 2x Seplos V2  am BSC ser2 sind auf Pylontech Protokoll eingestellt
+BMS: 2x Seplos V2  am BSC ser2 sind auf Pylontech Protokoll eingestellt
 
 
 
