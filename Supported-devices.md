@@ -54,3 +54,19 @@ Dann bestätigen und im darauf folgenden PRG 36: "L52" definieren.<br>
 Nun sollte der SOC usw. abrufbar sein.
 
 ![Growarr merge](https://github.com/shining-man/bsc_fw/assets/35748555/a7c893e3-5a5a-4356-957a-5c6bb4d5a2b1)
+
+
+#  GW5048ES
+
+Anbindung BSC <> Inverter über canbus
+
+Einstellung im BSC: Deye
+
+Akku Einstellung am Inverter:  Goodwe 3x Secu-A5.4L 
+
+Protokolleinstellung am Inverter nicht nötig
+
+BMS 2x Seplos V2  am BSC ser2 sind auf Pylontech Protokoll eingestellt
+
+
+
