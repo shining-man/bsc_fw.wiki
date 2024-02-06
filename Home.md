@@ -4,7 +4,8 @@ Links:<br>
 * [BSC Hardware](https://github.com/shining-man/bsc_hw)<br>
 * [Stromlaufplan](https://github.com/shining-man/bsc_hw/blob/main/circuit.pdf?raw=true "Stromlaufplan")
 
-Zum Testen kann aber auch ein ESP32-Dev-Kit (z.B. ein NodeMCU mit einem ESP-WROOM-32) genutzt werden.
+Zum erstmaligen Testen kann auch ein ESP32-Dev-Kit, z.B. ein NodeMCU mit einem passenden Controller wie den ESP-WROOM-32, genutzt werden.<br>
+"ESP32-S"-Controller werden hierbei nicht unterstützt.
 
 ## Techtalk über mögliche Anschlussmöglichkeiten
 Zu finden über folgenden [Link](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph).
