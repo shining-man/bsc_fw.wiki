@@ -4,8 +4,9 @@ Links:<br>
 * [BSC Hardware](https://github.com/shining-man/bsc_hw)<br>
 * [Stromlaufplan](https://github.com/shining-man/bsc_hw/blob/main/circuit.pdf?raw=true "Stromlaufplan")
 
-Zum erstmaligen Testen kann auch ein ESP32-Dev-Kit, z.B. ein NodeMCU mit einem passenden Controller wie den ESP-WROOM-32, genutzt werden.<br>
-SingleCore-Derivate wie z.B. ESP32 -S2x, -Cx, -S0x werden hierbei nicht unterstützt.
+Zum erstmaligen Testen kann auch ein ESP32-Dev-Kit genutzt werden.<br>
+NodeMCUs von verschiedenen Herstellern mit einem ESP32-DOWx (z.B. ESP-WROOM-32) Chipsatz wie z.B. "Berrybase NMCU-ESP32" sind kompatibel.<br>
+
 
 ## Techtalk über mögliche Anschlussmöglichkeiten
 Zu finden über folgenden [Link](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph).
