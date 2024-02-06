@@ -59,7 +59,7 @@ Nun sollte der SOC usw. abrufbar sein.
 
 ##  Goodwe GW5048ES
 
-Anbindung BSC <> WEchselrichter über CAN-bus<br>
+Anbindung BSC <> WEchselrichter über CAN-Bus<br>
 Einstellung im BSC: Deye<br>
 
 Akku Einstellung am Wechselrichter:  Goodwe 3x Secu-A5.4L<br> 
