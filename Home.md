@@ -276,5 +276,9 @@ Hier triggert...<br>
 Das Ladegerät geht bei 0% an, bis die 25% erreicht sind und schaltet dann aus. Erst bei 10% und kleiner wird es wieder gestartet.<br>
 Somit hat man eine Hysterese von 15%.
 
-## Update 
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/6916eb40-3152-4763-b1d6-7a23e922ece1" width="400"><br>
+## Firmware-Update
+Ein Firmware-Update kann direkt über das Menü angestoßen werden.<br>
+Informationen zum aktuellen Release-Stand, wie auch die dazu passende Beschreibung der Änderungen wird live angezeigt.<br>
+Korrekt gesetztes Netzwerk-Gateway vorausgesetzt.
+
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/f6311b09-9ecc-4579-940a-a114522ed133" width="400"><br>
