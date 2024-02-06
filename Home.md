@@ -279,6 +279,6 @@ Somit hat man eine Hysterese von 15%.
 ## Firmware-Update
 Ein Firmware-Update kann direkt über das Menü angestoßen werden.<br>
 Informationen zum aktuellen Release-Stand, wie auch die dazu passende Beschreibung der Änderungen wird live angezeigt.<br>
-Korrekt gesetztes Netzwerk-Gateway vorausgesetzt.
+Korrekt gesetztes Netzwerk-Gateway ist für die Live-Infos vorausgesetzt.
 
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/f6311b09-9ecc-4579-940a-a114522ed133" width="400"><br>
