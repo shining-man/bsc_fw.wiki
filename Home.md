@@ -174,7 +174,7 @@ Hier kann ein Offset zu den jeweiligen Onewire-Temperatursensoren eingestellt we
 
 ### Schnittstellen - Bluetooth
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/1dc74a72-3997-4c42-b19e-4f5674ef5835" width="950"><br>
-Hier können bis zu 5 Bluetooth Devices festgelegt werden, von denen der Controller Daten holt.<br>
+Hier können bis zu 7 Bluetooth Devices festgelegt werden, von denen der Controller Daten holt.<br>
 Dazu muss der Device-Typ und die MAC-Adresse (in Kleinbuchstaben) eingestellt werden.<br>
 
 Der Controller scannt, sobald diese Konfigurationsseite aufgerufen ist, zyklisch nach neuen BT-Devices <br>
@@ -187,9 +187,9 @@ und zeigt die letzten 5 gefundenen am unteren Ende der Seite an.<br>
 In den Alarmregeln kann jetzt eingestellt werden, welche Daten von welchen Devices überwacht werden sollen.<br>
 
 **Allgemeine Informationen**<br>
-BMS 0 bis 4 sind die fünf Bluetooth-Devices.<br>
-BMS 5 bis 7 sind die drei Seriellen-Devices.<br>
-Die Zählung bleibt immer gleich, egal ob alle Devices belegt sind.<br><br>
+Bluetooth 0 bis 6 sind die sieben Bluetooth-Devices.<br>
+Serial 0 bis 10 sind die Seriellen-Devices. 0 bis 2 können direkt am BSC angeschlossen werden.<br>
+Für Serial 3 bis 10 ist das Extension-Board notwendig.<br>
 
 ### Alarmregeln - BMS
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/bc729346-b291-4ecf-8054-04cfee69ba9e" width="950"><br>
