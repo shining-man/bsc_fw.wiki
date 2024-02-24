@@ -1,3 +1,6 @@
+# Info-Videos zum BSC
+[www.youtube.com/@shining-man](http://www.youtube.com/@shining-man)
+
 # Hardware Voraussetzung 
 Um alle Funktionen nutzen zu können ist die zum BSC zugehörige Hardware erforderlich:<br>
 Links:<br>
