@@ -9,6 +9,8 @@ Links:<br>
 
 Zum erstmaligen Testen kann auch ein ESP32-Dev-Kit genutzt werden.<br>
 NodeMCUs von verschiedenen Herstellern mit einem ESP32-DOWx (z.B. ESP-WROOM-32) Chipsatz wie z.B. "Berrybase NMCU-ESP32" sind kompatibel.<br>
+Hierbei ist zu beachten, dass je nach Anschluss an externe Hardware evtl. passende Pegelwandler einzusetzen sind!<br>
+-> Aus einem ESP32 kommt eine UART mit 3,3V Pegel - Kein RS485! Dies kann unter Umständen den Controller oder die Zielhardware zerstören.
 
 
 ## Techtalk über mögliche Anschlussmöglichkeiten
@@ -157,6 +159,7 @@ Die Daten stehen dem System jetzt intern zur Verfügung und es kann z.B. bei den
 * Serial 1 => U2
 * Serial 2 => U3
 
+Alle weiteren dargestellten Schnittstellen sind nur mit angeschlossener Serial-Extension nutzbar.<br>
 
 **Unterstütze Hardware<br>**
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/c27dd43c-e649-454e-b0de-3b7c2cfa2663" width="400"><br>
