@@ -59,13 +59,12 @@ Nun sollte der SOC usw. abrufbar sein.
 
 ##  Goodwe GW5048ES
 
-Anbindung BSC <> WEchselrichter über CAN-Bus<br>
-Einstellung im BSC: Deye<br>
+Anbindung BSC <> Wechselrichter über CAN-Bus<br><br>
+CANbus Inverter-Protokoll im BSC: "Deye"<br>
 
-Akku Einstellung am Wechselrichter:  Goodwe 3x Secu-A5.4L<br> 
-Protokolleinstellung am Wechselrichter nicht nötig
+Akku Einstellung am Wechselrichter: "Goodwe 3x Secu-A5.4L"<br> 
+Eine Protokolleinstellung am Wechselrichter ist nicht nötig.
 
-BMS: 2x Seplos V2  am BSC ser2 sind auf Pylontech Protokoll eingestellt
-
-
-
+BMS:<br>
+2x Seplos V2 konfiguriert auf Pylontech Protokoll.<br>
+Angeschlossen an BSC über Serial2 Schnittstelle.
