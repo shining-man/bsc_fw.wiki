@@ -40,6 +40,7 @@ _<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ddfbbd90-d21a-4
   * **Hardware BSC 2.3**: Aufgrund eines Designproblems wurde CAN-GND nicht auf den Stecker X1 gelegt, nicht den 3,3V GND auf Pin1 von X1
     verwenden! Bitte CAN-GND von Pin3 des PS1 DC/DC Wandlers mittels angelötetem Kabel abgreifen. CAN-High und CAN-Low liegen auf X1 und können 
     dort angeschlossen werden.
+![](https://github.com/SladeTheLeveller/BSC/blob/main/IMG_20240303_151940.jpg)
 
 
 ### Wie trennt man Lötjumper
