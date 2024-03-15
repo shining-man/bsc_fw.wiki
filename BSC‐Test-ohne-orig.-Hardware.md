@@ -19,9 +19,6 @@ Alle Module müssen mit einem 3,3V Pegel des Mikrocontrollers umgehen können un
 Zum erstmaligen Testen kann ein ESP32-Dev-Kit genutzt werden.<br>
 NodeMCUs von verschiedenen Herstellern mit einem ESP32-DOWx (z.B. ESP-WROOM-32) Chipsatz wie z.B. "Berrybase NMCU-ESP32" sind kompatibel.<br>
 
-Hierbei ist zu beachten, dass je nach Anschluss an externe Hardware evtl. passende Pegelwandler einzusetzen sind!<br>
--> Aus einem ESP32 kommt eine UART mit 3,3V Pegel - Kein z.B. RS485! Dies kann unter Umständen den Controller oder die Zielhardware zerstören.
-
 ### Spannungsversorgung
 Die Spannungsversorgung der NodeMCUs ist leider recht spärlich aufgestellt und kann zu einem instabilen Zustand des Systems führen.<br>
 Um den Boards etwas zu helfen gibt es zwei Dinge zu beachten:
