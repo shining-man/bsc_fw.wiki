@@ -268,6 +268,14 @@ Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" ein
 Das "DEYE" genannte CAN-Bus-Protokoll ist kompatibel mit allen Pylontech kompatiblen Geräten wie z.B. auch Growatt.<br>
 Weiterhin kann mit der Funktion "Trigger bei SoC" externe Gerät je nach SoC-Wert geschalten werden.<br>
 
+Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
+Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/restapi).<br>
+
+Die Werte "setpointcc" (Ladestrom) und "setpoint_dcc" (Entladestrom) sind in mA dargestellt und müssen für auf Ampere zu kommen durch 10 geteilt werden.<br>
+Die dargestellten "cc_"-Werte und "dc_"-Werte stellen den durch die jeweilige Laderegelung limitierten Strom dar.
+
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/80e138f7-1811-4c1f-a88c-5052e01e40eb" width="350"><br>
+
 ### Trigger bei SoC
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/48b206df-fa1c-48c5-a2d3-371c1b5bc956" width="950"><br><br>
 
