@@ -8,10 +8,7 @@ Links:<br>
 * [Stromlaufplan](https://github.com/shining-man/bsc_hw/blob/main/circuit.pdf?raw=true "Stromlaufplan")
 
 Zum erstmaligen Testen kann auch ein ESP32-Dev-Kit genutzt werden.<br>
-NodeMCUs von verschiedenen Herstellern mit einem ESP32-DOWx (z.B. ESP-WROOM-32) Chipsatz wie z.B. "Berrybase NMCU-ESP32" sind kompatibel.<br>
-Hierbei ist zu beachten, dass je nach Anschluss an externe Hardware evtl. passende Pegelwandler einzusetzen sind!<br>
--> Aus einem ESP32 kommt eine UART mit 3,3V Pegel - Kein RS485! Dies kann unter Umständen den Controller oder die Zielhardware zerstören.
-
+Weitere Infos hierüber finden Sie über folgenden [Link](https://github.com/shining-man/bsc_fw/wiki/BSC%E2%80%90Test-ohne-orig.-Hardware).
 
 ## Techtalk über mögliche Anschlussmöglichkeiten
 Zu finden über folgenden [Link](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph).
