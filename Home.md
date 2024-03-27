@@ -201,8 +201,10 @@ Serial 0 bis 10 sind die Seriellen-Devices. 0 bis 2 können direkt am BSC angesc
 Für Serial 3 bis 10 ist das Extension-Board notwendig.<br>
 
 ### Alarmregeln - BMS
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/bc729346-b291-4ecf-8054-04cfee69ba9e" width="950"><br>
-Hier können die Daten von den Bluetooth und Serial BMS/Balancer überwacht werden. Folgende Überwachungsfunktionen sind vorhanden:<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/bc729346-b291-4ecf-8054-04cfee69ba9e" width="950"><br><br>
+Hier können die Daten von den Bluetooth und Serial BMS/Balancer überwacht werden.<br>
+Der jeweilige Spannungs-Trigger wird aktiv, wenn die Spannung unterhalb "Min", oder oberhalb "Max" ist. Eine zusätzlich einstellbare Hysterese um den Trigger "zu beruhigen" ist bei Bedarf definierbar.<br>
+Folgende Überwachungsfunktionen sind vorhanden:<br><br>
 
 | Überwachungsfunktion | Option | Beschreibung |
 | :------------ | :------------ | :------------ |
