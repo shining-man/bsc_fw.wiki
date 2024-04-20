@@ -7,4 +7,4 @@ Für erste Informationen und die Inbetriebnahme zuerst folgende Kapitel lesen:
 <br>
 <br>
 Wer die BSC Spoftware ohne orginale Hardware testen möchte, sollte vorher folgendes Kapitel lesen:    
-[40 Test ohne orig. Hardware](https://github.com/shining-man/bsc_fw/wiki/40-BSC%E2%80%90Test-ohne-orig.-Hardware)
+[40 BSC-Test ohne orig. Hardware](https://github.com/shining-man/bsc_fw/wiki/40-BSC%E2%80%90Test-ohne-orig.-Hardware)
