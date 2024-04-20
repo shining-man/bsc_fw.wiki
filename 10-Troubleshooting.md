@@ -9,8 +9,9 @@ Bei U4 ist es evtl. einfacher dies wie im Bild zu kontaktieren.
 Bei Serial 2 muss der 10kOhm Widerstand zwischen Pin 6 und Pin 7 des Steckers J3 eingesetzt werden. <br>
 Dies lässt sich auch ganz gut mit einem bedrahteten Widerstand (THT) machen. <br>
 <br>
-Die dargestellten Änderungen gelten für HW2.3 und HW2.4 .
-![Grafik](https://github.com/shining-man/bsc_fw/assets/109786660/c876558c-a079-408f-8b10-ce8cee8ed88b)
+Die dargestellten Änderungen gelten für HW2.3 und HW2.4 .<br>
+Platinenansicht von unten:
+//![Grafik](https://github.com/shining-man/bsc_fw/assets/109786660/c876558c-a079-408f-8b10-ce8cee8ed88b)
 
 
 
