@@ -3,6 +3,7 @@ Aufgrund fehlender Pullups an den RX-Signalen der seriellen Schnittstellen, kann
 
 **Serial 0+1**<br>
 Bei Serial 0 und 1 muss der 10kOhm Widerstand an U4 und U6 jeweils zwischen Pin 7 und 8 eingelötet werden.
+Bei U4 ist es evtl. einfacher dies wie im Bild zu kontaktieren.
 
 **Serial 2**<br>
 Bei Serial 2 muss der 10kOhm Widerstand zwischen Pin 6 und Pin 7 des Steckers J3 eingesetzt werden. <br>
