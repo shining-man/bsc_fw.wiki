@@ -2,7 +2,7 @@
 Aufgrund fehlender Pullups an den RX-Signalen der seriellen Schnittstellen, kann es zu einem Floaten des Signals kommen. Abhilfe schafft hierbei das Einfügen eines 10kOhm Pullup-Widerstands.
 
 **Serial 0+1**<br>
-Bei Serial 0 und 1 muss der 10kOhm Widerstand an U4 und U6 jeweils zwischen Pin 7 und 8 eingelötet werden.
+Bei Serial 0 und 1 muss der 10kOhm Widerstand an U4 und U6 jeweils zwischen Pin 7 und 8 eingelötet werden.<br>
 Bei U4 ist es evtl. einfacher dies wie im Bild zu kontaktieren.
 
 **Serial 2**<br>
