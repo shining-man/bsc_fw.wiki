@@ -21,3 +21,11 @@ Dies lässt sich auch ganz gut mit einem bedrahteten Widerstand (THT) tätigen.<
 <br>
 Platinenansicht von unten:<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/7046d77f-21c3-4e2c-b8e2-ca2489624c6a" width="800">
+
+
+# CAN_GND Kontaktierung (HW2.3)
+Über die Schraubklemmen der Hardware ist CAN_L & CAN_H kontaktierbar.<br>
+Der dazugehörige CAN_GND fehlt hier und muss daher auf der Leiterplatten-Unterseite über die Pins des Spannungsreglers abgegriffen werden.<br>
+<br>
+Platinenansicht von unten:<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/5dd8e222-6edb-42fa-8755-beee38f0874d" width="800">
