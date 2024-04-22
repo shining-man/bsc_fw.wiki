@@ -6,7 +6,7 @@ Aufgrund fehlender Pullups an den RX-Signalen der seriellen Schnittstellen, kann
 Bei Serial 0, 1, 2 muss der 10kOhm Widerstand an U4, U5 und U6 jeweils zwischen Pin 7 und 8 eingelötet werden.<br>
 Für einfacheres Löten kann bei allen ICs die Kontaktierung etwas weiter oben genutzt werden.<br>
 
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/567980e1-87c5-48aa-ac21-6f70bc7eb034" width="800">
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/78287c93-c232-4a0a-b1ab-9cdab02c42a8" width="800">
 
 
 ## HW2.4
