@@ -1,6 +1,11 @@
 # Sporadische CRC Fehler an den seriellen Schnittstellen (HW2.3 und HW2.4)
-Aufgrund fehlender Pullups an den RX-Signalen der seriellen Schnittstellen, kann es zu einem Floaten des Signals kommen. Abhilfe schafft hierbei das Einfügen eines 10kOhm Pullup-Widerstands.
- 
+Aufgrund fehlender Pullups an den RX-Signalen der seriellen Schnittstellen, kann es zu einem Floaten des Signals kommen. Abhilfe schafft hierbei das Einfügen von 10kOhm Pullup-Widerständen.<br>
+<br>
+Bezüglich der Baugrößen verwendbarer Widerstände kommt es sehr auf das eigene Können des Lötens an.<br>
+- Zwischen den Pins ist 0603 beispielweise passend. 0805 ist aber auch möglich
+- Vertikal zu dem Lötpad würde 1206 sehr gut funktionieren, 0805 ist aber auch möglich
+- Zwischen den THT-Pins von J3 funktioniert 0805 genau so wie 1206
+
 ## HW2.3
 **Serial 0+1+2**<br>
 Bei Serial 0, 1, 2 muss der 10kOhm Widerstand an U4, U5 und U6 jeweils zwischen Pin 7 und 8 eingelötet werden.<br>
