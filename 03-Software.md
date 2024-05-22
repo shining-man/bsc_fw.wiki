@@ -31,24 +31,23 @@ Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, 
 
 # Web UI
 ## Allgemeines
-Es gibt zwei Version des WebUI's. Das Classic WebUI und das WebUI V2. 
+Es gibt zwei Version des WebUI's. Das Classic WebUI und das WebUI V2. <br>
 Im folgenden ist das WebUI V2 angebildet, das so aktuell nicht zur Verfügung steht. 
 
 ## Allgemeine Informationen zur Bedienung
 **Speichern der Einstellungen**<br>
 Das Speichern unterscheidet sich in den WebUI's.<br>
 
-Standart WebUI:<br>
+Classic WebUI:<br>
 Die geänderten Einstellungen können mit dem „S"-Button, der in jeder Zeile der Einstellungen ist, gespeichert werden.
 Zu beachten ist, dass auch nur die Einstellung in der jeweiligen Zeile des „S"-Button gespeichert wird.<br>
 
-WebUI für Unterstützer:<br>
+WebUI V2<br>
 Hier können alle Änderungen über den "Save"-Button in der Headline gespeichert werden. Es muss nicht jeder Änderung einzeln gespeichert werden.
 
 ## Dashboard
 Nach dem Aufrufen der Webseite (über die IP oder bsc.info) kommt als Startseite das Dashboard mit ein paar grundlegenden Informationen.<br>
-Über das seitliche Menü kann man zu den jeweiligen Funktionen navigieren.<br>
-Folgend sieht man das erweiterte Menü des BSC, das als "Unterstützer" erreichbar ist.
+Über das seitliche Menü kann man zu den jeweiligen Funktionen navigieren.
 
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/3317b6be-4851-4805-8773-6b4946cb0428" width="950"><br><br>
 
