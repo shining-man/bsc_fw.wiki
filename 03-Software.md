@@ -31,12 +31,8 @@ Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, 
 
 # Web UI
 ## Allgemeines
-Es gibt zwei Version des WebUI's. Das Standart WebUI und ein WebUI für Unterstützer. 
-Das WebUI für Unterstützer kann in den Systemeinstellungen mit dem Hacken "Ich bin Unterstützer" aktiviert werden. Aber bitte auch nur aktivieren, wenn ihr Unterstützer seit.
-
-![grafik](https://github.com/shining-man/bsc_fw/assets/109786660/d43fba32-99eb-4291-b4db-2313242acaaa)
-
-Im weiteren ist das neue WebUI angebildet.
+Es gibt zwei Version des WebUI's. Das Classic WebUI und das WebUI V2. 
+Im folgenden ist das WebUI V2 angebildet, das so aktuell nicht zur Verfügung steht. 
 
 ## Allgemeine Informationen zur Bedienung
 **Speichern der Einstellungen**<br>
