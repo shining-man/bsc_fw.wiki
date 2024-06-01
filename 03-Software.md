@@ -23,7 +23,7 @@ Link: https://www.espressif.com/en/support/download/other-tools
 * Nach dem Flashen der Firmware stellt der BSC einen Accesspoint mit dem Namen BSC zur Verfügung.
 * Nach dem Verbinden mit dem Accesspoint ist der BSC unter der IP-Adresse 192.168.4.1 oder bsc.info erreichbar und kann konfiguriert werden.
 * Zugangsdaten: 
-   Login: bsc
+   Benutzername: bsc
    Passwort: admin
 
 # Funktionsprinzip der Überwachungsfunktionen
