@@ -1,7 +1,7 @@
 # Handling einer vorprogrammierten Platine
 Der Hersteller Lilygo versendet die Platinen mit einer speziellen Firmware, die beim Kunden auf die aktuelle Release gebracht werden muss.<br>
 Die aktuellen Releases findet man [hier](https://github.com/shining-man/bsc_fw/releases).<br>
-Beim ersten Start der Firmware stellt der BSC einen Accesspoint mit dem Namen "BSC" zur Verfügung.<br>
+Beim ersten Start der Firmware stellt der BSC einen Accesspoint mit dem Namen "ESP-*" zur Verfügung.<br>
 Um dieses Release zu flashen verbinden Sie sich bitte mit dem BSC und rufen die Webadresse "http://192.168.4.1/update" auf.
 
 # Flashen des ESP32-Moduls einer unprogrammierten Platine
