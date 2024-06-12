@@ -32,8 +32,29 @@ Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte d
 _<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ddfbbd90-d21a-4aec-afb4-b1d45bc185b6" width="600">
 
 
-### Wie trennt man Lötjumper
+## Wie trennt man Lötjumper
 Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
 Dies geschieht am Besten mit einem "Dremel", der nur an der Oberfläche die Kupferschicht entfernt.<br>
 Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen natürlich nicht verletzt werden.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/1f0440d4-860c-4d35-8ceb-fcb451247c42" width="600">
+
+## Jumper Konfiguration
+
+### J6 für den regulären Betrieb
+Jumper J6 wird zur Programmierung einer unprogrammierten Platine benötigt.<br>
+Für den normalen Betrieb ist dieser zu setzen.<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/5d95afbb-7cee-4d6a-9b7c-4e952b104eec" width="600" height="400">
+
+### J4 zur Programmierung
+Jumper J4 wird zur Programmierung benötigt und ist im normalen Betrieb offen.<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/9be35cb8-7816-405f-91e2-e117f3036a22" width="600" height="400">
+
+
+### Mittelabgriffe der Relais mit Vin verbinden
+Die Mittelabgriffe (COM) der Relais können durch setzen der jeweiligen Jumper mit dem Vin der Platine verbunden werden.<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ab7c52a3-7c6e-4bc8-b42b-d69931c0d058" width="600">
+
+### J14-J16 Aktivieren der Ausgänge
+Diese Relais haben weitere Funktionalitäten, die derzeit nicht mit der Firmware abgebildet sind.<br>
+Daher müssen die Jumper auf die blau markierten Positionen gesetzt werden.<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/8a4659d5-7305-46d0-8cc2-1e6d8ae10a7d" width="600">
