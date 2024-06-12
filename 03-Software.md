@@ -1,5 +1,11 @@
-# Flashen des ESP32-Modus
-* Für die Erstinbetriebnahme muss das firmware.bin File manuell geflasht werden.<br>
+# Handling einer vorprogrammierten Platine
+Der Hersteller Lilygo versendet die Platinen mit einer speziellen Firmware, die beim Kunden auf die aktuelle Release gebracht werden muss.<br>
+Die aktuellen Releases findet man [hier](https://github.com/shining-man/bsc_fw/releases).<br>
+Beim ersten Start der Firmware stellt der BSC einen Accesspoint mit dem Namen "BSC" zur Verfügung.<br>
+Um dieses Release zu flashen verbinden Sie sich bitte mit dem BSC und rufen die Webadresse "http://192.168.4.1/update" auf.
+
+# Flashen des ESP32-Moduls einer unprogrammierten Platine
+* Für die Erstinbetriebnahme einer unprogrammierten Platine muss das firmware.bin File manuell geflasht werden.<br>
 Die aktuellen Releases findet man [hier](https://github.com/shining-man/bsc_fw/releases).<br>
 Bei der BSC-Hardware muss hierzu auf der dreipoligen Stiftleiste J2 (links oben auf dem Board; mit "Prog" beschriftet) ein USB-Seriell Konverter mit **3,3V-Pegel** angeschlossen werden.<br>
 Ein 5V-Konverter kann den Controller schädigen.<br>
@@ -19,9 +25,9 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ## Flashen mit dem esptool (Linux, Windows)
 `esptool.py  --port /dev/ttyUSB0 --chip auto write_flash -ff 80m -fm dio 0x01000 bootloader.bin 0x08000 partitions.bin  0x0e000 boot_app0.bin 0x10000 firmware.bin`
 
-## Verbinden mit dem BSC
-* Nach dem Flashen der Firmware stellt der BSC einen Accesspoint mit dem Namen BSC zur Verfügung.
-* Nach dem Verbinden mit dem Accesspoint ist der BSC unter der IP-Adresse 192.168.4.1 oder bsc.info erreichbar und kann konfiguriert werden.
+# Verbinden mit dem BSC bei einer programmierten Platine
+* Beim ersten Start der Firmware stellt der BSC einen Accesspoint mit dem Namen "BSC" zur Verfügung.
+* Nach dem Verbinden mit dem Accesspoint ist dieser unter der IP-Adresse 192.168.4.1 oder bsc.info erreichbar und kann konfiguriert werden.
 * Zugangsdaten: 
    Benutzername: bsc
    Passwort: admin
