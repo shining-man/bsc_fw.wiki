@@ -44,12 +44,12 @@ Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen n
 ### J6 für den regulären Betrieb
 Das Öffnen von Jumper J6 wird zur Programmierung einer unprogrammierten Platine benötigt.<br>
 Für den normalen Betrieb ist dieser zu setzen.<br>
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/5d95afbb-7cee-4d6a-9b7c-4e952b104eec" width="600" height="400">
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/5d95afbb-7cee-4d6a-9b7c-4e952b104eec" height="400">
 
 ### J4 zur Programmierung
 Das setzen von Jumper J4 wird zur Programmierung einer unprogrammierten Platine benötigt.<br>
 Für den normalen Betrieb bleibt dieser offen.<br>
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/9be35cb8-7816-405f-91e2-e117f3036a22" width="600" height="400">
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/a7520eb7-c805-4972-88ca-8dff41515bf8" height="400">
 
 ### Mittelabgriffe der Relais mit Vin verbinden
 Die Mittelabgriffe (COM) der Relais können durch setzen der jeweiligen Jumper mit dem Vin der Platine verbunden werden.<br>
