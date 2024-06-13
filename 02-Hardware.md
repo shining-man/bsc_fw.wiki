@@ -5,7 +5,7 @@ Links:<br>
 * [Stromlaufplan](https://github.com/shining-man/bsc_hw/blob/main/circuit.pdf?raw=true "Stromlaufplan")
 
 Zum erstmaligen Testen kann auch ein ESP32-Dev-Kit genutzt werden.<br>
-Weitere Infos hierüber finden Sie über folgenden [Link](https://github.com/shining-man/bsc_fw/wiki/BSC%E2%80%90Test-ohne-orig.-Hardware).
+Weitere Infos hierüber finden Sie über folgenden [Link](https://github.com/shining-man/bsc_fw/wiki/40-BSC%E2%80%90Test-ohne-orig.-Hardware).
 
 ## Techtalk über mögliche Anschlussmöglichkeiten
 Zu finden über folgenden [Link](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph).
