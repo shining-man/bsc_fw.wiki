@@ -33,7 +33,8 @@ Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte d
 _<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ddfbbd90-d21a-4aec-afb4-b1d45bc185b6" width="600">
 
 ## Datentransfer (CAN/RS485)
-* Alle Schnittstellen sind galvanisch getrennt und können somit ohne jegliche Adapter direkt an an ein BMS (RS485) oder Inverter (CAN) angeschlossen werden. 
+Alle Schnittstellen sind galvanisch getrennt und können somit ohne jegliche Adapter direkt an ein BMS (RS485 -> Serial0-10) oder Inverter (CAN) angeschlossen werden.<br>
+Ein Seplos-BMS kann direkt über die RJ45-Buchse kontaktiert werden.
 
 ## Wie trennt man Lötjumper
 Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
