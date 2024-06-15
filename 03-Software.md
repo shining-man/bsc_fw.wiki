@@ -1,7 +1,7 @@
 # Handling einer vorprogrammierten Platine
 Der Hersteller Lilygo versendet die Platinen mit einer speziellen Firmware, die beim Kunden auf die aktuelle Release gebracht werden muss.<br>
 Die aktuellen Releases findet man [hier](https://github.com/shining-man/bsc_fw/releases).<br>
-Beim ersten Start der Firmware stellt der BSC einen Accesspoint mit dem Namen "ESP-*" zur Verfügung.<br>
+Beim ersten Start der Firmware stellt der BSC einen WLAN-Accesspoint mit dem Namen "ESP-*" zur Verfügung.<br>
 Um dieses Release zu flashen verbinden Sie sich bitte mit dem BSC und rufen die Webadresse "http://192.168.4.1/update" auf.
 
 # Flashen des ESP32-Moduls einer unprogrammierten Platine
@@ -55,7 +55,7 @@ WebUI V2<br>
 Hier können alle Änderungen über den "Save"-Button in der Headline gespeichert werden. Es muss nicht jeder Änderung einzeln gespeichert werden.
 
 ## Dashboard
-Nach dem Aufrufen der Webseite (über die IP oder bsc.info) kommt als Startseite das Dashboard mit ein paar grundlegenden Informationen.<br>
+Nach dem Aufrufen der Webseite über das integrierte WLAN-Modul (IP oder bsc.info) kommt als Startseite das Dashboard mit ein paar grundlegenden Informationen.<br>
 Über das seitliche Menü kann man zu den jeweiligen Funktionen navigieren.
 
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/3317b6be-4851-4805-8773-6b4946cb0428" width="950"><br><br>
