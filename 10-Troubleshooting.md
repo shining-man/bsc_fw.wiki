@@ -34,3 +34,19 @@ Der dazugehörige CAN_GND fehlt hier und muss daher auf der Leiterplatten-Unters
 <br>
 Platinenansicht von unten:<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/5dd8e222-6edb-42fa-8755-beee38f0874d" width="800">
+
+# CAN-Kontaktierung prüfen
+**1)**<br>
+Bei einer CAN-Verbindung sollte zwischen beiden Datenleitungen (L / H) pro angeschlossener Seite ein Widerstand von 120Ohm zu messen sein.<br>
+Dies kann man überprüfen, in dem man die Geräte beider Seiten stromlos schaltet und ohne angeschlossener Verbindung mit einem Multimeter den Widerstand zwischen CAN_L und CAN_H pro Seite misst.<br>
+
+Ab und an gibt es Geräte ohne diesen eingebauten Widerstand, dann misst man nur auf der BSC-Seite die 120R.<br>
+Hier sollte man jedoch hellhörig werden und die Pinbelegung nochmals akribisch checken, da dies untypisch ist.<br>
+
+Wenn beidseitig 120Ohm vorhanden sind, kann man beide Geräte miteinander verbinden und im stromlosen Zustand den Widerstand an den Signalleitungen nochmals messen.<br>
+Nun sollten am Multimeter 60Ohm angezeigt werden.<br>
+
+**2)**<br>
+Bei einer CAN-Schnittstelle müssen immer "CAN_H an die Gegenseite CAN_H" und "CAN_L mit der Gegenseite CAN_L" angeschlossen werden.
+Dies ist zu prüfen.<br>
+Weiterhin ist das GND-Signal beidseitig zu kontaktieren.
