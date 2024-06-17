@@ -40,7 +40,7 @@ Platinenansicht von unten:<br>
 Bei einer CAN-Verbindung sollte zwischen beiden Datenleitungen (L / H) pro angeschlossener Seite ein Widerstand von 120Ohm zu messen sein.<br>
 Dies kann man überprüfen, in dem man die Geräte beider Seiten stromlos schaltet und ohne angeschlossener Verbindung mit einem Multimeter den Widerstand zwischen CAN_L und CAN_H pro Seite misst.<br>
 
-Ab und an gibt es Geräte ohne diesen eingebauten Widerstand, dann misst man nur auf der BSC-Seite die 120R.<br>
+Ab und an gibt es Geräte ohne diesen eingebauten Widerstand, dann misst man nur auf der BSC-Seite 120R.<br>
 Hier sollte man jedoch hellhörig werden und die Pinbelegung nochmals akribisch checken, da dies untypisch ist.<br>
 
 Wenn beidseitig 120Ohm vorhanden sind, kann man beide Geräte miteinander verbinden und im stromlosen Zustand den Widerstand an den Signalleitungen nochmals messen.<br>
