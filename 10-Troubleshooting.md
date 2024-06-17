@@ -47,6 +47,6 @@ Wenn beidseitig 120Ohm vorhanden sind, kann man beide Geräte miteinander verbin
 Nun sollten am Multimeter 60Ohm angezeigt werden.<br>
 
 **2)**<br>
-Bei einer CAN-Schnittstelle müssen immer "CAN_H an die Gegenseite CAN_H" und "CAN_L mit der Gegenseite CAN_L" angeschlossen werden.
+Bei einer CAN-Schnittstelle müssen immer "CAN_H mit der Gegenseite CAN_H" und "CAN_L mit der Gegenseite CAN_L" angeschlossen werden.
 Dies ist zu prüfen.<br>
 Weiterhin ist das GND-Signal beidseitig zu kontaktieren.
