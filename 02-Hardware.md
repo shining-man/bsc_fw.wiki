@@ -63,3 +63,13 @@ Die Mittelabgriffe (COM) der Relais können durch setzen der jeweiligen Jumper m
 Diese Relais haben weitere Funktionalitäten, die derzeit nicht mit der Firmware abgebildet sind.<br>
 Daher müssen die Jumper auf die blau markierten Positionen gesetzt werden.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/8a4659d5-7305-46d0-8cc2-1e6d8ae10a7d" width="600">
+
+## Display Kontaktierung
+Das Display für den BSC wurde in ein [separates Projekt](https://github.com/shining-man/bsc_display) ausgegliedert in dem auch die Firmware zu finden ist.<br>
+Der Anschluss dessen erfolgt über den Extension-Port "J3".<br>
+Die Datenverbindung über den hier kontaktierbaren I²C-Bus der Pins "SCL/SDA", welche 1:1 anzuschließen sind.<br>
+Eine Spannungsversorgung für das Display ist auch abgreifbar und muss mit den jeweils passenden Anschlüssen Ihres Displays verbunden werden.<br>
+* Bei 5V BSC-Versorgungsspannung die 5V/GND Verbindung
+* Bei >5V Versorgung, die 3,3V/GND Verbindung
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/31edaf67-8e7a-4d88-80c2-6371076ab107" height="400"> 
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/e41c2ec0-eafe-4c0e-88cf-68ce901d09ce" height="400">
