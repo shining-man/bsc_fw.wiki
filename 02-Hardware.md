@@ -75,4 +75,4 @@ Eine Spannungsversorgung für das Display ist auch abgreifbar und muss mit den j
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/e41c2ec0-eafe-4c0e-88cf-68ce901d09ce" height="400">
 
 ### Pinout des Displays "WT32-SC01_V3.3"<br>
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/d3b7200b-ea30-4a32-aeab-6c4aac17760a" width="900">
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/9b0b1e4c-caf4-4e2a-91c9-c9b3a2c3ac87" width="900">
