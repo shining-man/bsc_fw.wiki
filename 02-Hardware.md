@@ -72,5 +72,5 @@ Der Anschluss dessen erfolgt über den Extension-Port "J3":<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/31edaf67-8e7a-4d88-80c2-6371076ab107" height="400"> 
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/e41c2ec0-eafe-4c0e-88cf-68ce901d09ce" height="400">
 
-### Pinout des Displays "WT32-SC01_V3.3"<br>
+### Pinout des Displays "WT32-SC01"<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/27cd0dcf-3937-4b2a-a403-f9f5884ee790" width="800">
