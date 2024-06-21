@@ -10,6 +10,13 @@ Weitere Infos hierüber finden Sie über folgenden [Link](https://github.com/shi
 ## Techtalk über mögliche Anschlussmöglichkeiten
 Zu finden über folgenden [Link](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph).
 
+## Korrektes Kontaktieren der Schraubklemmen
+Alle Schraubklemmen haben eine Pin1-Markierung.<br>
+Die daneben stehende Beschriftung repräsentiert die jeweiligen Funktionen der einzelnen Kontaktstellen.<br>
+Bitte achten Sie unbedingt auf richtiges Anschließen, da sonst der BSC oder extern angeschlossene Komponenten zu Schaden kommen können.<br><br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/b9570704-1c3a-4411-8434-e63a75aa4188" height="250">
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/96703cce-2974-48e6-b264-751960b0edba" height="250">
+
 ## Stromversorgung
 * Der Betrieb der BSC-Hardware ist in der Standard-Auslieferung für 5V / >=1,5A ausgelegt.<br>
 Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).<br>
