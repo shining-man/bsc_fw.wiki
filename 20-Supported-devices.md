@@ -15,6 +15,7 @@
 | ------------ | ------------ | ------------ |
 | Seplos       | 10C |  |
 | Seplos       | 10E | 16.4 |
+| Seplos V3    |  |  |
 
 ##  Sylcin (z.B. Taico Akku)
 | Typ | HW-Version | SW-Version |
