@@ -71,8 +71,15 @@ Diese Relais haben weitere Funktionalitäten, die derzeit nicht mit der Firmware
 Daher müssen die Jumper auf die blau markierten Positionen gesetzt werden.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/8a4659d5-7305-46d0-8cc2-1e6d8ae10a7d" width="600">
 
-## Display Kontaktierung
+## Display-Nutzung
 Das Display für den BSC wurde in ein [separates Projekt](https://github.com/shining-man/bsc_display) ausgegliedert in dem auch die Firmware zu finden ist.<br>
+
+### Unterstützes Display
+Hardware-Version 3.3 des Displays wurde getestet.<br>
+Erhältlich beispielweise über Aliexpress von verschiedenen Versendern.<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/8522801f-059d-4343-8d02-2f826a8b9f12" width="500">
+
+### Anschluss an das BSC-Mainboard
 Der Anschluss dessen erfolgt über den Extension-Port "J3":<br>
 * Die Datenverbindung über den hier kontaktierbaren I²C-Bus der Pins "SCL/SDA", welche 1:1 anzuschließen sind.<br>
 * Eine 5V Spannungsversorgung für das Display ist auch abgreifbar. Diese muss, zusammen mit GND, mit dem dazu passenden Anschluss Ihres Displays verbunden werden.<br>
@@ -80,4 +87,4 @@ Der Anschluss dessen erfolgt über den Extension-Port "J3":<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/e41c2ec0-eafe-4c0e-88cf-68ce901d09ce" height="400">
 
 ### Pinout des Displays "WT32-SC01"<br>
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/27cd0dcf-3937-4b2a-a403-f9f5884ee790" width="800">
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/27cd0dcf-3937-4b2a-a403-f9f5884ee790" width="700">
