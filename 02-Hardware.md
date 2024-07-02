@@ -77,7 +77,7 @@ Das Display für den BSC wurde in ein [separates Projekt](https://github.com/shi
 ### Unterstützes Display
 Hardware-Version 3.3 des Displays wurde getestet.<br>
 Erhältlich beispielweise über Aliexpress von verschiedenen Versendern.<br>
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/8522801f-059d-4343-8d02-2f826a8b9f12" width="500">
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/b3f169a8-f706-4023-9c9d-c5dcd034a44d" width="500">
 
 ### Anschluss an das BSC-Mainboard
 Der Anschluss dessen erfolgt über den Extension-Port "J3":<br>
