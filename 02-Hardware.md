@@ -21,9 +21,14 @@ Bitte achten Sie unbedingt auf richtiges Anschließen, da sonst der BSC oder ext
 * Der Betrieb der BSC-Hardware ist in der Standard-Auslieferung für 5V / >=1,5A ausgelegt.<br>
 Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).<br>
 Als stabile Lösung in Sachen Netzteile haben sich Hutschienen-Typen der Firma Meanwell bewährt.
-* Die Spannungsversorgung kann redundant erfolgen.<br>
-Hierzu gibt es zwei separate Eingänge.<br>
-Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte diese 0,1V/0,2V höher eingestellt werden.
+* Die Spannungsversorgung sollte redundant erfolgen.<br>
+"Redundant" bedeutet, dass es eine Ausfallsicherheit der Versorgung gibt.<br>
+Wenn ein Netzteil keine Spannung mehr liefert, schreitet das zweite ein und versorgt die Platine ohne Unterbrechnung weiter.<br>
+Dies ist beispielsweise bei einem direkt aus dem Akku versorgten DC/DC Netzteil und einem an das EVU-Netz angeschlossenen AC/DC Netzteil eine sinnvolle Möglichkeit der Nutzung.<br>
+Hierfür bietet das BSC zwei separate Eingänge an.<br>
+Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte diese 0,1V/0,2V höher eingestellt werden.<br>
+Die Stromversorgung des BSCs übernimmt immer das Netzteil mit der höher eingestellten Spannung.<br>
+Im oberen Beispiel wäre dies die Akku-Spannungsversorgung.
 
 ### Folgende Bedingungen sind zu erfüllen
   * JP28[Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss für höhere Versorgungsspannungen größer 5V getrennt werden
