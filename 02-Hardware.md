@@ -44,6 +44,10 @@ Im oberen Beispiel wäre dies die Akku-Spannungsversorgung.
     * Hier ein Beispiel der U19 Bestückung:<br>
 _<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ddfbbd90-d21a-4aec-afb4-b1d45bc185b6" width="600">
 
+## Temperaturmanagement
+Das BSC benötigt eine leichte Thermik zur Kühlung der Platinen-Oberseite.<br>
+Bitte packen Sie die Platine nicht unnötig ein und sorgen Sie für eine kontinuierliche Belüftung.
+
 ## Datentransfer (CAN/RS485)
 Alle Schnittstellen sind galvanisch getrennt und können somit ohne jegliche Adapter direkt an ein BMS (RS485 -> Serial0-10) oder Inverter (CAN) angeschlossen werden.<br>
 Die Spannungs-Pegel der genannten Schnittstellen sind "genormt".<br>
