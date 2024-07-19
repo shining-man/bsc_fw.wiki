@@ -20,7 +20,7 @@ Bitte achten Sie unbedingt auf richtiges Anschließen, da sonst der BSC oder ext
 ## Stromversorgung
 * Der Betrieb der BSC-Hardware ist in der Standard-Auslieferung für 5V / >=1,5A ausgelegt.<br>
 Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).<br>
-Als stabile Lösung in Sachen Netzteile haben sich Hutschienen-Typen der Firma Meanwell bewährt.
+Als stabile Lösung in Sachen Netzteile haben sich Hutschienen-Typen der Firma Meanwell bewährt (z.B. SDR- & DDR-Typen).
 * Die Spannungsversorgung sollte redundant erfolgen.<br>
 "Redundant" bedeutet, dass es eine Ausfallsicherheit der Versorgung gibt.<br>
 Wenn ein Netzteil keine Spannung mehr liefert, schreitet das zweite ein und versorgt die Platine ohne Unterbrechnung weiter.<br>
