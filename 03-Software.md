@@ -25,6 +25,18 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ## Flashen mit dem esptool (Linux, Windows)
 `esptool.py  --port /dev/ttyUSB0 --chip auto write_flash -ff 80m -fm dio 0x01000 bootloader.bin 0x08000 partitions.bin  0x0e000 boot_app0.bin 0x10000 firmware.bin`
 
+## Flashen mit ESP Webtool
+In Chrome Browsern kann man einfach die Firmware über ein Online Tool aus dem Browser flashen. 
+
+Nach Verbindung mit dem Controller müssen die 4 Dateien des aktuellen Firmware Zip-Files mit den Zieladressen angegeben werden: 
+
+* bootloader.bin - 0x1000
+* partitions.bin - 0x8000
+* boot_app0.bin - 0xe0000
+* firmware.bin - 0x10000
+
+Link: https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
+
 # Verbinden mit dem BSC bei einer programmierten Platine
 * Beim ersten Start der Firmware stellt der BSC einen Accesspoint mit dem Namen "BSC" zur Verfügung.
 * Nach dem Verbinden mit dem Accesspoint ist dieser unter der IP-Adresse 192.168.4.1 oder bsc.info erreichbar und kann konfiguriert werden.
