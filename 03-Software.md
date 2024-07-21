@@ -28,7 +28,7 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ## Flashen mit ESP Webtool
 In Chrome Browsern kann man einfach die Firmware über ein Online Tool aus dem Browser flashen. 
 
-Nach Verbindung mit dem Controller müssen die 4 Dateien des aktuellen Firmware Zip-Files mit den Zieladressen angegeben werden: 
+Nach Verbindung mit dem Controller (meist 230400 baud) sollte der ESP ersteinmal mit 'erase' gelöscht werden. Danach die 4 Dateien des aktuellen Firmware Zip-Files mit den Zieladressen angeben und flashen: 
 
 * bootloader.bin - 0x1000
 * partitions.bin - 0x8000
