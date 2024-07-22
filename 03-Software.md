@@ -30,7 +30,7 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ## Flashen über den Browser
 Bei Verwendung eines Chrome Browsers kann auch das durch Adafruit zu Verfügung gestelltes [Online-Tool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/) zum Flashen verwendet werden.<br>
 <br>
-Zu definierende Baudrate, je nach Konverter - 230400baud.<br>
+Zu definierende Baudrate, je nach Konverter: 230400baud.<br>
 Nach erfolgreicher Verbindung zu dem Controller sollte der ESP erst einmal mit 'erase' gelöscht werden. Danach die 4 Dateien des aktuellen Firmware Zip-Files mit den passenden Zieladressen angeben und flashen: 
 
 * bootloader.bin - 0x1000
