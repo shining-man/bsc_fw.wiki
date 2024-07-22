@@ -34,12 +34,12 @@ Im oberen Beispiel wäre dies die Akku-Spannungsversorgung.
   * JP28 / R61 [Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss **für höhere Versorgungsspannungen** größer 5V getrennt werden
   * JP29 / R91 & JP25 [Relais-Spannungsversorgung]
     * Beim Einsatz von 5V Relais ist keine Änderung an diesen Jumpern notwendig
-    * Höhere Versorgungsspannung der Relais gewünscht
+    * Wenn eine höhere Versorgungsspannung >5V ohne Belastung von U19 für die Relais gewünscht ist
       * Hw-Rev < 2.5
         * Beim Einsatz von Relais höherer Spannung, die Verbindung 2-1 trennen und 3-2 mit dem Lötkolben überbrücken<br>
         Hinweis: Beim BSC V2.3 ist die Beschriftung der Jumper von JP29 falsch! Aufgedruckt ist 1 links, aber 1 ist auf der rechten Seite.
       * Hw-Rev >= 2.5
-        * Widerstand R91 entfernen und Lötjumper JP25 setzen.
+        * Beim Einsatz von Relais höherer Spannung, Widerstand R91 entfernen und Lötjumper JP25 setzen.
   * U19 ist für eine **höhere Versorgungsspannung** größer 5V mit einem DC-DC Wandler zu bestücken 
     * bis 27V Eingangsspannung kann z.B. LMO78_05-1.0 verwendet werden. 
 	* ansonsten ist ein passender DC-DC Wandler abhängig von der Eingangsspannung zu verwenden
