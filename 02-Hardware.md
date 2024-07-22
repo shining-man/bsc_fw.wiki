@@ -30,13 +30,17 @@ Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte d
 Die Stromversorgung des BSCs übernimmt immer das Netzteil mit der höher eingestellten Spannung.<br>
 Im oberen Beispiel wäre dies die Akku-Spannungsversorgung.
 
-### Folgende Bedingungen sind zu erfüllen
-  * JP28[Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss für höhere Versorgungsspannungen größer 5V getrennt werden
-  * JP29 [Relais-Spannungsversorgung]
-    * beim Einsatz von 5V Relais ist keine Änderung an diesem Jumper notwendig
-    * beim Einsatz von 12V Relais die Verbindung 2-1 trennen und 3-2 mit dem Lötkolben überbrücken<br>
-      Hinweis: Beim BSC V2.3 ist die Beschriftung der Jumper von JP29 falsch! Aufgedruckt ist 1 links, aber 1 ist auf der rechten Seite.
-  * U19 ist für eine höhere Versorgungsspannung größer 5V mit einem DC-DC Wandler zu bestücken 
+### Folgende Bedingungen sind zu erfüllen [HwRev < 2.5 / HwRev >= 2.5]
+  * JP28 / R61 [Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss **für höhere Versorgungsspannungen** größer 5V getrennt werden
+  * JP29 / R91 & JP25 [Relais-Spannungsversorgung]
+    * Beim Einsatz von 5V Relais ist keine Änderung an diesen Jumpern notwendig
+    * Höhere Versorgungsspannung der Relais gewünscht
+      * Hw-Rev < 2.5
+        * Beim Einsatz von Relais höherer Spannung, die Verbindung 2-1 trennen und 3-2 mit dem Lötkolben überbrücken<br>
+        Hinweis: Beim BSC V2.3 ist die Beschriftung der Jumper von JP29 falsch! Aufgedruckt ist 1 links, aber 1 ist auf der rechten Seite.
+      * Hw-Rev >= 2.5
+        * Widerstand R91 entfernen und Lötjumper JP25 setzen.
+  * U19 ist für eine **höhere Versorgungsspannung** größer 5V mit einem DC-DC Wandler zu bestücken 
     * bis 27V Eingangsspannung kann z.B. LMO78_05-1.0 verwendet werden. 
 	* ansonsten ist ein passender DC-DC Wandler abhängig von der Eingangsspannung zu verwenden
 	* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers. Auf Polarität achten!
