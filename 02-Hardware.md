@@ -40,7 +40,7 @@ Im oberen Beispiel wäre dies die Akku-Spannungsversorgung.
     * bis 27V Eingangsspannung kann z.B. LMO78_05-1.0 verwendet werden. 
 	* ansonsten ist ein passender DC-DC Wandler abhängig von der Eingangsspannung zu verwenden
 	* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers. Auf Polarität achten!
-    * Wenn 5V Relais verwendet werden, bitte beachten, dass diese durch den Spannungsregler U19 mitversorgt werden, daher >1A DC-DC Wandler verwenden
+    * Wenn 5V Relais verwendet werden, bitte beachten, dass diese durch den Spannungsregler U19 mitversorgt werden, daher >=1A DC-DC Wandler verwenden
     * Hier ein Beispiel der U19 Bestückung:<br>
 _<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ddfbbd90-d21a-4aec-afb4-b1d45bc185b6" width="600">
 
