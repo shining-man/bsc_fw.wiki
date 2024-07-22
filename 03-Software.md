@@ -14,7 +14,9 @@ Bei den ESP32-Dev-Boards ist meistens direkt ein USB-Port vorhanden. Spätere Up
 * Vor dem Flashen der Firmware muss das Board in den Download-Modus versetzt werden. Hierzu die Spannungsversorgung trennnen, dem Jumper J4 stecken und die Spannungsversorgung wieder einschalten. Nach erfolgreichem Flashen muss der Jumper J4 wieder entfernt werden, damit das Board normal anläuft.
 * Wenn PCB Version >= V2.3: Der Jumper J6 darf während des Flashens nicht gesteckt werden, muss aber anschließend wieder gesteckt werden.
 
-## Nutzen des Hersteller-Download-Tools (only Windows)
+## Flash-Möglichkeiten
+
+### Nutzen des Hersteller-Download-Tools (only Windows)
 * Die Software zum Flashen (Flash Download Tools) kann von der Hersteller-Webseite des ESP32 bezogen werden.<br>
 Link: https://www.espressif.com/en/support/download/other-tools
   * Die Einstellungen in dem Download-Tool wie in den folgenden Screenshot zu sehen vornehmen:<br>
@@ -25,17 +27,16 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ## Flashen mit dem esptool (Linux, Windows)
 `esptool.py  --port /dev/ttyUSB0 --chip auto write_flash -ff 80m -fm dio 0x01000 bootloader.bin 0x08000 partitions.bin  0x0e000 boot_app0.bin 0x10000 firmware.bin`
 
-## Flashen mit ESP Webtool
-In Chrome Browsern kann man einfach die Firmware über ein Online Tool aus dem Browser flashen. 
-
-Nach Verbindung mit dem Controller (meist 230400 baud) sollte der ESP ersteinmal mit 'erase' gelöscht werden. Danach die 4 Dateien des aktuellen Firmware Zip-Files mit den Zieladressen angeben und flashen: 
+## Flashen über den Browser
+Bei Verwendung eines Chrome Browsers kann auch das durch Adafruit zu Verfügung gestelltes [Online-Tool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/) zum Flashen verwendet werden.<br>
+<br>
+Zu definierende Baudrate, je nach Konverter - 230400baud.<br>
+Nach erfolgreicher Verbindung zu dem Controller sollte der ESP erst einmal mit 'erase' gelöscht werden. Danach die 4 Dateien des aktuellen Firmware Zip-Files mit den passenden Zieladressen angeben und flashen: 
 
 * bootloader.bin - 0x1000
 * partitions.bin - 0x8000
 * boot_app0.bin - 0xe0000
 * firmware.bin - 0x10000
-
-Link: https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
 
 # Verbinden mit dem BSC bei einer programmierten Platine
 * Beim ersten Start der Firmware stellt der BSC einen Accesspoint mit dem Namen "BSC" zur Verfügung.
