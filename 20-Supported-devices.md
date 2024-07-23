@@ -49,6 +49,29 @@
 | Growatt SPF5000ES |  |
 | Goodwe GW5048ES |  |
 
+## Victron MP2 48/5000/70
+
+### Physische Verbindung der Komponenten
+MP2 <-> MK3-USB-Adapter <-> VenusOS (z.B. RaspberryPi+CAN,RS485-Shild) <br>
+BSC (CAN) <-> RaspberryPi+CAN-Shild <br> <br>
+Bei CAN: H auf H, L auf L, GND auf GND
+
+### Einstellungen BSC
+Einstellungen -> Wechselrichter&Laderegelung (Inverter) -> Allgemein <br>
+![image](https://github.com/user-attachments/assets/5ebcd617-b483-4c9a-a8a7-ca8ee6cbd27c)
+
+### Einstellungen VenusOs
+Menü -> Settings -> Services -> can[0,1,2,3,...] -> Can Bus-Profile <br>
+![image](https://github.com/user-attachments/assets/deb8e405-e795-4172-9880-f21d2bdc643b) <br>
+Network status wenn alles klappt <br>
+![image](https://github.com/user-attachments/assets/1fbc7993-e73e-4d0a-8910-dbff73f8036a) <br>
+siehe da <br>
+![image](https://github.com/user-attachments/assets/25bb9ec6-0239-40a2-bb57-666fadc6f0b4)
+
+### BSC Log wenn Inverter erkannt wurde
+![image](https://github.com/user-attachments/assets/65ed5992-ad5b-44f8-bcee-043cabfab5e4)
+
+
 ## Growatt SPF5000ES
 
 Anbindung erfolgt über CAN-Bus.<br>
