@@ -56,25 +56,11 @@ MP2 <-> MK3-USB-Adapter <-> VenusOS (z.B. RaspberryPi+CAN,RS485-Shild) <br>
 BSC (CAN) <-> RaspberryPi+CAN-Shild <br> <br>
 Bei CAN: H auf H, L auf L, GND auf GND <br>
 
-|CAN|[Victron VE.Can](https://www.victronenergy.com/live/battery_compatibility:can-bus_bms-cable)|
+|CAN|[Victron VE.Can Port](https://www.victronenergy.com/live/battery_compatibility:can-bus_bms-cable)|
 |---|---|
 |CAN-GND|Pin 3|
 |CAN-L|Pin 8|
 |CAN-H|Pin 7|
-<br>
-
-Bei RJ45 Steckern gibt es 2 relevante [Standards](https://de.wikipedia.org/wiki/TIA-568A/B)<br>
-
-|Pin|Paarnummer-568A|Paarnummer-568B|
-|---|---|---|
-|1|3|2|
-|2|3|2|
-|3|2|3|
-|4|1|1|
-|5|1|1|
-|6|2|3|
-|7|4|4|
-|8|4|4|
 <br>
 
 ### Einstellungen BSC
