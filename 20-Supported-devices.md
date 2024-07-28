@@ -65,7 +65,7 @@ Bei CAN: H auf H, L auf L, GND auf GND <br>
 
 Bei RJ45 Steckern gibt es 2 relevante [Standards](https://de.wikipedia.org/wiki/TIA-568A/B)<br>
 
-|Pin|568A|568B|
+|Pin|Paarnummer-568A|Paarnummer-568B|
 |---|---|---|
 |1|3|2|
 |2|3|2|
