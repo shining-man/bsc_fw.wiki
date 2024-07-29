@@ -1,4 +1,4 @@
-# Wechselrichter (CAN)
+# Unterstützte Wechselrichter (getestet)
 | BMS | Bemerkung |
 | ------------ | ------------ |
 | Deye SUN-12K-SG04LP3-EU |  |
