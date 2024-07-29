@@ -1,34 +1,34 @@
 # Serial BMS
-##  Jiabaida/JBD
+**Jiabaida/JBD**
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | JBD-DP24S002 | ? | ? |
 
-## JK
+**JK**
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | JK-B2A20S20P | V11.XW | 11.25H |
 | JK-B2A24S20P | V10.XW | V10.09 |
 
-##  Seplos
+**Seplos**
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | Seplos       | 10C |  |
 | Seplos       | 10E | 16.4 |
 | Seplos V3    |  |  |
 
-##  Sylcin (z.B. Taico Akku)
+**Sylcin (z.B. Taico Akku)**
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | Sylcin       | ? | ? |
 
-##  Gobel
+**Gobel**
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | GP-SR1-RN150 | ? | |
 | GP-SR1-PC200<br>(needs testing) | ? | | 
 
-##  DALY
+**DALY**
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 |  |  | |
@@ -40,7 +40,7 @@
 | NEEY Balancer 4A | 2.8.0 | 1.2.3 |
 
 
-# Seplos BMS (Anschlussmöglichkeiten)
+# Seplos BMS
 
 Der BSC unterstützt sowohl den Anschluss eines einzigen Seplos Gerätes als auch die Seplos Daisy-Chain, in der mehrere Systeme parallel geschaltet werden können. Dabei wird nur ein serieller Anschluss am BSC verbraucht. 
 
