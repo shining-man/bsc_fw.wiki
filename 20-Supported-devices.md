@@ -67,7 +67,7 @@ Bei CAN: H auf H, L auf L, GND auf GND <br>
 Einstellungen -> Wechselrichter&Laderegelung (Inverter) -> Allgemein <br>
 ![image](https://github.com/user-attachments/assets/5ebcd617-b483-4c9a-a8a7-ca8ee6cbd27c) <br>
 Die Option "Send extended data" hat nur in Verbindung mit dem [dbus-bsc-can](https://github.com/shining-man/dbus-bsc-can) eine Funktion. <br>
-In Verbindung mit einem CerboGX ist die Option nicht zu empfehlen, da er zu wenig Performance hat. <br>
+In Verbindung mit einem CerboGX ist die Option **nicht zu empfehlen**, da er zu wenig Performance hat und es dadurch zu Problemen kommen kann. <br>
 
 ### Einstellungen VenusOs
 Menü -> Settings -> Services -> can[0,1,2,3,...] -> Can Bus-Profile <br>
