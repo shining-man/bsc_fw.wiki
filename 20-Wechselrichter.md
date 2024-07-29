@@ -8,7 +8,7 @@
 | Growatt SPF5000ES |  |
 | Goodwe GW5048ES |  |
 
-## Victron MP2 48/5000/70 (Die anderen vermutlich auch?)
+# Victron MP2 48/5000/70 (Die anderen vermutlich auch?)
 
 ### Physische Verbindung der Komponenten
 MP2 <-> MK3-USB-Adapter <-> VenusOS (z.B. RaspberryPi+CAN,RS485-Shild) <br>
@@ -40,7 +40,7 @@ siehe da <br>
 ![image](https://github.com/user-attachments/assets/65ed5992-ad5b-44f8-bcee-043cabfab5e4)
 
 
-## Growatt SPF5000ES
+# Growatt SPF5000ES
 
 Anbindung erfolgt über CAN-Bus.<br>
 Als CAN-Protokoll im BSC muss das Pylontech-Protokoll definiert werden (Deye...).<br>
@@ -54,7 +54,7 @@ Nun sollte der SOC usw. abrufbar sein.
 ![Growarr merge](https://github.com/shining-man/bsc_fw/assets/35748555/a7c893e3-5a5a-4356-957a-5c6bb4d5a2b1)
 
 
-##  Goodwe GW5048ES
+#  Goodwe GW5048ES
 
 Anbindung BSC <> Wechselrichter über CAN-Bus<br><br>
 CANbus Inverter-Protokoll im BSC: "Deye"<br>
