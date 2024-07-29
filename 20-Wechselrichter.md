@@ -8,7 +8,8 @@
 | Growatt SPF5000ES |  |
 | Goodwe GW5048ES |  |
 
-# Victron MP2 48/5000/70 (Die anderen vermutlich auch?)
+# Victron MP2 48/5000/70 
+**(Die anderen vermutlich auch?)**
 
 ### Physische Verbindung der Komponenten
 MP2 <-> MK3-USB-Adapter <-> VenusOS (z.B. RaspberryPi+CAN,RS485-Shild) <br>
