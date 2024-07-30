@@ -29,6 +29,8 @@ Einstellungen -> Wechselrichter&Laderegelung (Inverter) -> Allgemein <br>
 Die Option "Send extended data" hat nur in Verbindung mit dem [dbus-bsc-can](https://github.com/shining-man/dbus-bsc-can) eine Funktion. <br>
 In Verbindung mit einem CerboGX ist die Option **nicht zu empfehlen**, da er zu wenig Performance hat und es dadurch zu Problemen kommen kann. <br>
 
+- in seltenen Fällen (soc = 0% für ca.30s) hilft es "send extended Data" auszuschalten. 
+
 ### Einstellungen VenusOs
 Menü -> Settings -> Services -> can[0,1,2,3,...] -> Can Bus-Profile <br>
 ![image](https://github.com/user-attachments/assets/deb8e405-e795-4172-9880-f21d2bdc643b) <br>
