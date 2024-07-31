@@ -63,7 +63,7 @@ Nachfolgend werden die Anschlussmöglichkeiten grafisch dargestellt:
 
 Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich. 
 
-* Die Adressierung 1 aufwärts (ohne lücken) über die Dipschalter einstellen. 
+* Die Adressierung 1 aufwärts (ohne lücken) über die Dipschalter einstellen. Hierbei beachten, dass 0000 = Adresse 1, 0001 = Adresse 2 ist!
 * BSC mit der Schnittstelle RS485-1 (nicht RS485-2) verbinden. 
 * Jeder weitere Akku muss auch parallel an den jeweiligen RS485-1 angeklemmt werden. 
 * Beim RS485-1 wird immer Pin 4 und 5 verwendet. 
