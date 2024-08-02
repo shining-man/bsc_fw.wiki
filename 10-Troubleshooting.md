@@ -50,3 +50,7 @@ Nun sollten am Multimeter 60Ohm angezeigt werden.<br>
 Bei einer CAN-Schnittstelle müssen immer "CAN_H mit der Gegenseite CAN_H" und "CAN_L mit der Gegenseite CAN_L" angeschlossen werden.
 Dies ist zu prüfen.<br>
 Weiterhin ist das GND-Signal beidseitig zu kontaktieren.
+
+# Serial 2 ohne Funktion
+Bitte schauen Sie, ob der Jumper J6 auf der Platine gesetzt wurde.<br>
+Dieser Kontakt ist nur für einen kompletten Flash-Vorgang von Nöten und sollte sonst geschlossen sein.
