@@ -234,9 +234,26 @@ Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der
 
 In dieser Sektion können Sie neben der Definierung des angeschlossenen Inverters, das Lade- und Entladehandling definieren.<br>
 Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" eingestellten Werte angewendet.<br>
-Das "DEYE" genannte CAN-Bus-Protokoll ist kompatibel mit allen Pylontech kompatiblen Geräten wie z.B. auch Growatt.<br>
-Weiterhin kann mit der Funktion "Trigger bei SoC" externe Gerät je nach SoC-Wert geschalten werden.<br>
 
+### CANbus
+Hier kann man das in Richtung Inverter zu nutzende Protokoll definieren.<br>
+Das "Pylontech" genannte CAN-Bus-Protokoll ist kompatibel mit allen kompatiblen Geräten wie z.B. auch Deye, Growatt.<br>
+
+### Batterypack Settings
+Einen Lade- oder Entlade-Überstrom bei einzeln weg geschalteten Battery-Packs kann mit dieser Funktion verhindern werden.<br>
+<br>
+Das BSC darf einen zuvor definierten maximalen Lade- und Entladestrom an die Inverter senden.<br>
+Dieser Strom ist von Ihnen, je nach Anzahl parallel angebundener Packs, zu definieren.<br>
+Wenn nun ein BMS oder Schütz der Packs anschlägt und dieses vom Netz nimmt, würden die anderen Packs dessen Strom aufgeteilt erhalten und so möglicherweise in einen Überstrom Bereich gelangen.<br>
+Um dies zu verhindern, können Sie mit dieser Einstellung einen maximalen Strom pro Pack definieren.<br>
+Das BSC kümmert sich bei Abfall eines Packs dann automatisch darum, den maximal Strom auf die Summen der noch vorhandenen Packs zu begrenzen.<br>
+<br>
+Beispiel:<br>
+Sie haben einen generellen maximalen Ladestrom von 180A eingestellt und haben drei Packs mit jeweils max. 100A definiert.<br>
+Wenn nun ein Pack ausfallen würde, wären Sie mit möglichen 200A noch in einem gültigen Bereich.<br>
+Ein weiterer Ausfall würde den Ladecontroller automatisch auf 100A limitieren, um für den noch verbleibenden Pack keinen Überstrom auszulösen.<br>
+
+### Derzeit aktive Drosselung
 Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
 Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/restapi).<br>
 
@@ -246,6 +263,7 @@ Die dargestellten "cc_"-Werte und "dc_"-Werte stellen den durch die jeweilige La
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/80e138f7-1811-4c1f-a88c-5052e01e40eb" width="350"><br>
 
 ### Trigger bei SoC
+Mit dieser Funktion kann man beispielsweise externe Gerät je nach SoC-Wert schalten.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/48b206df-fa1c-48c5-a2d3-371c1b5bc956" width="950"><br><br>
 
 **Zwei Beispiele hierzu:**<br><br>
