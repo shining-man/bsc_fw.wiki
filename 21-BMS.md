@@ -76,3 +76,10 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich.
 
 Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
+# JK Inverter BMS
+Zuordnung der Temperatursensoren:
+| BSC | BMS |
+| ------------ | ------------ |
+| 0 | T1 |
+| 1 | T2 |
+| 2 | T4/T5; Der Wert entspricht immer dem höhrere Wert von T4 und T5 |
