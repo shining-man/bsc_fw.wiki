@@ -77,6 +77,17 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich.
 Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
 # JK Inverter BMS
+
+Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich (wie bei Seplos)
+
+* Die Adressierung 1 aufwärts (ohne lücken) über die Dipschalter einstellen. 
+* Die Akkus mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
+* Das BSC dann auch einem der freien rechten RJ45-Anschlüssen an der Serial2-Schnittstelle verbinden
+* Bei einer Neuinstallation nicht vergessen, den J6 am BSC stecken (brücken)
+* Im BSC unter Serial2 "JK Inverter BMS" auswählen
+* Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen
+* Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
+
 Zuordnung der Temperatursensoren:
 | BSC | BMS |
 | ------------ | ------------ |
