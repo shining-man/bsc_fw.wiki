@@ -237,20 +237,20 @@ Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" ein
 
 ### CANbus
 Hier kann man das in Richtung Inverter zu nutzende Protokoll definieren.<br>
-Das "Pylontech" genannte CAN-Bus-Protokoll ist kompatibel mit allen kompatiblen Geräten wie z.B. auch Deye, Growatt.<br>
+Das "Pylontech" genannte CAN-Bus-Protokoll wird bei vielen Invertern unterstützt und ist z.B. mit Deye, Growatt nutzbar.<br>
 
 ### Batterypack Settings
 Einen Lade- oder Entlade-Überstrom bei einzeln weg geschalteten Battery-Packs kann mit dieser Funktion verhindern werden.<br>
 <br>
-Das BSC darf einen zuvor definierten maximalen Lade- und Entladestrom an die Inverter senden.<br>
+Das BSC kann einen zuvor definierten maximalen Lade- und Entladestrom an die Inverter senden.<br>
 Dieser Strom ist von Ihnen, je nach Anzahl parallel angebundener Packs, zu definieren.<br>
-Wenn nun ein BMS oder Schütz der Packs anschlägt und dieses vom Netz nimmt, würden die anderen Packs dessen Strom aufgeteilt erhalten und so möglicherweise in einen Überstrom Bereich gelangen.<br>
+Wenn nun ein BMS oder Schütz des Packs anschlägt und diesen vom Netz nimmt, würden die anderen Packs dessen Strom aufgeteilt je nach verbleibender Pack Anzahl erhalten und so möglicherweise in einen Überstrombereich gelangen.<br>
 Um dies zu verhindern, können Sie mit dieser Einstellung einen maximalen Strom pro Pack definieren.<br>
 Das BSC kümmert sich bei Abfall eines Packs dann automatisch darum, den maximal Strom auf die Summen der noch vorhandenen Packs zu begrenzen.<br>
 <br>
 Beispiel:<br>
 Sie haben einen generellen maximalen Ladestrom von 180A eingestellt und haben drei Packs mit jeweils max. 100A definiert.<br>
-Wenn nun ein Pack ausfallen würde, wären Sie mit möglichen 200A noch in einem gültigen Bereich.<br>
+Wenn nun ein Pack ausfallen würde, wären Sie mit den zulässigen 200A noch in einem gültigen Bereich.<br>
 Ein weiterer Ausfall würde den Ladecontroller automatisch auf 100A limitieren, um für den noch verbleibenden Pack keinen Überstrom auszulösen.<br>
 
 ### Derzeit aktive Drosselung
