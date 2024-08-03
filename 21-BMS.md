@@ -10,7 +10,7 @@
 | JK-B2A20S20P | V11.XW | 11.25H |
 | JK-B2A24S20P | V10.XW | V10.09 |
 | JK-PB1A16S15P | V14 | V14.20 |
-| JK-PB1A16S15P | V15 | V15.27 |
+| JK-PB1A16S15P | V15 | V15.17 |
 
 **Seplos**
 | Typ | HW-Version | SW-Version |
