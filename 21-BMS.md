@@ -84,9 +84,22 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich (wie bei Seplos
 * Die Akkus mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
 * Das BSC dann auch mit einem der freien rechten RJ45-Anschlüssen an der Serial2-Schnittstelle verbinden
 * Bei einer Neuinstallation nicht vergessen, den J6 am BSC stecken (brücken)
-* Im BSC unter Serial2 "JK Inverter BMS" auswählen
-* Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen
+* Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
+![grafik](https://github.com/user-attachments/assets/5c5fcc8d-c74c-4cfc-a045-56c89ec1e926)
+
+* Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 5 Packs mit der DIP ID 1,2,3,4,5
+![grafik](https://github.com/user-attachments/assets/192d57b5-d007-4653-a069-c8e0ebcb54a3)
+
 * Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
+
+![grafik](https://github.com/user-attachments/assets/36cdd0e0-dabf-4d18-9ea5-89f477cdb02f)
+
+* Für die Übertragung der Daten per CAN an z.B. Victron CerboGX unter Einstellungen -> Wechselrichter & Laderegelung -> Allgemein die Einstellungen für die Datenübertragung per CAN festlegen. 
+> * BMS Canbus enable
+> * Datenquelle (Master) auswählen (darauf bezieht sich z.B. die Temperatur unter dem Punkt "Battery Temperature" an Victron gesendet werden, die Max und Min Temperaturen über alle Packs hinweg, bleiben davon unberührt)
+> * Valuehandling Multi-BMS festlegen um z.B. den Mittelwert aller SoC der verschiedenen Packs zu übertragen
+![grafik](https://github.com/user-attachments/assets/48a434d5-990d-4107-aa09-17276f7af0d5)
+
 
 Zuordnung der Temperatursensoren:
 | BSC | BMS |
@@ -94,3 +107,4 @@ Zuordnung der Temperatursensoren:
 | 0 | T1 |
 | 1 | T2 |
 | 2 | T4/T5; Der Wert entspricht immer dem höhrere Wert von T4 und T5 |
+
