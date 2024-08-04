@@ -89,51 +89,56 @@ Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
 ## JK Inverter
 
-Der Anschluss des JK Inverter BMS ist über die RJ45 Buchse (als Serial 2), mit einem herkömmlichen Patchkabel, vom BSC möglich (einzeln aber auch als DaisyChain mit mehreren JK-BMS). 
-Dabei werden alle BMS als Slave fortlaufend adressiert (ab DIP Adresse 1).
-Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr an ein BMS vergeben werden).
+Das JK Inverter BMS kann mit einem handelsüblichen RJ45-Patchkabel mit dem BSC verbunden werden.<br>
+Dieser BSC-Port wird in der Software mit "Serial 2" benannt. Für die Benutzung dieser Schnittstelle muss JP6 geschlossen sein.<br>
+Einzelne BMS, wie auch eine MultiPack-Konfiguration über DaisyChain ist möglich.<br>
 
+### Adressierung
+Das BSC übernimmt die Rolle des Masters, die DIP Adresse 0 darf dadurch also nicht mehr an ein BMS vergeben werden.
 
+#### Einzel-Pack-Konfiguration
+* Das einzelne Pack bekommt die Adresse 1
+
+#### MultiPack-Konfiguration
+* Bei dieser Konfiguration werden alle BMS als Slaves fortlaufend adressiert - Erstes Pack bekommt DIP Adresse 1.<br>
+Keine Adresse darf hierbei übersprungen werden.
 
 ### Physikalische Verbindung 
 
 ![grafik](https://github.com/user-attachments/assets/87692756-2382-4a74-b86c-cb29d1f6f858)
 
-* Die Adressierung: DIP Stellung ab 1 aufwärts fortlaufend vergeben ohne eine Adresse zu überspringen. 
-* Bei mehreren JK-BMS: Die JK BMS mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
-* Den BSC von der RJ45 Buchse mit einem Patchkabel zu einem der freien rechten RJ45-Anschlüsse des JK-BMS, verbinden
-* Bei einer Neuinstallation den Jumper J6 am BSC stecken (brücken)
+#### Einzel-Pack-Konfiguration
+* Das JK BMS wird mit einem Patchkabel von einem rechten RJ45-Anschluss mit dem BSC verbunden.
 
-### Kommunikation zum BSC konfigurieren 
+#### MultiPack-Konfiguration
+Um eine DaisyChain Verbindung zu schaffen, sind folgende Dinge anzuschließen:
+* Alle AkkuPacks über die rechten RJ45-Buchsen miteinander in Reihe verbinden
+* Den BSC mit einem Patchkabel zu einem der freien rechten RJ45-Anschlüsse des JK-BMS verbinden
 
-* Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen. Es ist auch bei mehreren BMS nur die Konfiguration für Serial2 nötig. 
+### RS485 Datenübertragung (BMS) in der BSC-Software konfigurieren 
+* Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 das "JK Inverter BMS" auswählen. Da nur eine Schnittstelle für mehrere Packs als DaisyChain genutzt wird, ist auch bei mehreren BMS nur die Konfiguration für Serial2 nötig. 
 
-* Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 3 Packs mit der DIP ID 1,2,3...
-![grafik](https://github.com/user-attachments/assets/1b4076ab-c2f3-49ba-a09f-5b3d56f3837b)
+* Auf der gleichen Seite, etwas weiter unten, ist die Anzahl der angeschlossenen Packs zu definieren. <br>
+Ein Beispiel für 3 Packs mit der DIP-Adresse 1,2,3:<br><img src="https://github.com/user-attachments/assets/1b4076ab-c2f3-49ba-a09f-5b3d56f3837b" width="550">
 
-* Danach ist jedes Pack im BSC zu finden (Livedaten -> BMS Daten). Akku 1 -> BMS(2), Akku 2 -> BMS(3), ... 
+* Danach sollte jedes Pack im BSC z.B. unter den Livedaten -> BMS Daten zu finden sein.<br>Akku 1 -> BMS(2), Akku 2 -> BMS(3)... 
 
-
-### Datenübertragung per CAN konfigurieren
-
-
-* Für die Übertragung der Daten per CAN an z.B. Victron CerboGX unter Einstellungen -> Wechselrichter & Laderegelung -> Allgemein die Einstellungen für die Datenübertragung per CAN festlegen:
- 1. BMS Canbus enable
+### CAN Datenübertragung (Inverter) konfigurieren
+Für die Übertragung der Daten per CAN an z.B. ein Victron CerboGX, müssen Sie unter "Einstellungen -> Wechselrichter & Laderegelung -> Allgemein" folgende Einstellungen vornehmen:
+ 1. BMS Canbus enable selektieren
  2. CAN Protokoll auswählen z.B. VICTRON
- 3. Datenquelle (Master) auswählen (darauf bezieht sich z.B. die Temperatur unter dem Punkt "Battery Temperature" an Victron gesendet werden, die Max und Min Temperaturen über alle Packs hinweg, bleiben davon unberührt) und für jedes weitere BMS unter "+Datenquelle" eine weitere Serielle Schnittstelle entsprechend auswählen.
- 4. Valuehandling Multi-BMS festlegen um z.B. den Mittelwert aller SoC der verschiedenen Packs zu übertragen
-![grafik](https://github.com/user-attachments/assets/48a434d5-990d-4107-aa09-17276f7af0d5)
-
+ 3. Nun die "Datenquelle (Master)" auf Serial 2 definieren
+ 4. Bei "Valuehandling Multi-BMS" festlegen um z.B. den SoC-Mittelwert aller BMS zu übertragen
+<img src="https://github.com/user-attachments/assets/48a434d5-990d-4107-aa09-17276f7af0d5" width="550">
 
 ### Besonderheiten
-
 #### Zuordnung der Temperatursensoren
 
-Das JK-Inverter BMS besitzt für die Zellen 4 Temperatursensoren. Diese werden am BSC wie folgt zugeordnet:
+Das JK-Inverter BMS besitzt vier anschließbare Temperatursensoren. Diese werden in der BSC-Software wie folgt zugeordnet:
 
-| BSC | BMS |
+| BSC ID| BMS |
 | ------------ | ------------ |
 | 0 | T1 |
 | 1 | T2 |
-| 2 | T4/T5; Der Wert entspricht immer dem höhrere Wert von T4 und T5 |
+| 2 | T4/T5<br>Dieser Wert entspricht immer dem höheren Wert von T4 und T5 |
 
