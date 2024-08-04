@@ -78,7 +78,7 @@ Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
 # JK Inverter BMS
 
-Der Anschluss des JK Inverter BMS ist über die RJ45 Buchse (als Serial 2) vom BSC möglich (einzeln aber auch als DaisyChain mit mehreren JK-BMS). 
+Der Anschluss des JK Inverter BMS ist über die RJ45 Buchse (als Serial 2), mit einem herkömmlichen Patchkabel, vom BSC möglich (einzeln aber auch als DaisyChain mit mehreren JK-BMS). 
 Dabei werden alle BMS als Slave fortlaufend adressiert (ab DIP Adresse 1).
 Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr an ein BMS vergeben werden).
 
@@ -90,12 +90,12 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 
 * Die Adressierung: DIP Stellung ab 1 aufwärts fortlaufend vergeben ohne eine Adresse zu überspringen. 
 * Bei mehreren JK-BMS: Die JK BMS mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
-* Den BSC von der RJ45 Buchse mit einem der freien rechten RJ45-Anschlüsse des JK-BMS, verbinden
+* Den BSC von der RJ45 Buchse mit einem Patchkabel zu einem der freien rechten RJ45-Anschlüsse des JK-BMS, verbinden
 * Bei einer Neuinstallation den Jumper J6 am BSC stecken (brücken)
 
 ## Kommunikation zum BSC konfigurieren 
 
-* Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
+* Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen. Es ist auch bei mehreren BMS nur die Konfiguration für Serial2 nötig. 
 
 * Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 3 Packs mit der DIP ID 1,2,3...
 ![grafik](https://github.com/user-attachments/assets/1b4076ab-c2f3-49ba-a09f-5b3d56f3837b)
