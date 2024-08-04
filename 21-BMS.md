@@ -128,7 +128,7 @@ Für die Übertragung der Daten per CAN an z.B. ein Victron CerboGX, müssen Sie
  1. BMS Canbus enable selektieren
  2. CAN Protokoll auswählen z.B. VICTRON
  3. Nun die "Datenquelle (Master)" auf Serial 2 definieren
- 4. Bei "Valuehandling Multi-BMS" festlegen um z.B. den SoC-Mittelwert aller BMS zu übertragen
+ 4. Unter "Valuehandling Multi-BMS" festlegen, wie der SoC zu übertragen / berechnen ist. "Mittelwert" z.B. übergibt den Mittelwert über alle angeschlossenen BMS.
 <img src="https://github.com/user-attachments/assets/48a434d5-990d-4107-aa09-17276f7af0d5" width="550">
 
 ### Besonderheiten
