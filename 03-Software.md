@@ -230,17 +230,17 @@ Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der
   *  Wert 2: -
 
 ## Inverter
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/8cd0fb75-0360-4da1-af3e-84b9b319aa38" width="950"><br>
-
 In dieser Sektion können Sie neben der Definierung des angeschlossenen Inverters, das Lade- und Entladehandling definieren.<br>
 Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" eingestellten Werte angewendet.<br>
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/8cd0fb75-0360-4da1-af3e-84b9b319aa38" width="950"><br>
 
-### CANbus
+### General
+#### CANbus
 Hier kann man das in Richtung Inverter zu nutzende Protokoll definieren.<br>
 Das "Pylontech" genannte CAN-Bus-Protokoll wird bei vielen Invertern unterstützt und ist z.B. mit Deye, Growatt nutzbar.<br>
 Die Einstellung "Send extended data" ist nur unter Umständen für eine angeschlossene Victron Anlage nutzbar. Weitere Informationen sind [hier](https://github.com/shining-man/bsc_fw/wiki/20-Wechselrichter#einstellungen-bsc) einsehbar.
 
-### Batterypack Settings
+#### Batterypack Settings
 Einen Lade- oder Entlade-Überstrom bei einzeln weg geschalteten Battery-Packs kann mit dieser Funktion verhindern werden.<br>
 <br>
 Das BSC kann einen zuvor definierten maximalen Lade- und Entladestrom an die Inverter senden.<br>
@@ -254,16 +254,7 @@ Sie haben einen generellen maximalen Ladestrom von 180A eingestellt und haben dr
 Wenn nun ein Pack ausfallen würde, wären Sie mit den zulässigen 200A noch in einem gültigen Bereich.<br>
 Ein weiterer Ausfall würde den Ladecontroller automatisch auf 100A limitieren, um für den noch verbleibenden Pack keinen Überstrom auszulösen.<br>
 
-### Derzeit aktive Drosselung
-Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
-Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/restapi).<br>
-
-Die Werte "setpointcc" (Ladestrom) und "setpoint_dcc" (Entladestrom) sind in mA dargestellt und müssen für auf Ampere zu kommen durch 10 geteilt werden.<br>
-Die dargestellten "cc_"-Werte und "dc_"-Werte stellen den durch die jeweilige Laderegelung limitierten Strom dar.
-
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/80e138f7-1811-4c1f-a88c-5052e01e40eb" width="350"><br>
-
-### Trigger bei SoC
+#### Trigger bei SoC
 Mit dieser Funktion kann man beispielsweise externe Gerät je nach SoC-Wert schalten.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/48b206df-fa1c-48c5-a2d3-371c1b5bc956" width="950"><br><br>
 
@@ -283,6 +274,17 @@ Hier triggert...<br>
 
 Das Ladegerät geht bei 0% an, bis die 25% erreicht sind und schaltet dann aus. Erst bei 10% und kleiner wird es wieder gestartet.<br>
 Somit hat man eine Hysterese von 15%.
+
+### Charge
+
+### Derzeit aktive Drosselung
+Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
+Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/restapi).<br>
+
+Die Werte "setpointcc" (Ladestrom) und "setpoint_dcc" (Entladestrom) sind in mA dargestellt und müssen für auf Ampere zu kommen durch 10 geteilt werden.<br>
+Die dargestellten "cc_"-Werte und "dc_"-Werte stellen den durch die jeweilige Laderegelung limitierten Strom dar.
+
+<img src="https://github.com/shining-man/bsc_fw/assets/35748555/80e138f7-1811-4c1f-a88c-5052e01e40eb" width="350"><br>
 
 ## Firmware-Update
 Ein Firmware-Update kann direkt über das Menü angestoßen werden.<br>
