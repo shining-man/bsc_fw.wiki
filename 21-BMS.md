@@ -79,7 +79,7 @@ Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 # JK Inverter BMS
 
 Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich (wie bei Seplos)
-![grafik](https://github.com/user-attachments/assets/243ad9a3-c908-4376-9a2f-c384b2dcd6a2)
+![grafik](https://github.com/user-attachments/assets/87692756-2382-4a74-b86c-cb29d1f6f858)
 
 
 * Die Adressierung 1 aufwärts (ohne Lücken) über die Dipschalter einstellen. 
