@@ -78,8 +78,8 @@ Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
 # JK Inverter BMS
 
-Der Anschluss von mehreren JK-BMS ist über Serial 2 vom BSC möglich. Dabei werden alle BMS als Slave adressiert, ab DIP Adresse 1.
-Der BSC übernimmt die Rolle des Masters, die DIP Adresse 0 darf also nicht mehr an die BMS vergeben wrden.
+Der Anschluss von mehreren JK-BMS ist über Serial 2 vom BSC möglich. Dabei werden alle BMS als Slave fortlaufend adressiert (ab DIP Adresse 1).
+Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr an ein BMS vergeben werden).
 
 ![grafik](https://github.com/user-attachments/assets/87692756-2382-4a74-b86c-cb29d1f6f858)
 
