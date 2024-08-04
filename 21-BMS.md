@@ -74,27 +74,31 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich.
 * Einstellen des Sylcin BMS unter Serial 2
 * Anzahl der Packs in den Einstellungen festlegen (siehe Bilder Seplos BMS)
 
-Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
+Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ... 
 
 # JK Inverter BMS
 
-Der Anschluss von mehreren JK-BMS ist über Serial 2 vom BSC möglich. Dabei werden alle BMS als Slave fortlaufend adressiert (ab DIP Adresse 1).
+Der Anschluss des JK Inverter BMS ist über Serial 2 vom BSC möglich (einzeln aber auch als DaisyChain mit mehreren JK-BMS). 
+Dabei werden alle BMS als Slave fortlaufend adressiert (ab DIP Adresse 1).
 Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr an ein BMS vergeben werden).
 
 ![grafik](https://github.com/user-attachments/assets/87692756-2382-4a74-b86c-cb29d1f6f858)
 
+## Physikalische Verbindung 
 
 * Die Adressierung: DIP Stellung ab 1 aufwärts fortlaufend vergeben ohne eine Adresse zu überspringen. 
-* Die JK BMS mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
-* Den BSC von der RJ45 Buchse mit einem der freien rechten RJ45-Anschlüsse des JK BMS, verbinden
+* Bei mehreren JK-BMS: Die JK BMS mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
+* Den BSC von der RJ45 Buchse mit einem der freien rechten RJ45-Anschlüsse des JK-BMS, verbinden
 * Bei einer Neuinstallation den Jumper J6 am BSC stecken (brücken)
 * Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
 
+## Datenübertragung per CAN konfigurieren
 
 * Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 3 Packs mit der DIP ID 1,2,3...
 ![grafik](https://github.com/user-attachments/assets/1b4076ab-c2f3-49ba-a09f-5b3d56f3837b)
 
-* Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
+* Danach ist jedes Pack im BSC zu finden (Livedaten -> BMS Daten). Akku 1 -> BMS(2), Akku 2 -> BMS(3), ... 
+
 
 * Für die Übertragung der Daten per CAN an z.B. Victron CerboGX unter Einstellungen -> Wechselrichter & Laderegelung -> Allgemein die Einstellungen für die Datenübertragung per CAN festlegen:
  1. BMS Canbus enable
