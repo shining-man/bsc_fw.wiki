@@ -79,7 +79,7 @@ Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 # JK Inverter BMS
 
 Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich (wie bei Seplos)
-![grafik](https://github.com/user-attachments/assets/fe0db352-2fab-499f-871f-ec380417e0a6)
+![grafik](https://github.com/user-attachments/assets/243ad9a3-c908-4376-9a2f-c384b2dcd6a2)
 
 
 * Die Adressierung 1 aufwärts (ohne Lücken) über die Dipschalter einstellen. 
@@ -89,8 +89,8 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich (wie bei Seplos
 * Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
 
 
-* Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 5 Packs mit der DIP ID 1,2,3...
-![grafik](https://github.com/user-attachments/assets/192d57b5-d007-4653-a069-c8e0ebcb54a3)
+* Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 3 Packs mit der DIP ID 1,2,3...
+![grafik](https://github.com/user-attachments/assets/1b4076ab-c2f3-49ba-a09f-5b3d56f3837b)
 
 * Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
