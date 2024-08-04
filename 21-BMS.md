@@ -1,10 +1,12 @@
-# Serial BMS
-**Jiabaida/JBD**
+# Unterstützte BMS
+
+## Serial BMS
+### Jiabaida/JBD
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | JBD-DP24S002 | ? | ? |
 
-**JK**
+### JK
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | JK-B2A20S20P | V11.XW | 11.25H |
@@ -12,37 +14,40 @@
 | JK-PB1A16S15P | V14 | V14.20 |
 | JK-PB1A16S15P | V15 | V15.17 |
 
-**Seplos**
+### Seplos
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | Seplos       | 10C |  |
 | Seplos       | 10E | 16.4 |
 | Seplos V3    |  |  |
 
-**Sylcin (z.B. Taico Akku)**
+### Sylcin (z.B. Taico Akku)
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | Sylcin       | ? | ? |
 
-**Gobel**
+### Gobel
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | GP-SR1-RN150 | ? | |
 | GP-SR1-PC200<br>(needs testing) | ? | | 
 
-**DALY**
+### DALY
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 |  |  | |
 
-# Bluetooth Devices
+## Bluetooth Devices
+
+### NEEY
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | NEEY Balancer 4A | 2.8.0 | 1.2.1 |
 | NEEY Balancer 4A | 2.8.0 | 1.2.3 |
 
+# Anbindungs-Beispiele
 
-# Seplos BMS
+## Seplos
 
 Der BSC unterstützt sowohl den Anschluss eines einzigen Seplos Gerätes als auch die Seplos Daisy-Chain, in der mehrere Systeme parallel geschaltet werden können. Dabei wird nur ein serieller Anschluss am BSC verbraucht. 
 
@@ -61,7 +66,7 @@ Nachfolgend werden die Anschlussmöglichkeiten grafisch dargestellt:
 
 ![BSC-Seplos-Multi-Config](https://github.com/shining-man/bsc_fw/assets/28876168/10e42f84-4c3d-47b4-b7b1-71515bf6e921)
 
-# Sylcin BMS
+## Sylcin
 
 Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich. 
 
@@ -76,7 +81,7 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich.
 
 Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ... 
 
-# JK Inverter BMS
+## JK Inverter
 
 Der Anschluss des JK Inverter BMS ist über die RJ45 Buchse (als Serial 2), mit einem herkömmlichen Patchkabel, vom BSC möglich (einzeln aber auch als DaisyChain mit mehreren JK-BMS). 
 Dabei werden alle BMS als Slave fortlaufend adressiert (ab DIP Adresse 1).
@@ -84,7 +89,7 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 
 
 
-## Physikalische Verbindung 
+### Physikalische Verbindung 
 
 ![grafik](https://github.com/user-attachments/assets/87692756-2382-4a74-b86c-cb29d1f6f858)
 
@@ -93,7 +98,7 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 * Den BSC von der RJ45 Buchse mit einem Patchkabel zu einem der freien rechten RJ45-Anschlüsse des JK-BMS, verbinden
 * Bei einer Neuinstallation den Jumper J6 am BSC stecken (brücken)
 
-## Kommunikation zum BSC konfigurieren 
+### Kommunikation zum BSC konfigurieren 
 
 * Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen. Es ist auch bei mehreren BMS nur die Konfiguration für Serial2 nötig. 
 
@@ -103,7 +108,7 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 * Danach ist jedes Pack im BSC zu finden (Livedaten -> BMS Daten). Akku 1 -> BMS(2), Akku 2 -> BMS(3), ... 
 
 
-## Datenübertragung per CAN konfigurieren
+### Datenübertragung per CAN konfigurieren
 
 
 * Für die Übertragung der Daten per CAN an z.B. Victron CerboGX unter Einstellungen -> Wechselrichter & Laderegelung -> Allgemein die Einstellungen für die Datenübertragung per CAN festlegen:
@@ -114,9 +119,9 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 ![grafik](https://github.com/user-attachments/assets/48a434d5-990d-4107-aa09-17276f7af0d5)
 
 
-## Besonderheiten
+### Besonderheiten
 
-### Zuordnung der Temperatursensoren
+#### Zuordnung der Temperatursensoren
 
 Das JK-Inverter BMS besitzt für die Zellen 4 Temperatursensoren. Diese werden am BSC wie folgt zugeordnet:
 
