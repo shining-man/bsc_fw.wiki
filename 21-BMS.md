@@ -4,15 +4,21 @@
 ### Jiabaida/JBD
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
-| JBD-DP24S002 | ? | ? |
+| JBD-DP24S002 |  |  |
 
 ### JK
+#### Smart-BMS
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
 | JK-B2A20S20P | V11.XW | 11.25H |
 | JK-B2A24S20P | V10.XW | V10.09 |
+
+#### Inverter-BMS
+| Typ | HW-Version | SW-Version |
+| ------------ | ------------ | ------------ |
 | JK-PB1A16S15P | V14 | V14.20 |
 | JK-PB1A16S15P | V15 | V15.17 |
+| JK-PB2A16S20P | V15 | V15.17 |
 
 ### Seplos
 | Typ | HW-Version | SW-Version |
@@ -24,13 +30,13 @@
 ### Sylcin (z.B. Taico Akku)
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
-| Sylcin       | ? | ? |
+| Sylcin       |  |  |
 
 ### Gobel
 | Typ | HW-Version | SW-Version |
 | ------------ | ------------ | ------------ |
-| GP-SR1-RN150 | ? | |
-| GP-SR1-PC200<br>(needs testing) | ? | | 
+| GP-SR1-RN150 |  | |
+| GP-SR1-PC200<br>(needs testing) |  | | 
 
 ### DALY
 | Typ | HW-Version | SW-Version |
