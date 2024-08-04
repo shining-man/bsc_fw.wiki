@@ -79,22 +79,24 @@ Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 # JK Inverter BMS
 
 Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich (wie bei Seplos)
+![grafik](https://github.com/user-attachments/assets/fe0db352-2fab-499f-871f-ec380417e0a6)
+
 
 * Die Adressierung 1 aufwärts (ohne Lücken) über die Dipschalter einstellen. 
 * Die Akkus mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
 * Das BSC dann auch mit einem der freien rechten RJ45-Anschlüssen an der Serial2-Schnittstelle verbinden
 * Bei einer Neuinstallation nicht vergessen, den J6 am BSC stecken (brücken)
 * Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
-![grafik](https://github.com/user-attachments/assets/5c5fcc8d-c74c-4cfc-a045-56c89ec1e926)
 
-* Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 5 Packs mit der DIP ID 1,2,3,4,5
+
+* Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 5 Packs mit der DIP ID 1,2,3...
 ![grafik](https://github.com/user-attachments/assets/192d57b5-d007-4653-a069-c8e0ebcb54a3)
 
 * Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
 * Für die Übertragung der Daten per CAN an z.B. Victron CerboGX unter Einstellungen -> Wechselrichter & Laderegelung -> Allgemein die Einstellungen für die Datenübertragung per CAN festlegen:
  1. BMS Canbus enable
- 2. Datenquelle (Master) auswählen (darauf bezieht sich z.B. die Temperatur unter dem Punkt "Battery Temperature" an Victron gesendet werden, die Max und Min Temperaturen über alle Packs hinweg, bleiben davon unberührt) und für jedes weitere BMS unter "+Datenquelle" eine weitere Serielle Schnittstelle auswählen.
+ 2. Datenquelle (Master) auswählen (darauf bezieht sich z.B. die Temperatur unter dem Punkt "Battery Temperature" an Victron gesendet werden, die Max und Min Temperaturen über alle Packs hinweg, bleiben davon unberührt) und für jedes weitere BMS unter "+Datenquelle" eine weitere Serielle Schnittstelle entsprechend auswählen.
  3. Valuehandling Multi-BMS festlegen um z.B. den Mittelwert aller SoC der verschiedenen Packs zu übertragen
 ![grafik](https://github.com/user-attachments/assets/48a434d5-990d-4107-aa09-17276f7af0d5)
 
