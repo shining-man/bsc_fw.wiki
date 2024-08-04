@@ -108,7 +108,12 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 ![grafik](https://github.com/user-attachments/assets/48a434d5-990d-4107-aa09-17276f7af0d5)
 
 
-Zuordnung der Temperatursensoren:
+## Besonderheiten
+
+### Zuordnung der Temperatursensoren
+
+Das JK-Inverter BMS besitzt für die Zellen 4 Temperatursensoren. Diese werden am BSC wie folgt zugeordnet:
+
 | BSC | BMS |
 | ------------ | ------------ |
 | 0 | T1 |
