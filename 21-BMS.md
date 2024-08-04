@@ -82,9 +82,11 @@ Der Anschluss des JK Inverter BMS ist über die RJ45 Buchse (als Serial 2) vom B
 Dabei werden alle BMS als Slave fortlaufend adressiert (ab DIP Adresse 1).
 Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr an ein BMS vergeben werden).
 
-![grafik](https://github.com/user-attachments/assets/87692756-2382-4a74-b86c-cb29d1f6f858)
+
 
 ## Physikalische Verbindung 
+
+![grafik](https://github.com/user-attachments/assets/87692756-2382-4a74-b86c-cb29d1f6f858)
 
 * Die Adressierung: DIP Stellung ab 1 aufwärts fortlaufend vergeben ohne eine Adresse zu überspringen. 
 * Bei mehreren JK-BMS: Die JK BMS mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
