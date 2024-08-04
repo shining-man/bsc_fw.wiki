@@ -88,16 +88,9 @@ Angeschlossen an BSC über Serial2 Schnittstelle.
 * L auf L
 * GND gibt es beim Solis nicht
 
-<br>
-|CAN|Test|
-|---|---|
-|CAN-GND|Pin 3|
-|CAN-L|Pin 8|
-|CAN-H|Pin 7|<br>
-
-Belegung CAN Anschluss Solis
-|CAN-L|Pin 5 (Blau/Weiß)|
-|CAN-H|Pin 4 (Blau)|
+Belegung CAN Anschluss Solis<br>
+|CAN-L|Pin 5 (Blau/Weiß)|<br>
+|CAN-H|Pin 4 (Blau)|<br>
 
 ### Einstellungen BSC
 Einstellungen -> Wechselrichter & Laderegelung (Inverter) -> Allgemein
