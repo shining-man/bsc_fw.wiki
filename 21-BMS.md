@@ -92,14 +92,18 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 * Bei mehreren JK-BMS: Die JK BMS mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
 * Den BSC von der RJ45 Buchse mit einem der freien rechten RJ45-Anschlüsse des JK-BMS, verbinden
 * Bei einer Neuinstallation den Jumper J6 am BSC stecken (brücken)
-* Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
 
-## Datenübertragung per CAN konfigurieren
+## Kommunikation zum BSC konfigurieren 
+
+* Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
 
 * Auf der gleichen Seite weiter unten unter Anzahl der Packs die Anzahl der angeschlossenen Akku-Packs eintragen, hier ein Beispiel für 3 Packs mit der DIP ID 1,2,3...
 ![grafik](https://github.com/user-attachments/assets/1b4076ab-c2f3-49ba-a09f-5b3d56f3837b)
 
 * Danach ist jedes Pack im BSC zu finden (Livedaten -> BMS Daten). Akku 1 -> BMS(2), Akku 2 -> BMS(3), ... 
+
+
+## Datenübertragung per CAN konfigurieren
 
 
 * Für die Übertragung der Daten per CAN an z.B. Victron CerboGX unter Einstellungen -> Wechselrichter & Laderegelung -> Allgemein die Einstellungen für die Datenübertragung per CAN festlegen:
