@@ -86,7 +86,7 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 
 * Die Adressierung: DIP Stellung ab 1 aufwärts fortlaufend vergeben ohne eine Adresse zu überspringen. 
 * Die JK BMS mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
-* Den BSC über RJ45, mit einem der freien rechten RJ45-Anschlüsse des JK BMS, verbinden
+* Den BSC von der RJ45 Buchse mit einem der freien rechten RJ45-Anschlüsse des JK BMS, verbinden
 * Bei einer Neuinstallation den Jumper J6 am BSC stecken (brücken)
 * Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
 
