@@ -92,8 +92,6 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich (wie bei Seplos
 
 * Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
-![grafik](https://github.com/user-attachments/assets/36cdd0e0-dabf-4d18-9ea5-89f477cdb02f)
-
 * Für die Übertragung der Daten per CAN an z.B. Victron CerboGX unter Einstellungen -> Wechselrichter & Laderegelung -> Allgemein die Einstellungen für die Datenübertragung per CAN festlegen. 
 > * BMS Canbus enable
 > * Datenquelle (Master) auswählen (darauf bezieht sich z.B. die Temperatur unter dem Punkt "Battery Temperature" an Victron gesendet werden, die Max und Min Temperaturen über alle Packs hinweg, bleiben davon unberührt)
