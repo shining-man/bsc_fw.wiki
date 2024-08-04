@@ -79,3 +79,25 @@ Eine Protokolleinstellung am Wechselrichter ist nicht nötig.
 BMS:<br>
 2x Seplos V2 konfiguriert auf Pylontech Protokoll.<br>
 Angeschlossen an BSC über Serial2 Schnittstelle.
+
+
+## Solis S5-EH1P
+
+### Physische Verbindung der Komponenten
+
+#### CAN-Verbindung
+* H auf H
+* L auf L
+* GND gibt es beim Solis nicht
+
+Belegung CAN Anschluss Solis
+|CAN-L|Pin 5 (Blau/Weiß)|
+|CAN-H|Pin 4 (Blau)|
+
+### Einstellungen BSC
+Einstellungen -> Wechselrichter & Laderegelung (Inverter) -> Allgemein
+Canbus -> Solis RHI auswählen -> Save
+BMS Canbus enable -> aktiveren -> Save
+
+### Einstellungen Solis
+Advanced Settings -> Storage Energy Set -> Battery Select -> Battery Module -> Pylon auswählen
