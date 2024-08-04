@@ -78,7 +78,7 @@ Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
 # JK Inverter BMS
 
-Der Anschluss des JK Inverter BMS ist über Serial 2 vom BSC möglich (einzeln aber auch als DaisyChain mit mehreren JK-BMS). 
+Der Anschluss des JK Inverter BMS ist über die RJ45 Buchse (als Serial 2) vom BSC möglich (einzeln aber auch als DaisyChain mit mehreren JK-BMS). 
 Dabei werden alle BMS als Slave fortlaufend adressiert (ab DIP Adresse 1).
 Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr an ein BMS vergeben werden).
 
