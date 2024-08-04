@@ -78,13 +78,15 @@ Danach ist jedes Pack im BSC zu finden. Akku 1 -> BMS(2), Akku 2 -> BMS(3), ...
 
 # JK Inverter BMS
 
-Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich (wie bei Seplos)
+Der Anschluss von mehreren JK-BMS ist über Serial 2 vom BSC möglich. Dabei werden alle BMS als Slave adressiert, ab DIP Adresse 1.
+Der BSC übernimmt die Rolle des Masters, die DIP Adresse 0 darf also nicht mehr an die BMS vergeben wrden.
+
 ![grafik](https://github.com/user-attachments/assets/87692756-2382-4a74-b86c-cb29d1f6f858)
 
 
-* Die Adressierung 1 aufwärts (ohne Lücken) über die Dipschalter einstellen. 
+* Die Adressierung: DIP Stellung ab 1 aufwärts fortlaufend vergeben ohne eine Adresse zu überspringen. 
 * Die Akkus mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
-* Das BSC dann auch mit einem der freien rechten RJ45-Anschlüssen an der Serial2-Schnittstelle verbinden
+* Den BSC über die RJ45 mit einem der freien rechten RJ45-Anschlüsse des JK BMS verbinden
 * Bei einer Neuinstallation nicht vergessen, den J6 am BSC stecken (brücken)
 * Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
 
