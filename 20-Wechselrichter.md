@@ -93,9 +93,9 @@ Belegung CAN Anschluss Solis<br>
 |CAN-H|Pin 4 (Blau)|<br>
 
 ### Einstellungen BSC
-Einstellungen -> Wechselrichter & Laderegelung (Inverter) -> Allgemein
-Canbus -> Solis RHI auswählen -> Save
-BMS Canbus enable -> aktiveren -> Save
+Einstellungen -> Wechselrichter & Laderegelung (Inverter) -> Allgemein<br>
+Canbus -> Solis RHI auswählen -> Save<br>
+BMS Canbus enable -> aktiveren -> Save<br>
 
 ### Einstellungen Solis
-Advanced Settings -> Storage Energy Set -> Battery Select -> Battery Module -> Pylon auswählen
+Advanced Settings -> Storage Energy Set -> Battery Select -> Battery Module -> Pylon auswählen<br>
