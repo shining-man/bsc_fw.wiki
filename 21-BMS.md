@@ -85,9 +85,9 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 
 
 * Die Adressierung: DIP Stellung ab 1 aufwärts fortlaufend vergeben ohne eine Adresse zu überspringen. 
-* Die Akkus mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
-* Den BSC über die RJ45 mit einem der freien rechten RJ45-Anschlüsse des JK BMS verbinden
-* Bei einer Neuinstallation nicht vergessen, den J6 am BSC stecken (brücken)
+* Die JK BMS mit LAN-Kabel über die rechten RJ45-Buchsen miteinander in Reihe verbinden (DaisyChain)
+* Den BSC über RJ45, mit einem der freien rechten RJ45-Anschlüsse des JK BMS, verbinden
+* Bei einer Neuinstallation den Jumper J6 am BSC stecken (brücken)
 * Im BSC unter Einstellungen -> Schnittstellen ->  Serial2 "JK Inverter BMS" auswählen 
 
 
@@ -98,8 +98,9 @@ Der BSC übernimmt die Rolle des Masters (die DIP Adresse 0 darf also nicht mehr
 
 * Für die Übertragung der Daten per CAN an z.B. Victron CerboGX unter Einstellungen -> Wechselrichter & Laderegelung -> Allgemein die Einstellungen für die Datenübertragung per CAN festlegen:
  1. BMS Canbus enable
- 2. Datenquelle (Master) auswählen (darauf bezieht sich z.B. die Temperatur unter dem Punkt "Battery Temperature" an Victron gesendet werden, die Max und Min Temperaturen über alle Packs hinweg, bleiben davon unberührt) und für jedes weitere BMS unter "+Datenquelle" eine weitere Serielle Schnittstelle entsprechend auswählen.
- 3. Valuehandling Multi-BMS festlegen um z.B. den Mittelwert aller SoC der verschiedenen Packs zu übertragen
+ 2. CAN Protokoll auswählen z.B. VICTRON
+ 3. Datenquelle (Master) auswählen (darauf bezieht sich z.B. die Temperatur unter dem Punkt "Battery Temperature" an Victron gesendet werden, die Max und Min Temperaturen über alle Packs hinweg, bleiben davon unberührt) und für jedes weitere BMS unter "+Datenquelle" eine weitere Serielle Schnittstelle entsprechend auswählen.
+ 4. Valuehandling Multi-BMS festlegen um z.B. den Mittelwert aller SoC der verschiedenen Packs zu übertragen
 ![grafik](https://github.com/user-attachments/assets/48a434d5-990d-4107-aa09-17276f7af0d5)
 
 
