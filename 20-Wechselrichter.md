@@ -83,12 +83,17 @@ Angeschlossen an BSC über Serial2 Schnittstelle.
 
 ## Solis S5-EH1P
 
-### Physische Verbindung der Komponenten
-
-#### CAN-Verbindung
+### CAN-Verbindung
 * H auf H
 * L auf L
 * GND gibt es beim Solis nicht
+
+<br>
+|CAN|Test|
+|---|---|
+|CAN-GND|Pin 3|
+|CAN-L|Pin 8|
+|CAN-H|Pin 7|<br>
 
 Belegung CAN Anschluss Solis
 |CAN-L|Pin 5 (Blau/Weiß)|
