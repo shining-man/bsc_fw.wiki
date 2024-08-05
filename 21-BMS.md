@@ -152,7 +152,7 @@ Der SmartShunt wird aktuell nur auf den ersten beiden Serial Ports (Serial 0 und
 
 ### Hardwareverbindung
 
-Damit die Verbindung vom SmartShunt zum BSC hergestellt werden kann, muss zwischen den VE.Direct Port (RS232/TTL) und dem BSC (RS485) ein entsprechende Wandler verwendet werden. Dazu empfehlen wir einen mit galvanischer Trennung zu verwenden.
+Damit die Verbindung vom SmartShunt zum BSC hergestellt werden kann, muss zwischen den VE.Direct Port (RS232/TTL) und dem BSC (RS485) ein entsprechender Wandler verwendet werden. Dazu empfehlen wir einen mit galvanischer Trennung zu verwenden.
 
 ![image](https://github.com/user-attachments/assets/a01849d1-83ad-4d7f-aeca-aeb6b36d52c9)
 
@@ -162,13 +162,13 @@ Aderfarben eines original VE.Direct Kabels. (Keine Gewähr das es immer so ist!)
 3.	weiß <br>
 4.	schwarz<br>
 
-(Bild RS485/TTL Wandler)
+![image](https://github.com/user-attachments/assets/92366dd1-29cc-4c15-ad20-3e6f6244f31c)
 
-SmartShunt		TTL/RS485		BSC (Serial 0)
-Pin1(GND)-----------------	GND / GND --------------	S0 GND
-Pin2(Rx)--------------------	RxD / A+ ------------------	S0 Rx/A
-Pin3(Tx)--------------------	TxD / B- -------------------	S0 Tx/B
-Pin4(3V3)------------------	VCC
+SmartShunt		TTL/RS485		BSC (Serial 0)<br>
+Pin1(GND)-----------------	GND / GND --------------	S0 GND<br>
+Pin2(Rx)--------------------	RxD / A+ ------------------	S0 Rx/A<br>
+Pin3(Tx)--------------------	TxD / B- -------------------	S0 Tx/B<br>
+Pin4(3V3)------------------	VCC<br>
 
 
 
