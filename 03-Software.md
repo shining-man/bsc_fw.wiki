@@ -283,7 +283,7 @@ Beispiel eines Ladezyklus inkl. Balancing-, Float- und Absorption-Voltage mit Hi
 Das Autobalance-Feature übernimmt die komplette Balancierungs-Routine Ihrer Akkuzellen.
 <img src="https://github.com/user-attachments/assets/39a72900-de06-498a-8872-f713c382c00a" width="950"><br><br>
 
-* Der Balance-Intervall beginnt mit jedem Neustart des BSC.<br>Das erste Balancing nach einem Neustart ist mit einen Tag fest definiert.
+* Nach einem Neustart des BSC ist keine Wartezeit bis zum ersten Balancing. Erst nach dem ersten Balancing startet der eingestellte Balance-Interval.
 * Wenn das BSC Abends um 22:00Uhr gestartet wurde und ein Intervall von fünf Tagen eingestellt ist, wird es nicht am Morgen des fünften Tages balancieren, sondern erst am nächsten, wenn die Sonne wieder auf geht!<br>Denn das Balancen würde erst am Abend des fünften Tages scharf geschaltet werden
 * Wenn das Balancing nicht fertig gestellt werden konnte, wird es am nächsten Tag wiederholt
 * Für verschiedene BMS, z.B. dem Seplos, kann die einstellbare Mindestzeit genutzt werden, um den SoC 100 zu setzen
