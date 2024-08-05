@@ -276,7 +276,7 @@ Das Ladegerät geht bei 0% an, bis die 25% erreicht sind und schaltet dann aus. 
 Somit hat man eine Hysterese von 15%.
 
 ### Charge
-Beispiel eines Ladezyklus inkl. Balancing-, Float- und Absorption-Voltage mit Hilfe des BSC und HomeAssistant/Grafana:<br>
+Beispiel eines Ladezyklus inkl. Balancing-, Float- und Absorption-Voltage mit Hilfe des BSC und einer Visualisierung über HomeAssistant/Grafana:<br>
 <img src="https://github.com/user-attachments/assets/ebbe280d-56ad-45b3-acda-88c9e37cd277" width="1300"><br>
 
 #### Ladestrom Zell-Spannungsabhängig drosseln
