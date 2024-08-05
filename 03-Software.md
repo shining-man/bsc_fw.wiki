@@ -368,7 +368,7 @@ Diese Funktion unterbricht den Ladestrom, wenn er für eine bestimmte Zeitspanne
 
 #### SoC beim Unterschreiten der Zellspannung
 Diese Funktion steuert das Nachladen der Zellen basierend auf der Zellspannung.
-* **Ein/Aus: Aktivieren oder Deaktivieren der Funktion.
+* **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
 * **Zellspannung Ladebeginn:** Zellspannung, bei der das Nachladen startet.
 * **Zellspannung Ladeende:** Zellspannung, bei der das Nachladen endet.
 * **SoC:** Ladezustand, der während des Nachladens an den Wechselrichter gesendet wird.
