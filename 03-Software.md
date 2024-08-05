@@ -317,11 +317,12 @@ Dieses Autobalance-Feature bietet eine automatisierte Lösung, um die Akkuzellen
 Den genauen Ablauf des Balance-Vorgangs kann mit dem MQTT-Topic "/Inverter/autoBalState" visualisiert werden.<br>
 Funktion der fünf verfügbaren States:<br>
 
+0) Autobalancing ist deaktiviert
 1) BSC wartet auf den nächsten Startzeitpunkt
-2) Autobalancing wird aktiviert und wartet auf die Start-Zellspannung
-3) Start-Zellspannung erreicht
-4) 
-5) Balance Spannung erreicht
+2) Startzeitpunkt erreicht; BSC wartet auf die Start-Zellspannung
+3) Start-Zellspannung erreicht; Autoblancing ist jetzt aktiv
+4) Celldif. fertig wurde erreicht, aber die Balance-Ladespannung ist noch nicht erreicht
+5) Balance-Ladespannung erreicht; warten bis Mindestzeit abgelaufen
 
 ### Derzeit aktive Inverter-Drosselung
 Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
