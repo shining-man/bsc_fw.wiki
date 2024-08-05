@@ -60,10 +60,9 @@ Der BSC unterstützt sowohl den Anschluss eines einzigen Seplos Gerätes als auc
 Bedingungen / Tipps:
 * In der Seplos Software ist die automatische Adressierung deaktiviert (Upload Parameter -> auf der rechten Seite ganz nach unten)
 * Bei Verwendung einer Daisy-Chain sind die DIP Switch auf RS485 Konfiguration zu schalten
-* Bei Verwendung einer Daisy-Chain muss serial2 am BSC verwendet werden.
+* Bei Verwendung einer Daisy-Chain muss Serial 2 am BSC verwendet werden. Für die Benutzung dieser Schnittstelle muss JP6 geschlossen sein.
   * HW 2.3: PINs X2.6, X2.7 und X2.8 benutzen
   * HW 2.4: Hierzu den RJ45 Port oder die PINs X2.7, X2.8 und X2.9 benutzen
-* J6 am BSC stecken (brücken)
 * Jedes Seplos Pack erhält eine fortlaufende Nummer beginnend mit serial2(Pack1), serial3(Pack2) und so weiter.
 
 Nachfolgend werden die Anschlussmöglichkeiten grafisch dargestellt:
