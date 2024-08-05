@@ -164,12 +164,6 @@ Aderfarben eines original VE.Direct Kabels. (Keine Gewähr das es immer so ist!)
 
 ![image](https://github.com/user-attachments/assets/92366dd1-29cc-4c15-ad20-3e6f6244f31c)
 
-SmartShunt		TTL/RS485		BSC (Serial 0)<br>
-Pin1(GND)-----------------	GND / GND --------------	S0 GND<br>
-Pin2(Rx)--------------------	RxD / A+ ------------------	S0 Rx/A<br>
-Pin3(Tx)--------------------	TxD / B- -------------------	S0 Tx/B<br>
-Pin4(3V3)------------------	VCC<br>
-
 | SmartShunt | TTL/RS485 Adapter | BSC (Serial 0) |
 | ------------ | ------------ | ------------ |
 | Pin1(GND) | GND / GND | S0 GND |
@@ -177,3 +171,15 @@ Pin4(3V3)------------------	VCC<br>
 | Pin3(Tx) | TxD / B- | S0 Tx/B |
 | Pin4(3V3) | VCC |  |
 
+### Einstellungen BSC
+
+![image](https://github.com/user-attachments/assets/99c79d94-177b-4f6b-b5c6-ff0cd326ed5e)
+
+Einstellungen -> Schnittstellen -> Serial -> Auswahl des Victron SmartShunt
+
+![image](https://github.com/user-attachments/assets/a5367809-97a3-464d-9429-d99d8ee7ba1f)
+
+Einstellungen -> Wechselrichter & Laderegelung -> Valuehandling Multi-BMS -> SoC -> BMS<br>
+Einstellungen -> Wechselrichter & Laderegelung -> Valuehandling Multi-BMS -> BSC für SOC -> Auswahl der Schnittstelle, wo der Smartshunt angeschlossen ist.<br>
+
+Diese Einstellung bewirkt, dass der SoC nur noch vom SmartShunt beachtet wird und direkt an den Wechselrichter weitergeleitet wird.
