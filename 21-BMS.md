@@ -43,6 +43,11 @@
 | ------------ | ------------ | ------------ |
 |  |  | |
 
+### Victron
+| Typ | HW-Version | SW-Version |
+| ------------ | ------------ | ------------ |
+| SmartShunt |  | |
+
 ## Bluetooth Devices
 
 ### NEEY
@@ -140,4 +145,31 @@ Das JK-Inverter BMS besitzt vier anschließbare Temperatursensoren. Diese werden
 | 0 | T1 |
 | 1 | T2 |
 | 2 | T4/T5<br>Dieser Wert entspricht immer dem höheren Wert von T4 und T5 |
+
+## Victron SmartShunt
+
+Der SmartShunt wird aktuell nur auf den ersten beiden Serial Ports (Serial 0 und Serial 1) des BSC unterstützt.
+
+### Hardwareverbindung
+
+Damit die Verbindung vom SmartShunt zum BSC hergestellt werden kann, muss zwischen den VE.Direct Port (RS232/TTL) und dem BSC (RS485) ein entsprechende Wandler verwendet werden. Dazu empfehlen wir einen mit galvanischer Trennung zu verwenden.
+
+![image](https://github.com/user-attachments/assets/a01849d1-83ad-4d7f-aeca-aeb6b36d52c9)
+
+Aderfarben eines original VE.Direct Kabels. (Keine Gewähr das es immer so ist!)<br>
+1.	rot<br>
+2.	grün<br>
+3.	weiß <br>
+4.	schwarz<br>
+
+(Bild RS485/TTL Wandler)
+
+SmartShunt		TTL/RS485		BSC (Serial 0)
+Pin1(GND)-----------------	GND / GND --------------	S0 GND
+Pin2(Rx)--------------------	RxD / A+ ------------------	S0 Rx/A
+Pin3(Tx)--------------------	TxD / B- -------------------	S0 Tx/B
+Pin4(3V3)------------------	VCC
+
+
+
 
