@@ -279,6 +279,33 @@ Somit hat man eine Hysterese von 15%.
 Beispiel eines Ladezyklus inkl. Balancing-, Float- und Absorption-Voltage mit Hilfe des BSC und HomeAssistant/Grafana:<br>
 <img src="https://github.com/user-attachments/assets/ebbe280d-56ad-45b3-acda-88c9e37cd277" width="1300"><br>
 
+#### Ladestrom Zell-Spannungsabhängig drosseln
+Diese Einstellungen ermöglichen es, den Ladestrom zu drosseln, wenn bestimmte Zellspannungen überschritten werden. Dies hilft, die Zellen vor Überladung zu schützen.
+* **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
+* **Starten bei Zellspannung größer:** Gibt die Zellspannung an, bei der die Drosselung des Ladestroms beginnt.
+* **Maximale Zellspannung:** Ab dieser Zellspannung wird nur noch mit dem Mindest-Ladestrom geladen.
+* **Mindest-Ladestrom:** Der niedrigste Strom, der beim Laden verwendet wird.
+
+#### Ladestrom reduzieren bei Zelldrift
+Diese Funktion reduziert den Ladestrom basierend auf der Zellspannungsdifferenz (Drift), um eine gleichmäßige Ladung der Zellen sicherzustellen.
+* **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
+* **Starten bei Zellspannung größer:** Zellspannung, ab der die Reduzierung des Ladestroms beginnt.
+* **Starten bei Drift größer:** Die Spannungsdifferenz zwischen Zellen, bei der die Reduzierung startet.
+* **Reduzierung pro mV Abweichung:** Stromreduktion für jeden mV Zellspannungsunterschied.
+
+#### Ladestrom reduzieren - SoC
+Der Ladestrom wird reduziert, wenn der Ladezustand (State of Charge, SoC) einen bestimmten Wert überschreitet.
+* **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
+* **Reduzierung ab SoC:** Der Ladezustand (SoC), ab dem der Ladestrom reduziert wird.
+* **Pro 1% um x A reduzieren:** Gibt an, um wie viel der Strom pro 1% SoC reduziert werden soll.
+* **Mindest-Ladestrom:** Der niedrigste Strom, der beim Laden verwendet wird.
+
+#### Dynamische Ladespannungsbegrenzung (Beta!) 
+Diese experimentelle Funktion begrenzt die Ladespannung basierend auf der Zellspannung und dem Spannungsunterschied zwischen den Zellen.
+* **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
+* **Start-Zellspannung:** Zellspannung, ab der die Begrenzung aktiv wird.
+* **Spannungs-Delta Min/Max:** Der maximale Unterschied zwischen der niedrigsten und höchsten Zellspannung.
+
 #### Autobalance
 Das Autobalance-Feature übernimmt die vollständige Balancierung Ihrer Akkuzellen, um eine optimale Leistung und Lebensdauer des Akkus sicherzustellen. Im Folgenden werden die wichtigsten Einstellungen und Abläufe beschrieben:
 <img src="https://github.com/user-attachments/assets/39a72900-de06-498a-8872-f713c382c00a" width="950"><br><br>
@@ -331,6 +358,21 @@ Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/re
 Die dargestellten "cc_"-Werte und "dcc_"-Werte stellen den durch die jeweilige Laderegelung limitierten Strom dar.
 
 <img src="https://github.com/user-attachments/assets/d8424bb2-ef2e-481e-b3ff-971acc029f90" width="250"><br>
+
+#### Charge-Current Cut-Off
+Diese Funktion unterbricht den Ladestrom, wenn er für eine bestimmte Zeitspanne unter einem eingestellten Wert liegt.
+* **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
+* **Cut-Off Time:** Zeitspanne, in der der Ladestrom unter einem bestimmten Wert liegen muss, bevor er auf 0 A gesetzt wird.
+* **Cut-Off Strom:** Der Ladestrom, unterhalb dessen die Cut-Off-Zeit zu zählen beginnt.
+* **Start-Zellspannung:** Zellspannung, ab der die Cut-Off-Regelung aktiv wird.
+
+#### SoC beim Unterschreiten der Zellspannung
+Diese Funktion steuert das Nachladen der Zellen basierend auf der Zellspannung.
+* **Ein/Aus: Aktivieren oder Deaktivieren der Funktion.
+* **Zellspannung Ladebeginn:** Zellspannung, bei der das Nachladen startet.
+* **Zellspannung Ladeende:** Zellspannung, bei der das Nachladen endet.
+* **SoC:** Ladezustand, der während des Nachladens an den Wechselrichter gesendet wird.
+* **Sperrzeit zwischen zwei Nachladungen:** Zeit, die zwischen zwei Nachladungen vergehen muss.
 
 ## Firmware-Update
 Ein Firmware-Update kann direkt über das Menü angestoßen werden.<br>
