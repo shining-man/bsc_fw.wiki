@@ -327,10 +327,9 @@ Funktion der fünf verfügbaren States:<br>
 Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
 Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/restapi).<br>
 
-Die Werte "setpointcc" (Ladestrom) und "setpoint_dcc" (Entladestrom) sind in mA dargestellt und müssen für auf Ampere zu kommen durch 10 geteilt werden.<br>
-Die dargestellten "cc_"-Werte und "dc_"-Werte stellen den durch die jeweilige Laderegelung limitierten Strom dar.
+Die dargestellten "cc_"-Werte und "dcc_"-Werte stellen den durch die jeweilige Laderegelung limitierten Strom dar.
 
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/80e138f7-1811-4c1f-a88c-5052e01e40eb" width="350"><br>
+<img src="https://github.com/user-attachments/assets/d8424bb2-ef2e-481e-b3ff-971acc029f90" width="250"><br>
 
 ## Firmware-Update
 Ein Firmware-Update kann direkt über das Menü angestoßen werden.<br>
