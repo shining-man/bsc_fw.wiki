@@ -286,7 +286,7 @@ Das Autobalance-Feature übernimmt die komplette Balancierungs-Routine Ihrer Akk
 * Der Balance-Intervall beginnt mit jedem Neustart des BSC.<br>Das erste Balancing nach einem Neustart ist mit einen Tag fest definiert.
 * Wenn das BSC Abends um 22:00Uhr gestartet wurde und ein Intervall von fünf Tagen eingestellt ist, wird es nicht am Morgen des fünften Tages balancieren, sondern erst am nächsten, wenn die Sonne wieder auf geht!<br>Denn das Balancen würde erst am Abend des fünften Tages scharf geschaltet werden
 * Wenn das Balancing nicht fertig gestellt werden konnte, wird es am nächsten Tag wiederholt
-* Für verschiedene BMS, z.B. dem Seplos, kann der einstellbare Timeout nutzbar sein um den SoC 100 zu setzen
+* Für verschiedene BMS, z.B. dem Seplos, kann die einstellbare Mindestzeit genutzt werden, um den SoC 100 zu setzen
 <br>
 Den genauen Ablauf des Balance-Vorgangs kann mit dem MQTT-Topic "/Inverter/autoBalState" visualisiert werden.<br>
 Funktion der fünf verfügbaren States:<br>
