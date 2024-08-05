@@ -351,14 +351,6 @@ Funktion der fünf verfügbaren States:<br>
 4) Celldif. fertig wurde erreicht, aber die Balance-Ladespannung ist noch nicht erreicht
 5) Balance-Ladespannung erreicht; warten bis Mindestzeit abgelaufen
 
-### Derzeit aktive Inverter-Drosselung
-Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
-Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/restapi).<br>
-
-Die dargestellten "cc_"-Werte und "dcc_"-Werte stellen den durch die jeweilige Laderegelung limitierten Strom dar.
-
-<img src="https://github.com/user-attachments/assets/d8424bb2-ef2e-481e-b3ff-971acc029f90" width="250"><br>
-
 #### Charge-Current Cut-Off
 Diese Funktion unterbricht den Ladestrom, wenn er für eine bestimmte Zeitspanne unter einem eingestellten Wert liegt.
 * **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
@@ -373,6 +365,14 @@ Diese Funktion steuert das Nachladen der Zellen basierend auf der Zellspannung.
 * **Zellspannung Ladeende:** Zellspannung, bei der das Nachladen endet.
 * **SoC:** Ladezustand, der während des Nachladens an den Wechselrichter gesendet wird.
 * **Sperrzeit zwischen zwei Nachladungen:** Zeit, die zwischen zwei Nachladungen vergehen muss.
+
+### Derzeit aktive Inverter-Drosselung
+Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
+Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/restapi).<br>
+
+Die dargestellten "cc_"-Werte und "dcc_"-Werte stellen den durch die jeweilige Laderegelung limitierten Strom dar.
+
+<img src="https://github.com/user-attachments/assets/d8424bb2-ef2e-481e-b3ff-971acc029f90" width="250"><br>
 
 ## Firmware-Update
 Ein Firmware-Update kann direkt über das Menü angestoßen werden.<br>
