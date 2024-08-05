@@ -164,12 +164,12 @@ Aderfarben eines original VE.Direct Kabels. (Keine Gewähr das es immer so ist!)
 
 ![image](https://github.com/user-attachments/assets/92366dd1-29cc-4c15-ad20-3e6f6244f31c)
 
-| SmartShunt | TTL/RS485 Adapter | BSC (Serial 0) |
-| ------------ | ------------ | ------------ |
-| Pin1(GND) | GND / GND | S0 GND |
-| Pin2(Rx) | RxD / A+ | S0 Rx/A |
-| Pin3(Tx) | TxD / B- | S0 Tx/B |
-| Pin4(3V3) | VCC |  |
+| SmartShunt | Adapter TTL Seite | Adapter RS485 Seite | BSC (Serial 0) |
+| ------------ | ------------ | ------------ | ------------ |
+| Pin1(GND) | GND | GND | S0 GND |
+| Pin2(Rx) | RxD | A+ | S0 Rx/A |
+| Pin3(Tx) | TxD | B- | S0 Tx/B |
+| Pin4(3V3) | VCC |  |  |
 
 ### Einstellungen BSC
 
