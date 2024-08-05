@@ -124,7 +124,7 @@ Hier können die grundlegenden Einstellungen zu den Digitaleingängen vorgenomme
  
 ### Schnittstellen - Serial
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/62a647b7-26d1-44f3-a008-5c57ce7ac8d9" width="950"><br>
-Hier wird erst einmal nur eingestellt, was an welchem Serialen Port angeschlossen ist.<br>
+Hier wird erst einmal nur eingestellt, was an welchem seriellen Port angeschlossen ist.<br>
 Die Daten stehen dem System jetzt intern zur Verfügung und es kann z.B. bei den Alarmregeln darauf zugegriffen werden.<br>
 
 **Zuordnung (Software => Hardware)**
