@@ -281,7 +281,7 @@ Beispiel eines Ladezyklus inkl. Balancing-, Float- und Absorption-Voltage mit Hi
 
 #### Autobalance
 Das Autobalance-Feature übernimmt die komplette Balancierungs-Routine Ihrer Akkuzellen.
-<img src="https://github.com/user-attachments/assets/5f88c722-4de7-4e68-b650-9595b83b955d" width="950"><br><br>
+<img src="https://github.com/user-attachments/assets/39a72900-de06-498a-8872-f713c382c00a" width="950"><br><br>
 
 * Der Balance-Intervall beginnt mit jedem Neustart des BSC.<br>Das erste Balancing nach einem Neustart ist mit einen Tag fest definiert.
 * Wenn das BSC Abends um 22:00Uhr gestartet wurde und ein Intervall von fünf Tagen eingestellt ist, wird es nicht am Morgen des fünften Tages balancieren, sondern erst am nächsten, wenn die Sonne wieder auf geht!<br>Denn das Balancen würde erst am Abend des fünften Tages scharf geschaltet werden
