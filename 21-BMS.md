@@ -174,5 +174,6 @@ Pin4(3V3)------------------	VCC<br>
 | ------------ | ------------ | ------------ |
 | Pin1(GND) | GND / GND | S0 GND |
 | Pin2(Rx) | RxD / A+ | S0 Rx/A |
-
+| Pin3(Tx) | TxD / B- | S0 Tx/B |
+| Pin4(3V3) | VCC |  |
 
