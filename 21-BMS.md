@@ -110,8 +110,7 @@ Keine Adresse darf hierbei übersprungen werden.
 #### Einzel-Pack-Konfiguration
 * Das JK BMS wird mit einem Patchkabel von einem rechten RJ45-Anschluss mit dem BSC verbunden.
 
-#### MultiPack-Konfiguration
-Um eine DaisyChain Verbindung zu schaffen, sind folgende Dinge anzuschließen:
+#### MultiPack-Konfiguration als in Reihe geschalteten DaisyChain-Verbund
 * Alle AkkuPacks über die rechten RJ45-Buchsen miteinander in Reihe verbinden
 * Den BSC mit einem Patchkabel zu einem der freien rechten RJ45-Anschlüsse des JK-BMS verbinden
 
