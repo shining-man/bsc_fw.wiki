@@ -232,7 +232,7 @@ Ist die Differenz zwischen dem Niedrigsten und höchsten Wert zu groß, wird der
 ## Inverter
 In dieser Sektion können Sie neben der Definierung des angeschlossenen Inverters, das Lade- und Entladehandling definieren.<br>
 Alle prozentualen Limitierungen werden auf die in der Kategorie "Basisdaten" eingestellten Werte angewendet.<br>
-<img src="https://github.com/shining-man/bsc_fw/assets/35748555/8cd0fb75-0360-4da1-af3e-84b9b319aa38" width="950"><br>
+<img src="https://github.com/user-attachments/assets/a34bbd24-42fa-471d-a1d1-025bf7a67f6b" width="950"><br>
 
 ### General
 #### CANbus
@@ -279,10 +279,14 @@ Somit hat man eine Hysterese von 15%.
 Beispiel eines Ladezyklus inkl. Balancing-, Float- und Absorption-Voltage mit Hilfe des BSC und HomeAssistant/Grafana:<br>
 <img src="https://github.com/user-attachments/assets/ebbe280d-56ad-45b3-acda-88c9e37cd277" width="1300"><br>
 
+#### Autobalance
+Das Autobalance-Feature übernimmt die komplette Balancierungs-Routine Ihrer Akkuzellen.
+<img src="https://github.com/user-attachments/assets/5f88c722-4de7-4e68-b650-9595b83b955d" width="950"><br><br>
 
 
 
-### Derzeit aktive Drosselung
+
+### Derzeit aktive Inverter-Drosselung
 Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
 Hierzu nach der IP-Adresse des BSC "/restapi" hinzufügen (z.B. 192.168.1.100/restapi).<br>
 
