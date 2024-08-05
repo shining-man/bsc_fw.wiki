@@ -283,8 +283,19 @@ Beispiel eines Ladezyklus inkl. Balancing-, Float- und Absorption-Voltage mit Hi
 Das Autobalance-Feature übernimmt die komplette Balancierungs-Routine Ihrer Akkuzellen.
 <img src="https://github.com/user-attachments/assets/5f88c722-4de7-4e68-b650-9595b83b955d" width="950"><br><br>
 
+* Der Balance-Intervall beginnt mit jedem Neustart des BSC.<br>Das erste Balancing nach einem Neustart ist mit einen Tag fest definiert.
+* Wenn das BSC Abends um 22:00Uhr gestartet wurde und ein Intervall von fünf Tagen eingestellt ist, wird es nicht am Morgen des fünften Tages balancieren, sondern erst am nächsten, wenn die Sonne wieder auf geht!<br>Denn das Balancen würde erst am Abend des fünften Tages scharf geschaltet werden
+* Wenn das Balancing nicht fertig gestellt werden konnte, wird es am nächsten Tag wiederholt
+* Für verschiedene BMS, z.B. dem Seplos, kann der einstellbare Timeout nutzbar sein um den SoC 100 zu setzen
+<br>
+Den genauen Ablauf des Balance-Vorgangs kann mit dem MQTT-Topic "/Inverter/autoBalState" visualisiert werden.<br>
+Funktion der fünf verfügbaren States:<br>
 
-
+1) BSC wartet auf den nächsten Startzeitpunkt
+2) Autobalancing wird aktiviert und wartet auf die Start-Zellspannung
+3) Start-Zellspannung erreicht
+4) 
+5) Balance Spannung erreicht
 
 ### Derzeit aktive Inverter-Drosselung
 Welche eingestellte Drosselung gerade aktiv ist, können Sie mit Hilfe der Restapi einsehen.<br>
