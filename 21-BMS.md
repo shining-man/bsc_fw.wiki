@@ -152,7 +152,7 @@ Der SmartShunt wird aktuell nur auf den ersten beiden Serial Ports (Serial 0 und
 
 ### Hardwareverbindung
 
-Damit die Verbindung vom SmartShunt zum BSC hergestellt werden kann, muss zwischen den VE.Direct Port (RS232/TTL) und dem BSC (RS485) ein entsprechender Wandler verwendet werden. Dazu empfehlen wir einen mit galvanischer Trennung zu verwenden.
+Damit die Verbindung vom SmartShunt zum BSC hergestellt werden kann, muss zwischen den VE.Direct Port (RS232/TTL) und dem BSC (RS485) ein entsprechender Wandler verwendet werden. Dazu empfehlen wir einen galvanisch getrennten zu verwenden.
 
 ![image](https://github.com/user-attachments/assets/a01849d1-83ad-4d7f-aeca-aeb6b36d52c9)
 
@@ -179,7 +179,9 @@ Einstellungen -> Schnittstellen -> Serial -> Auswahl des Victron SmartShunt
 
 ![image](https://github.com/user-attachments/assets/a5367809-97a3-464d-9429-d99d8ee7ba1f)
 
-Einstellungen -> Wechselrichter & Laderegelung -> Valuehandling Multi-BMS -> SoC -> BMS<br>
-Einstellungen -> Wechselrichter & Laderegelung -> Valuehandling Multi-BMS -> BSC für SOC -> Auswahl der Schnittstelle, wo der Smartshunt angeschlossen ist.<br>
+Einstellungen sind zu finden wie folgt
+- Einstellungen -> Wechselrichter & Laderegelung -> Allgemein -> Valuehandling Multi-BMS -> SoC<br>Selektion: BMS<br>
 
-Diese Einstellung bewirkt, dass der SoC nur noch vom SmartShunt beachtet wird und direkt an den Wechselrichter weitergeleitet wird.
+- Einstellungen -> Wechselrichter & Laderegelung -> Allgemein -> Valuehandling Multi-BMS -> BMS für SOC<br>Selektion: Auswahl der Schnittstelle, wo der Smartshunt angeschlossen ist.<br>
+
+Hierdurch wird nur noch der SoC des SmartShunt genutzt und an den Wechselrichter weiter geleitet.
