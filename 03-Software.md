@@ -25,8 +25,8 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/ESP32_DOWNLOAD_TOOL_02.png?raw=true)
   * Den Upload-Vorgang mit einem Klick auf "Start" starten
 
-## Flashen mit dem esptool (Linux, Windows)
-`esptool.py  --port /dev/ttyUSB0 --chip auto write_flash -ff 80m -fm dio 0x01000 bootloader.bin 0x08000 partitions.bin  0x0e000 boot_app0.bin 0x10000 firmware.bin`
+## Flashen mit dem esptool (Linux, Windows) inkl. zuvorigen Löschen
+`esptool.py  --port /dev/ttyUSB0 --chip auto write_flash -e -ff 80m -fm dio 0x01000 bootloader.bin 0x08000 partitions.bin  0x0e000 boot_app0.bin 0x10000 firmware.bin`
 
 ## Flashen über den Browser
 Bei Verwendung eines Chrome Browsers kann auch das durch Adafruit zu Verfügung gestelltes [Online-Tool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/) zum Flashen verwendet werden.<br>
