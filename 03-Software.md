@@ -240,7 +240,22 @@ Hier kann man das in Richtung Inverter zu nutzende Protokoll definieren.<br>
 Das "Pylontech" genannte CAN-Bus-Protokoll wird bei vielen Invertern unterstützt und ist z.B. mit Deye, Growatt nutzbar.<br>
 Die Einstellung "Send extended data" ist nur unter Umständen für eine angeschlossene Victron Anlage nutzbar. Weitere Informationen sind [hier](https://github.com/shining-man/bsc_fw/wiki/20-Wechselrichter#einstellungen-bsc) einsehbar.
 
-#### Batterypack Settings
+#### Basisdaten
+
+##### Absorption Ladespannung
+Bei der Absorption Ladespannung handelt es sich um die Spannung, mit der die Akkus einen (nahezu) voll geladenen Zustand erreichen können.<br>
+Diese Spannung sollte nicht dauerhaft anliegen, da man sonst Gefahr läuft, die Zellen zu überladen.<br>
+<br>
+Der richtige Zeitpunkt zum Abbruch der Ladung wird bei LiFePo4-Zellen mit 0,05C definiert. Was bei 280Ah Zellen 14A Ladestrom wären.<br>
+Danach muss die Soll-Spannung der Akkus auf die niedrigere Float-Spannung gesetzt werden.<br>
+Für dieses Prozedere gibt es die nachfolgende beschriebene Funktion "Charge-Current Cut-Off".<br>
+Ohne diese aktivierte Einstellung wird der Akku immer auf der Absorption-Spannung verbleiben.
+
+##### Float Ladespannung
+Dieser Wert definiert die Spannung des Akkus im "offenen Zustand" (Open-Circuit Voltage (OCV)).<br>
+Hierauf würden sich die Zellen selbstständig angleichen, wenn diese ohne jegliche Ladung oder Belastung unkontaktiert stehen würden.<br>
+
+##### Batterypack Settings
 Einen Lade- oder Entlade-Überstrom bei einzeln weg geschalteten Battery-Packs kann mit dieser Funktion verhindern werden.<br>
 <br>
 Das BSC kann einen zuvor definierten maximalen Lade- und Entladestrom an die Inverter senden.<br>
