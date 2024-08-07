@@ -367,7 +367,8 @@ Funktion der fünf verfügbaren States:<br>
 5) Balance-Ladespannung erreicht; warten bis Mindestzeit abgelaufen
 
 #### Charge-Current Cut-Off
-Diese Funktion unterbricht den Ladestrom, wenn er für eine bestimmte Zeitspanne unter einem eingestellten Wert liegt.
+Diese Funktion unterbricht den Ladestrom, wenn er für eine bestimmte Zeitspanne unterhalb einem eingestellten Strom-Wert liegt.<br>
+Nach diesem Abbruch wird die bisher verwendete Soll-Lade-Spannung von der Absorption-Spannung auf die Float-Spannung gesetzt.<br>
 * **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
 * **Cut-Off Time:** Zeitspanne, in der der Ladestrom unter einem bestimmten Wert liegen muss, bevor er auf 0 A gesetzt wird.
 * **Cut-Off Strom:** Der Ladestrom, unterhalb dessen die Cut-Off-Zeit zu zählen beginnt.
