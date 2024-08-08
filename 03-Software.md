@@ -36,7 +36,7 @@ Nach erfolgreicher Verbindung zu dem Controller sollte der ESP erst einmal mit '
 
 * bootloader.bin - 0x1000
 * partitions.bin - 0x8000
-* boot_app0.bin - 0xe0000
+* boot_app0.bin - 0x0e000
 * firmware.bin - 0x10000
 
 # Verbinden mit dem BSC bei einer programmierten Platine
