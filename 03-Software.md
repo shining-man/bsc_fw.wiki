@@ -137,6 +137,34 @@ Alle weiteren dargestellten Schnittstellen sind nur mit angeschlossener Serial-E
 **Unterstütze Hardware<br>**
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/c27dd43c-e649-454e-b0de-3b7c2cfa2663" width="400"><br>
 
+#### Value Adjustment für SoC-Übermittlung an den Wechselrichter
+<img src="https://github.com/user-attachments/assets/6bed1a2f-cfd4-4397-9245-71bf1145d45c" width="500"><br>
+Der "Value Adjustment" ermöglicht es, dem Wechselrichter abhängig von der Zellspannung einen angepassten State of Charge (SoC) zu übermitteln. Dabei stehen zwei Betriebsmodi zur Verfügung, die unterschiedliche Anforderungen und Verhaltensweisen abdecken.<br>
+
+##### Betriebsmodus 1: Feste SoC-Übermittlung bei definierter Zellspannung
+In diesem Modus wird die Zellspannung definiert, bei der der Wechselrichter einen SoC von 100% erhalten soll. Wenn die Zellspannung den eingestellten Wert erreicht oder überschreitet, wird der SoC von 100% an den Wechselrichter übermittelt. Sobald die Zellspannung unter den eingestellten Wert fällt, wird der SoC wieder vom Batterie-Management-System (BMS) an den Wechselrichter gesendet.<br>
+
+**Hinweis:** Für diesen Modus muss das Feld "Cellvoltage for SoC 0%" leer bleiben. Dies stellt sicher, dass nur die obere Schwelle (für 100% SoC) berücksichtigt wird und die Berechnung des SoC allein durch das BMS erfolgt, wenn die Zellspannung unter die festgelegte Schwelle sinkt.<br>
+
+**Beispiel:**<br>
+- Cellvoltage für SoC 100%: 3,5 V
+  - Bei einer Zellspannung von 3,5 V oder höher wird dem Wechselrichter ein SoC von 100% übermittelt.
+  - Fällt die Zellspannung unter 3,5 V, erfolgt die SoC-Übermittlung wieder regulär durch das BMS.
+
+##### Betriebsmodus 2: Lineare SoC-Berechnung zwischen zwei Zellspannungsschwellen
+In diesem Modus werden zwei Zellspannungsschwellen definiert: Eine obere Schwelle für 100% SoC und eine untere Schwelle für 0% SoC. Wenn die Zellspannung die obere Schwelle erreicht oder überschreitet, wird dem Wechselrichter ein SoC von 100% übermittelt. Erreicht oder unterschreitet die Zellspannung die untere Schwelle, wird ein SoC von 0% übermittelt. Für Zellspannungen zwischen diesen beiden Werten wird der SoC linear berechnet und entsprechend an den Wechselrichter gesendet.<br>
+
+**Beispiel:**
+- Cellvoltage für SoC 100%: 3,5 V
+- Cellvoltage für SoC 0%: 2,9 V
+  - Bei einer Zellspannung von 3,5 V oder höher wird dem Wechselrichter ein SoC von 100% übermittelt.
+  - Bei einer Zellspannung von 2,9 V oder niedriger wird dem Wechselrichter ein SoC von 0% übermittelt.
+  - Bei Zellspannungen zwischen 2,9 V und 3,5 V wird der SoC linear berechnet und an den Wechselrichter übermittelt.
+
+Dieser Modus ist besonders nützlich für BMS-Systeme, die keinen eigenen SoC melden, da der SoC in Abhängigkeit von den Zellspannungen automatisch ermittelt wird.<br>
+
+**Wichtiger Hinweis:** Stellen Sie sicher, dass die eingetragenen Zellspannungen den Spezifikationen des verwendeten Batteriesystems entsprechen, um eine optimale Funktion und Sicherheit zu gewährleisten.
+
 ### Schnittstellen - Onewire
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/cda6f7c4-b102-43b3-aea1-22ac83b78e88" width="950"><br>
 Hier werden die Adressen der Onewire Temperatursensoren festgelegt.<br><br>
