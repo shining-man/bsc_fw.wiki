@@ -1,3 +1,8 @@
+# Kommunikation in Verbindung mit dem BSC funktioniert nicht
+Bitte prüfen Sie nochmals alle angeschlossenen Verbindungen.<br>
+Jeder Stecker hat eine **auf der Leiterplatte aufgedruckte** Pin1 Markierung.<br>
+Diese muss mit der abgedruckten Signal-Information und der angeschlossenen Leitung überein stimmen!
+
 # CAN-Kontaktierung prüfen
 **1)**<br>
 Bei einer CAN-Verbindung sollte zwischen beiden Datenleitungen (L / H) pro angeschlossener Seite ein Widerstand von 120Ohm zu messen sein.<br>
