@@ -5,23 +5,25 @@ Es ist technischer Sachverstand erforderlich, um diese Einstellungen zu Ihrem Sy
 Bitte nehmen Sie sich unbedingt die Zeit, dies zu tun. Kopieren Sie sich nicht blind die dargestellten Einstellungen, sondern versuchen Sie diese auch in ihrer Komplexität zu verstehen.
 
 # Konfigurations-Beispiele
-
 ## 5x JK-InverterBMS 200A (16S); 2x Victron Multiplus 5000
+
+### BSC - Einstellungen Serielle Schnittstelle
+<img src="https://github.com/user-attachments/assets/3c0941fc-ed40-40ff-8dae-0a9f067826f4" width="450">
+
 
 ### BSC - Einstellungen Inverter
 #### Allgemein
-<img src="https://github.com/user-attachments/assets/fe3e6627-4b35-45cb-8ada-b8cb88e28aa6" width="350">
-<img src="https://github.com/user-attachments/assets/0f04f24d-763b-490d-bee3-a1cba8132ea2" width="350">
+<img src="https://github.com/user-attachments/assets/ec5343b1-ef16-4d15-81cd-b96920a3ae09" width="450">
+<br>
+<img src="https://github.com/user-attachments/assets/2a96ac28-7539-4491-9e8f-388b13ea31ca" width="450">
 
 #### Laden
-<img src="https://github.com/user-attachments/assets/0687dd00-d43c-4980-bd09-b3719db2337c" width="350">
-<img src="https://github.com/user-attachments/assets/8be29609-1856-4f5f-b3e4-15089a65a87b" width="350">
-<img src="https://github.com/user-attachments/assets/0a587c90-ee1c-4417-a023-082e9a7cb120" width="350">
-<img src="https://github.com/user-attachments/assets/483cbb7f-9474-4c79-a0c4-833f3286244f" width="350">
-<img src="https://github.com/user-attachments/assets/29203190-b0df-4417-bd48-9ffab3f70f8a" width="350">
+<img src="https://github.com/user-attachments/assets/f2004b3a-0d15-4a46-b536-9fd8519f7709" width="450">
+<img src="https://github.com/user-attachments/assets/d986241d-c8f3-4376-8cbe-1df5d0c58193" width="450">
+
 
 #### Entladen
-<img src="https://github.com/user-attachments/assets/29203190-b0df-4417-bd48-9ffab3f70f8a" width="350">
+<img src="https://github.com/user-attachments/assets/efb7d52f-a8bf-4981-b30a-9e8082a95eca" width="450">
 
 ### BMS
 #### Settings
