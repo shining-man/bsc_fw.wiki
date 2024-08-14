@@ -32,3 +32,23 @@ Bitte nehmen Sie sich unbedingt die Zeit, dies zu tun. Kopieren Sie sich bitte n
 
 #### Control
 <img src="https://github.com/user-attachments/assets/8aba75f0-57b8-43f0-9cde-2f878411a5f3" width="350">
+
+
+## 1x Seplos 10E 200A (16S); 3x Growatt SPF5000ES
+
+### BSC - Einstellungen Inverter
+#### Allgemein
+<img src="https://github.com/user-attachments/assets/91b271a0-e6f7-4c9b-92c7-bd9033da75c9" width="1050">
+
+#### Laden
+<img src="https://github.com/user-attachments/assets/f06202e3-ce51-4fcd-8f69-df5137bb2b38" width="1050">
+
+#### Entladen
+<img src="https://github.com/user-attachments/assets/b7e762d4-34fb-4553-b7f3-12be9980868e" width="350">
+
+### BMS
+#### Parameter
+<img src="https://github.com/user-attachments/assets/b7e78c48-0b65-46d8-b5bb-ae2d0107ed4d" width="1050">
+
+#### Switches
+<img src="https://github.com/user-attachments/assets/c4075fc0-ef1b-483d-9b38-dca8c92adc75" width="1050">
