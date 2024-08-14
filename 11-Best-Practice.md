@@ -1,5 +1,5 @@
 # Infos
-Wir übernehmen keine Gewähr über die Richtigkeit der folgenden Einstellungen.
+Wir übernehmen keine Gewähr über die Richtigkeit der folgenden Einstellungen.<br>
 Diese, bei Usern erprobten Einstellungen für LiFePo4 basierte Zellen, stellen einen "Erstentwurf" für eine mögliche Konfiguration mit den verwendeten Geräten dar.<br>
 Es ist technischer Sachverstand erforderlich, um diese Einstellungen zu Ihrem System korrekt angeglichen verwenden zu können.<br>
 Bitte nehmen Sie sich unbedingt die Zeit, dies zu tun. Kopieren Sie sich bitte nicht nur die Einstellungen, sondern versuchen Sie diese auch in ihrer Komplexität zu verstehen.
