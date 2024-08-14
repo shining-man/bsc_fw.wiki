@@ -8,13 +8,17 @@ Bitte nehmen Sie sich unbedingt die Zeit, dies zu tun. Kopieren Sie sich nicht b
 ## 5x JK-InverterBMS 200A (16S); 2x Victron Multiplus 5000
 
 ### BSC - Einstellungen Serielle Schnittstelle
+
 <img src="https://github.com/user-attachments/assets/3c0941fc-ed40-40ff-8dae-0a9f067826f4" width="450">
 
 
 ### BSC - Einstellungen Inverter
 #### Allgemein
-<img src="https://github.com/user-attachments/assets/ec5343b1-ef16-4d15-81cd-b96920a3ae09" width="450">
+Serial 6 wurde hier als Datenquelle (Master) BMS gesetzt, da hier durch die höchste Position im Stack, die höchsten Temperaturen auftreten.<br>
+Diese Temperatur wird genutzt für die Übertragung der "Batterie Temperatur" an Venus OS. Sensor Nummer 1 hatte in dieser Umgebung in der Regel die höchste Temperatur.
 <br>
+<img src="https://github.com/user-attachments/assets/ec5343b1-ef16-4d15-81cd-b96920a3ae09" width="450"><br>
+
 <img src="https://github.com/user-attachments/assets/2a96ac28-7539-4491-9e8f-388b13ea31ca" width="450">
 
 #### Laden
