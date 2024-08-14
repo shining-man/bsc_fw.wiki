@@ -1,4 +1,4 @@
-# Kommunikation in Verbindung mit dem BSC funktioniert nicht
+# Kommunikation mit externer Hardware funktioniert nicht
 Bitte prüfen Sie nochmals alle angeschlossenen Verbindungen.<br>
 Jeder Stecker hat eine **auf der Leiterplatte aufgedruckte** Pin1 Markierung.<br>
 Diese muss mit der abgedruckten Signal-Information und der angeschlossenen Leitung überein stimmen!
