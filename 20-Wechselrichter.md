@@ -53,6 +53,17 @@ Alles wird erkannt<br>
 ### BSC Log-Ausgabe wenn Inverter erkannt wurde
 ![image](https://github.com/user-attachments/assets/65ed5992-ad5b-44f8-bcee-043cabfab5e4)
 
+### Bekannte Besonderheiten
+#### Akku wird in das Netz entladen
+Der SoC erreicht 100% und wird beim Wechsel auf die Float-Voltage wieder entladen.<br>
+Grund: Dies ist ein vom BSC unabhängiges Verhalten. Wenn in den Victron Einstellungen die Option „Gleichstromgekoppelte PV-Einspeisung von Überschuss“ mit ESS aktiviert ist, versucht das Victron System die Spannung durch Entladen auf die Float-Voltage abzusenken.<br>
+Abhilfe: z.B. Die Spannungsdifferenz zwischen Float- & Absorptionvoltage auf 0.4V absenken. Um ein ständiges Laden und Entladen über den Tag zu verhindern, sollte die Einstellung für "Float Ladespannung SoC" im BSC nicht zu hoch eingestellt werden, da sonst auf die Absorption Spannung gewechselt wird und der Vorgang von vorne beginnt.
+
+#### Die Ladestrombegrenzung (CCL) wird ignoriert
+Wenn der BSC von Absorption- auf Float-Voltage wechselt, wird die Ladestrombegrenzung auf 0A gesetzt. Das Victron System ignoriert diese Einstellung unter bestimmten Umständen.<br>
+Grund: Wenn die Option „Gleichstromgekoppelte PV-Einspeisung von Überschuss“ mit ESS aktiviert ist, wendet das DVCC-System die DVCC-Ladestrombegrenzung von der PV-Anlage zur Batterie nicht an. Dieses Verhalten ist notwendig, um den Export zu ermöglichen. Es gelten weiterhin Grenzwerte für die Ladespannung.<br>
+Quelle: [Victron](https://www.victronenergy.com/media/pg/CCGX/de/dvcc---distributed-voltage-and-current-control.html#UUID-0cda63b2-c80b-e81b-e174-f6a91ca5f848)
+
 
 ## Growatt SPF5000ES
 
