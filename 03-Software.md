@@ -13,7 +13,9 @@ Ein 5V-Konverter kann den Controller schädigen.<br>
 
 Bei den ESP32-Dev-Boards ist meistens direkt ein USB-Port vorhanden. Spätere Updates können über die Weboberfläche gemacht werden.
 * Vor dem Flashen der Firmware muss das Board in den Download-Modus versetzt werden. Hierzu die Spannungsversorgung trennnen, dem Jumper J4 stecken und die Spannungsversorgung wieder einschalten. Nach erfolgreichem Flashen muss der Jumper J4 wieder entfernt werden, damit das Board normal anläuft.
-* Wenn PCB Version >= V2.3: Der Jumper J6 darf während des Flashens nicht gesteckt werden, muss aber anschließend wieder gesteckt werden.
+* PCB Version >= V2.3: Der Jumper J6 darf während des Flashens nicht gesteckt werden, muss aber anschließend wieder gesteckt werden.
+* Als Baudrate können Sie 921600baud verwenden. Wenn dies zu Problemen führt, kann diese auch auf 230400baud herab gesetzt werden
+* Bitte löschen Sie den aktuellen Speicher des Moduls vor der Programmierung mit Hilfe der folgenden Tools.
 
 ## Flash-Möglichkeiten
 
@@ -31,13 +33,17 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ## Flashen über den Browser
 Bei Verwendung eines Chrome Browsers kann auch das durch Adafruit zu Verfügung gestelltes [Online-Tool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/) zum Flashen verwendet werden.<br>
 <br>
-Zu definierende Baudrate, je nach Konverter: 230400baud.<br>
-Nach erfolgreicher Verbindung zu dem Controller sollte der ESP erst einmal mit 'erase' gelöscht werden. Danach die 4 Dateien des aktuellen Firmware Zip-Files mit den passenden Zieladressen angeben und flashen: 
+Nach erfolgreicher Verbindung zu dem Controller können die 4 Dateien der aktuellen Firmware mit den passenden Zieladressen geflashed werden:
 
 * bootloader.bin - 0x1000
 * partitions.bin - 0x8000
 * boot_app0.bin - 0xe000
 * firmware.bin - 0x10000
+
+## Beta-Versionen flashen
+Für das Flashen von Beta-Versionen gibt es zwei Möglichkeiten:
+1. Sie können das einzelne Beta-Firmware-File "firmware.bin" direkt über den Web-Browser und der OTA-Funktionalität innerhalb des BSC-Webfrontend flashen.<br>Diese finden Sie im Menü /Einstellungen/Update.
+2. Andernfalls können Sie die jeweilige "firmware.bin" zusammen mit den drei weiteren Dateien aus dem Release hierzu verwenden.<br>Das weiter oben beschriebene Gesamt-Flash-Prozedere bleibt hierbei unverändert.
 
 # Verbinden mit dem BSC bei einer programmierten Platine
 * Beim ersten Start der Firmware stellt der BSC einen Accesspoint mit dem Namen "BSC" zur Verfügung.
