@@ -100,8 +100,12 @@ Angeschlossen an BSC über Serial2 Schnittstelle.
 * GND gibt es beim Solis nicht
 
 Belegung CAN Anschluss Solis<br>
-|CAN-L|Pin 5 (Blau/Weiß)|<br>
-|CAN-H|Pin 4 (Blau)|<br>
+
+| Signal  | Anschluss | Aderfarbe RJ45 |
+| ------------- | ------------- | ------------- |
+| CAN-L  | Pin 5  | Blau/Weiß |
+| CAN-H  | Pin 4  | Blau |
+| CAN-GND  | ?  | ? |
 
 ### Einstellungen BSC
 Einstellungen -> Wechselrichter & Laderegelung (Inverter) -> Allgemein<br>
