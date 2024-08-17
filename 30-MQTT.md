@@ -39,7 +39,7 @@ Die Dateien müssen zur Integration statt ".txt" in ".yaml" umbenannt werden.
 Leider unterstützt Github .yaml nicht.<br>
 
 Innerhalb der Dateien gibt es pro Sensorwert eine UniqueID welche von jedem definiert werden muss.<br>
-Generieren kann man diese beispielsweise mit der "Version 1" auf https://www.uuidgenerator.net/ .
+Generieren kann man diese beispielsweise mit der "Version 1" auf https://www.uuidgenerator.net/version1 .
 
 ### Dateien
 
