@@ -18,8 +18,6 @@ Sinnvoll ist es z.B. pro angebundener Hardware eine Datei zu generieren.<br>
 
 Folgende Programmzeile ist in der "config/configuration.yaml" zu hinterlegen:
 
-![grafik](https://github.com/shining-man/bsc_fw/assets/35333262/805b49cf-47d0-4b96-bb8a-09464494db08)
-
 ```yaml
 
 mqtt:
