@@ -20,6 +20,12 @@ Folgende Programmzeile ist in der "config/configuration.yaml" zu hinterlegen:
 
 ![grafik](https://github.com/shining-man/bsc_fw/assets/35333262/805b49cf-47d0-4b96-bb8a-09464494db08)
 
+```yaml
+
+mqtt:
+  - sensor: !include_dir_merge_list mqtts/
+
+```
 Die einzelnen MQTT-Konfigurationen werden dann in einem Unterverzeichnis namens "mqtts" hinterlegt.
 Dieses muss händisch erstellt werden.
 
