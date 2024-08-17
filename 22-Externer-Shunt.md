@@ -25,6 +25,8 @@ Aderfarben eines original VE.Direct Kabels. (Keine Gewähr das es immer so ist!)
 | Pin3(Tx) | TxD | B- | S0 Tx/B |
 | Pin4(3V3) | VCC |  |  |
 
+Es hat sich herausgestellt, dass der SmartShunt nicht alle Typen von TTL/RS485 Wandler mit Strom versorgen kann. Sollte das der Fall sein, dann muss der Wandler extern mit Spannung versorgt werden!
+
 ### Einstellungen BSC
 
 ![image](https://github.com/user-attachments/assets/99c79d94-177b-4f6b-b5c6-ff0cd326ed5e)
