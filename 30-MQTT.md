@@ -45,6 +45,19 @@ Leider unterstützt Github .yaml nicht.<br>
 Innerhalb der Dateien gibt es pro Sensorwert eine UniqueID welche von jedem definiert werden muss.<br>
 Generieren kann man diese beispielsweise mit der "Version 1" auf https://www.uuidgenerator.net/version1 .
 
+Alternativ kann man über da Visual Studio Code Server Addon in Homeassistant folgendermaßen alle UUID auf einmal ersetzen:
+- Markieren des Strings "xxxxx-xxx-xxx-xxx-xxxxx"
+- Rechtsklick -> "Change all Occurrences"
+
+![3](https://github.com/user-attachments/assets/97b4313b-02fd-469d-856b-6d48b0bbd462)
+- Rechtsklick -> "Generate UUID at Cursor"
+
+![4](https://github.com/user-attachments/assets/ceafaa12-6c28-424c-988b-a58430900ed1)
+- Speichern
+
+![5](https://github.com/user-attachments/assets/2acdfea5-d7b0-49ec-8f14-0448da1482d7)
+
+
 ### Dateien
 
 [BSC-Internal.txt](https://github.com/shining-man/bsc_fw/files/13328109/BSC-Internal.txt)
