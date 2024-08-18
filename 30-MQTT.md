@@ -73,5 +73,17 @@ Alternativ kann man über da Visual Studio Code Server Addon in Homeassistant fo
 Wenn im Vorhinein eine dedizierte mqtt.yaml im Config-Hauptverzeichnis verwendet wurde, kann diese einfach in das soeben erzeugte Verzeichnis kopiert und genutzt werden.<br>
 Hierbei ist zu beachten, dass in den ausgegliederten Konfigurationsdateien der Befehl "sensor:" nicht mehr vorhanden sein darf.<br>
 Weiterhin müssen die Definitionen nun eine Tabulatorstelle nach links gerückt werden.<br>
-
-![grafik](https://github.com/shining-man/bsc_fw/assets/35333262/803e6bcd-530c-4248-ab16-d7d4a0bed276)
+```yaml
+# inverter
+- state_topic: bsc1/inverter/chargeVoltage name: BSC Inverter chargeVoltage unique_id: bsc-inverter-chargeVoltage state_class: measurement
+  device_class: voltage
+  icon: mdi:battery-charging
+  unit_of_measurement:
+- state_topic: bsc1/inverter/chargeCurrentSoll name: BSC Inverter chargestrom unique_id: bsc-charge-strom state_class: measurement 
+  device_class: current
+  icon: mdi: battery-charging- low
+  unit_of_measurement:
+- state_topic: bsc1/inverter/dischargeCurrentSoll name: BSC Inverter dischargeStrom unique_id: bsc-discharge-strom state_class: measurement 
+  device_class: current icon: mdi:battery-charging-low
+  unit_of_measurement:
+```
