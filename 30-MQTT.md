@@ -75,15 +75,25 @@ Hierbei ist zu beachten, dass in den ausgegliederten Konfigurationsdateien der B
 Weiterhin müssen die Definitionen nun eine Tabulatorstelle nach links gerückt werden.<br>
 ```yaml
 # inverter
-- state_topic: bsc1/inverter/chargeVoltage name: BSC Inverter chargeVoltage unique_id: bsc-inverter-chargeVoltage state_class: measurement
+- state_topic: bsc1/inverter/chargeVoltage 
+  name: BSC Inverter chargeVoltage 
+  unique_id: bsc-inverter-chargeVoltage 
+  state_class: measurement
   device_class: voltage
   icon: mdi:battery-charging
-  unit_of_measurement:
-- state_topic: bsc1/inverter/chargeCurrentSoll name: BSC Inverter chargestrom unique_id: bsc-charge-strom state_class: measurement 
+  unit_of_measurement: "V"
+- state_topic: bsc1/inverter/chargeCurrentSoll
+  name: BSC Inverter chargestrom  
+  unique_id: bsc-charge-strom  
+  state_class: measurement 
   device_class: current
-  icon: mdi: battery-charging- low
-  unit_of_measurement:
-- state_topic: bsc1/inverter/dischargeCurrentSoll name: BSC Inverter dischargeStrom unique_id: bsc-discharge-strom state_class: measurement 
-  device_class: current icon: mdi:battery-charging-low
-  unit_of_measurement:
+  icon: mdi: battery-charging-low
+  unit_of_measurement: "A"
+- state_topic: bsc1/inverter/dischargeCurrentSoll 
+  name: BSC Inverter dischargeStrom 
+  unique_id: bsc-discharge-strom  
+  state_class: measurement 
+  device_class: current 
+  icon: mdi:battery-charging-low
+  unit_of_measurement: "A"
 ```
