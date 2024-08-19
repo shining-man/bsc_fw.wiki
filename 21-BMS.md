@@ -140,8 +140,8 @@ Für die Übertragung der Daten per CAN an z.B. ein Victron CerboGX, müssen Sie
 
 Das JK-Inverter BMS besitzt vier anschließbare Temperatursensoren. Diese werden in der BSC-Software wie folgt zugeordnet:
 
-| BSC ID| BMS |
-| ------------ | ------------ |
-| 0 | T1 |
-| 1 | T2 |
-| 2 | T4/T5<br>Dieser Wert entspricht immer dem höheren Wert von T4 und T5 |
+| BSC ID| BMS |Info|
+| ------------ | ------------ | ------------ |
+| 0 | T1 | |
+| 1 | T2 | |
+| 2 | T4 / T5 | Dieser Wert entspricht immer dem höheren Wert von T4 und T5 |
