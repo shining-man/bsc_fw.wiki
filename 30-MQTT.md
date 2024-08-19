@@ -12,7 +12,7 @@ Payload:<br>
 0 -> Trigger Low<br>
 1 -> Trigger High
 
-# MQTT in Homeassistant integrieren
+# MQTT in Home-Assistant integrieren
 Um die Übersichtlichkeit der configuration.yaml zu wahren, können getrennte MQTT-Config-Dateien genutzt werden.<br>
 Sinnvoll ist es z.B. pro angebundener Hardware eine Datei zu generieren.<br>
 
@@ -45,18 +45,20 @@ Leider unterstützt Github .yaml nicht.<br>
 Innerhalb der Dateien gibt es pro Sensorwert eine UniqueID welche von jedem definiert werden muss.<br>
 Generieren kann man diese beispielsweise mit der "Version 1" auf https://www.uuidgenerator.net/version1 .
 
-Alternativ kann man über da Visual Studio Code Server Addon in Homeassistant folgendermaßen alle UUID auf einmal ersetzen:
-- Markieren des Strings "xxxxx-xxx-xxx-xxx-xxxxx"
+Alternativ kann man über das Addon namens "Visual Studio Code Server" innerhalb Home-Assistant alle zu ersetzende UUIDs auf einmal ändern.
+Die selbe Vorgehensweise funktioniert über VisualStudioCode mit dem Addon "UUID Generator von netcorext".
+
+- Markieren des temporären Strings "xxxxx-xxx-xxx-xxx-xxxxx"
 - Rechtsklick -> "Change all Occurrences"
 
 ![3](https://github.com/user-attachments/assets/97b4313b-02fd-469d-856b-6d48b0bbd462)
 - Rechtsklick -> "Generate UUID at Cursor"
 
 ![4](https://github.com/user-attachments/assets/ceafaa12-6c28-424c-988b-a58430900ed1)
-- Speichern
+<br>➜<br>
 
 ![5](https://github.com/user-attachments/assets/2acdfea5-d7b0-49ec-8f14-0448da1482d7)
-
+- Speichern
 
 ### Dateien
 
