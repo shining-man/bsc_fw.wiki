@@ -61,7 +61,7 @@ Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, 
 # Web UI
 ## Allgemeines
 Es gibt zwei Version des WebUI's. Das Classic WebUI und das WebUI V2. <br>
-Im folgenden ist das WebUI V2 angebildet, das so aktuell nicht zur Verfügung steht. 
+Im folgenden ist das WebUI V2 abgebildet, welches so aktuell nicht zur Verfügung steht. 
 
 ## Allgemeine Informationen zur Bedienung
 **Speichern der Einstellungen**<br>
