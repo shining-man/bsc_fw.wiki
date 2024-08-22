@@ -340,7 +340,7 @@ Diese Funktion reduziert den Ladestrom basierend auf der Zellspannungsdifferenz 
 * **Ein/Aus:** Aktivieren oder Deaktivieren der Funktion.
 * **Starten bei Zellspannung größer:** Zellspannung, ab der die Reduzierung des Ladestroms beginnt.
 * **Starten bei Drift größer:** Die Spannungsdifferenz zwischen Zellen, bei der die Reduzierung startet.
-* **Reduzierung pro weiterem mV Abweichung:** Stromreduktion für jedes weitere mV Zellspannungsunterschied gegenüber der gesetzten Startdefinition.
+* **Reduzierung pro weiterer mV-Abweichung um:** Stromreduktion für jede weitere mV-Abweichung an Zellspannungsunterschied gegenüber der gesetzten Startdefinition.
 
 #### Ladestrom reduzieren - SoC
 Der Ladestrom wird reduziert, wenn der Ladezustand (State of Charge, SoC) einen bestimmten Wert überschreitet.
