@@ -57,7 +57,7 @@ Alles wird erkannt<br>
 #### Akku wird in das Netz entladen
 Der SoC erreicht 100% und wird beim Wechsel auf die Float-Voltage wieder entladen.<br>
 Grund: Dies ist ein vom **BSC unabhängiges Verhalten**. Wenn in den Victron Einstellungen die Option „Gleichstromgekoppelte PV-Einspeisung von Überschuss“ mit ESS aktiviert ist, versucht das Victron System die Spannung durch Entladen auf die Float-Voltage abzusenken.<br>
-Abhilfe: z.B. Die Spannungsdifferenz zwischen Float- & Absorptionvoltage auf 0.4V absenken. Um ein ständiges Laden und Entladen über den Tag zu verhindern, sollte die Einstellung für "Float Ladespannung SoC" im BSC nicht zu hoch eingestellt werden, da sonst auf die Absorption Spannung gewechselt wird und der Vorgang von vorne beginnt.
+~~Abhilfe: z.B. Die Spannungsdifferenz zwischen Float- & Absorptionvoltage auf 0.4V absenken. Um ein ständiges Laden und Entladen über den Tag zu verhindern, sollte die Einstellung für "Float Ladespannung SoC" im BSC nicht zu hoch eingestellt werden, da sonst auf die Absorption Spannung gewechselt wird und der Vorgang von vorne beginnt.~~
 
 #### Die Ladestrombegrenzung (CCL) wird ignoriert
 Wenn der BSC von Absorption- auf Float-Voltage wechselt, wird die Ladestrombegrenzung auf 0A gesetzt. Das Victron System ignoriert diese Einstellung unter bestimmten Umständen.<br>
