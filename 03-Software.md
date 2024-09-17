@@ -98,6 +98,7 @@ Nach dem Aufrufen der Webseite über das integrierte WLAN-Modul (IP oder bsc.inf
 <img src="https://github.com/shining-man/bsc_fw/assets/109786660/704ad1b8-e9fe-4a54-9e89-704b112b3e8e" width="950">
 
 Hier findet man alle System-Internen Einstellmöglichkeiten, wie z.B. Benutzernamen und Passwörter zu den WLAN und MQTT Logins.<br>
+Bitte beachten Sie, dass das Tilde-Zeichen (~) derzeit als Passwort-Zeichen <u>nicht unterstützt</u> wird.<br>
 Sobald MQTT aktiviert ist und die zugehörige IP-Adresse und der Port eingestellt ist, sendet der BSC zyklisch die Daten an den MQTT-Broker.
 
 ## Schnittstellen
