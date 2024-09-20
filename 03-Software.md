@@ -431,6 +431,21 @@ Die dargestellten "cc_"-Werte und "dcc_"-Werte stellen den durch die jeweilige L
 
 <img src="https://github.com/user-attachments/assets/d8424bb2-ef2e-481e-b3ff-971acc029f90" width="250"><br>
 
+Falls es nicht möglich ist, bei dem Drosselungs-Event sich die Daten anzuschauen, kann man diese auch **temporär** mit z.B. HomeAssistant aufzeichnen lassen.<br>
+Hierbei ist zu beachten, dass jede Abfrage *alle* verfügbaren Daten der RestAPI beinhaltet, was sehr viel Traffic und eine hohe Belastung für den BSC bedeutet.<br>
+Für die Übertragung kann man mit 0,5 bis 1s pro Paket rechnen.<br>
+Folgender YAML-Code ist für solch einen Sensor nutzbar - Hier als Beispiel für eine Anzeige von "setpoint_cc":
+
+```yaml
+platform: rest
+name: bscapi_setpoint_cc
+resource: http://192.x.x.x/restapi
+value_template: "{{ value_json['inverter']['setpoint_cc'] }}"
+unit_of_measurement: "A"
+state_class: "measurement"
+icon: "mdi:api"
+```
+
 ## Firmware-Update
 Ein Firmware-Update kann direkt über das Menü angestoßen werden.<br>
 Informationen zum aktuellen Release-Stand, wie auch die dazu passende Beschreibung der Änderungen wird live angezeigt.<br>
