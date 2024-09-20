@@ -77,6 +77,15 @@ Nachfolgend werden die Anschlussmöglichkeiten grafisch dargestellt:
 
 ![BSC-Seplos-Multi-Config](https://github.com/shining-man/bsc_fw/assets/28876168/10e42f84-4c3d-47b4-b7b1-71515bf6e921)
 
+<br>
+Die Daten der ankommenden Temperatursensoren sind wie folgt in MQTT verteilt:
+
+| Datentopic  |Sensorname   |
+| :------------ | :------------ |
+|0-3   |Externe Kabelsensoren   |
+|4   |Mosfet   |
+|5   |Umgebung   |
+
 ## Sylcin
 
 Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich. 
