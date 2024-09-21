@@ -107,11 +107,11 @@ Das JK Inverter BMS kann mit einem handelsüblichen RJ45-Patchkabel mit dem BSC 
 Dieser BSC-Port wird in der Software mit "Serial 2" benannt. Für die Benutzung dieser Schnittstelle muss JP6 geschlossen sein.<br>
 Einzelne BMS, wie auch eine MultiPack-Konfiguration über DaisyChain ist möglich.<br>
 
+### Einstellung in der JK App
+* Das UART Protokoll muss auf allen BMSen auf Protokoll 1  (JK BMS RS485 Modbus V1.0) umgestellt werden. 
+
 ### Adressierung
 Das BSC übernimmt die Rolle des Masters, die DIP Adresse 0 darf dadurch also nicht mehr an ein BMS vergeben werden.
-
-### Einstellung in der JK APP
-* Das Uart Protokoll muss auf allen BMSen auf Protokoll 1  (JK BMS RS485 Modbus V1.0) umgestellt werden. 
 
 #### Einzel-Pack-Konfiguration
 * Das einzelne Pack bekommt die Adresse 1
