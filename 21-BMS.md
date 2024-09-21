@@ -110,6 +110,9 @@ Einzelne BMS, wie auch eine MultiPack-Konfiguration über DaisyChain ist möglic
 ### Adressierung
 Das BSC übernimmt die Rolle des Masters, die DIP Adresse 0 darf dadurch also nicht mehr an ein BMS vergeben werden.
 
+### Einstellung in der JK APP
+* Das Uart Protokoll muss auf allen BMSen auf Protokoll 1  (JK BMS RS485 Modbus V1.0) umgestellt werden. 
+
 #### Einzel-Pack-Konfiguration
 * Das einzelne Pack bekommt die Adresse 1
 
