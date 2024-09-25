@@ -475,4 +475,5 @@ Die serielle Schnittstelle wird als "COM-Port" bezeichnet. Die richtige Nummer d
 Die Datenverbindungs-Parameter sind 115200baud, 8bit, keine Parität, Ein Stoppbit.<br>
 Zum Testen der Verbindung kann das BSC einmal aus und wieder eingeschaltet werden. Dabei werden Informationen an den PC gesendet.<br>
 <br>
-Ein kurzes Video dazu findet Ihr [hier](https://github.com/user-attachments/assets/dfee9191-c250-478a-982a-b2925c950406).<br>
+
+Ein kurzes **Video **dazu findet Ihr im Übrigen [hier](https://github.com/shining-man/bsc_fw/releases).<br>
