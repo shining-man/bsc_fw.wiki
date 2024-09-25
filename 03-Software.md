@@ -456,12 +456,13 @@ Korrekt gesetztes Netzwerk-Gateway ist für die Live-Infos vorausgesetzt.
 ## Serial Debugging
 Bei schwierig nachvollziehbaren Fehlern können spezielle Firmware-Versionen zur Fehlersuche bereit gestellt werden.<br>
 Diese Versionen geben über die am BSC verbaute Programmier-Schnittstelle erweiterte Informationen zur Fehlereingrenzung aus.<br>
+Hierzu wird die Serial0 verwendet, an die bei dem Prozess kein externes Gerät über RS485 angeschlossen werden darf.<br>
 <br>
 Um diesen Datenstream zu erfassen ist ein UART/USB Konverter mit <u>3,3V Pegel</u> und ein PC-Programm von Nöten.<br>
 Als Konverter können verschiedenste Hersteller genutzt werden, gut funktionierend haben sich Adapter mit einem FT232R-Chip erwiesen. Oft funktionieren auch Adapter mit einem CP340G Chip.<br>
 Adapter, die nicht für 3,3V ausgelegt sind, können den Controller irreparabel schädigen!
 <br>
-Anzuschließen ist der Konverter über die dreipolige Stiftleiste neben dem Prozessor.<br>
+Anzuschließen ist der Konverter über die dreipolige Stiftleiste "J2" neben dem Prozessor.<br>
 Die jeweilige Signalbezeichnung der Pins ist an der linken oberen Ecke der Platine aufgedruckt.<br>
 - TX kommt hierbei an RX
 - RX an TX
@@ -473,3 +474,5 @@ Als PC-Programm unter Windows hat sich "Putty", "YAT" und "HTERM" bewährt.<br>
 Die serielle Schnittstelle wird als "COM-Port" bezeichnet. Die richtige Nummer derer finden Sie im Windows-Gerätemanager unter "Anschlüsse (COM & LPT)".<br>
 Die Datenverbindungs-Parameter sind 115200baud, 8bit, keine Parität, Ein Stoppbit.<br>
 Zum Testen der Verbindung kann das BSC einmal aus und wieder eingeschaltet werden. Dabei werden Informationen an den PC gesendet.<br>
+<br>
+Ein kurzes Video dazu findet Ihr [hier](https://github.com/user-attachments/assets/dfee9191-c250-478a-982a-b2925c950406).<br>
