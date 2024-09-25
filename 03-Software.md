@@ -476,4 +476,4 @@ Die Datenverbindungs-Parameter sind 115200baud, 8bit, keine Parität, Ein Stoppb
 Zum Testen der Verbindung kann das BSC einmal aus und wieder eingeschaltet werden. Dabei werden Informationen an den PC gesendet.<br>
 <br>
 
-Ein kurzes **Video **dazu findet Ihr im Übrigen [hier](https://github.com/shining-man/bsc_fw/releases).<br>
+Ein kurzes **Video** dazu findet Ihr im Übrigen [hier](https://github.com/shining-man/bsc_fw/releases).<br>
