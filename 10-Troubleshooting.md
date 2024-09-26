@@ -58,7 +58,7 @@ Der dazugehörige CAN_GND fehlt hier und muss daher auf der Leiterplatten-Unters
 Platinenansicht von unten:<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/5dd8e222-6edb-42fa-8755-beee38f0874d" width="800">
 
-## Serial Debugging
+# Serial Debugging
 Bei schwierig nachvollziehbaren Fehlern können spezielle Firmware-Versionen zur Fehlersuche bereit gestellt werden.<br>
 Diese Versionen geben über die am BSC verbaute Programmier-Schnittstelle erweiterte Informationen zur Fehlereingrenzung aus.<br>
 Hierzu wird die Serial0 verwendet, an die bei dem Prozess kein externes Gerät über RS485 angeschlossen werden darf.<br>
