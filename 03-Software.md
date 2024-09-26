@@ -457,6 +457,7 @@ Korrekt gesetztes Netzwerk-Gateway ist für die Live-Infos vorausgesetzt.
 Bei schwierig nachvollziehbaren Fehlern können spezielle Firmware-Versionen zur Fehlersuche bereit gestellt werden.<br>
 Diese Versionen geben über die am BSC verbaute Programmier-Schnittstelle erweiterte Informationen zur Fehlereingrenzung aus.<br>
 Hierzu wird die Serial0 verwendet, an die bei dem Prozess kein externes Gerät über RS485 angeschlossen werden darf.<br>
+Das interne, in der WebUI erreichbare Log, ist bei diesen Versionen deaktiv geschaltet und zeigt nur die vorherigen Events der Altversion an.<br>
 <br>
 Um diesen Datenstream zu erfassen ist ein UART/USB Konverter mit <u>3,3V Pegel</u> und ein PC-Programm von Nöten.<br>
 Als Konverter können verschiedenste Hersteller genutzt werden, gut funktionierend haben sich Adapter mit einem FT232R-Chip erwiesen. Oft funktionieren auch Adapter mit einem CP340G Chip.<br>
