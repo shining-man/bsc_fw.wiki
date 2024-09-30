@@ -78,26 +78,32 @@ Weiterhin müssen die Definitionen nun eine Tabulatorstelle nach links gerückt 
 #### BSC Inverter
 
     - state_topic: bsc/inverter/chargeCurrentSoll
-      name: BSC Inverter DC-Ladestrom Soll
-      unique_id: xxxxx-xxx-xxx-xxx-xxxxx
+      name: DC-Ladestrom Soll
+      unique_id: xxxxx-xxx-xxx-xxx-xxxxxxx
       state_class: measurement      
       device_class: current
       icon: mdi:current-dc
       unit_of_measurement: "A"
+      device:
+        {
+          identifiers: ["BSC-Inverter"],
+          manufacturer: "BSC",
+          model: "BSC",
+          name: "BSC-Inverter",
+        }
 
     - state_topic: bsc/inverter/dischargeCurrentSoll
-      name: BSC Inverter DC-Entladestrom Soll
-      unique_id: xxxxx-xxx-xxx-xxx-xxxxx
+      name: DC-Entladestrom Soll
+      unique_id: xxxxx-xxx-xxx-xxx-xxxxxxx
       state_class: measurement      
       device_class: current
       icon: mdi:current-dc
       unit_of_measurement: "A"
-
-    - state_topic: bsc/inverter/chargeVoltage
-      name: BSC Inverter DC-Ladespannung Soll
-      unique_id: xxxxx-xxx-xxx-xxx-xxxxx
-      state_class: measurement      
-      device_class: voltage
-      icon: mdi:battery-charging-outline
-      unit_of_measurement: "V"
+      device:
+        {
+          identifiers: ["BSC-Inverter"],
+          manufacturer: "BSC",
+          model: "BSC",
+          name: "BSC-Inverter",
+        }
 ```
