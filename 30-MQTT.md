@@ -45,7 +45,7 @@ Leider unterstützt Github .yaml nicht.<br>
 Innerhalb der Dateien gibt es pro Sensorwert eine UniqueID welche von jedem definiert werden muss.<br>
 Generieren kann man diese beispielsweise mit der "Version 1" auf https://www.uuidgenerator.net/version1 .
 
-Alternativ kann man über das Addon namens "Visual Studio Code Server" innerhalb Home-Assistant alle zu ersetzende UUIDs auf einmal ändern.
+Alternativ kann man sehr komfortabel über das Addon namens "Visual Studio Code Server" innerhalb Home-Assistant alle zu ersetzende UUIDs auf einmal ändern.
 Die selbe Vorgehensweise funktioniert über VisualStudioCode mit dem Addon "UUID Generator von netcorext".
 
 - Markieren des temporären Strings "xxxxx-xxx-xxx-xxx-xxxxx"
@@ -62,14 +62,13 @@ Die selbe Vorgehensweise funktioniert über VisualStudioCode mit dem Addon "UUID
 
 ### Dateien
 
-[BSC-Internal.txt](https://github.com/shining-man/bsc_fw/files/13328109/BSC-Internal.txt)
+[BSC-Internal.txt](https://github.com/user-attachments/files/17188589/BSC-Internal.txt)
 
-[BSC-BMS1_serial2.txt](https://github.com/shining-man/bsc_fw/files/13328103/BSC-BMS1_serial2.txt)
+[BSC-Inverter.txt](https://github.com/user-attachments/files/17188590/BSC-Inverter.txt)
 
-[BSC-Inverter.txt](https://github.com/shining-man/bsc_fw/files/13328110/BSC-Inverter.txt)
+[BSC-BMS1_serial2.txt](https://github.com/user-attachments/files/17188588/BSC-BMS1_serial2.txt)
 
-[BSC-Neey1_BLE.txt](https://github.com/shining-man/bsc_fw/files/13328111/BSC-Neey1_BLE.txt)
-
+[BSC-Neey1_BLE.txt](https://github.com/user-attachments/files/17188586/BSC-Neey1_BLE.txt)
 
 ## Vorhandene MQTT-Konfiguration in neuem Verzeichnis integrieren
 Wenn im Vorhinein eine dedizierte mqtt.yaml im Config-Hauptverzeichnis verwendet wurde, kann diese einfach in das soeben erzeugte Verzeichnis kopiert und genutzt werden.<br>
