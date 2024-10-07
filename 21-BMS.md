@@ -56,6 +56,8 @@
 | NEEY Balancer 4A | 2.8.0 | 1.2.1 |
 | NEEY Balancer 4A | 2.8.0 | 1.2.3 |
 
+Anbei die Auflösung der Statusmeldungen des NEEY:
+![](https://github.com/SladeTheLeveller/BSC/blob/main/NEEY%20Aufl%C3%B6sung%20Statuscode.jpg)
 # Anbindungs-Beispiele
 
 ## Seplos
