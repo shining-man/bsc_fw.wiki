@@ -57,7 +57,9 @@
 | NEEY Balancer 4A | 2.8.0 | 1.2.3 |
 
 Anbei die Auflösung der Statusmeldungen des NEEY:
-![NEEY Auflösung Statuscode](https://github.com/user-attachments/assets/2fcd3503-c2ba-4ca2-a858-c3b9c7955eaf)
+
+<img src="https://github.com/user-attachments/assets/dd4bd669-cd25-4451-a4a6-524d3e6131a2" width="520">
+
 
 # Anbindungs-Beispiele
 
