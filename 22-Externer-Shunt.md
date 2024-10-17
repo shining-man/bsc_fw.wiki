@@ -8,6 +8,8 @@ Der SmartShunt wird aktuell nur auf den ersten beiden Serial Ports (Serial 0 und
 
 Damit die Verbindung vom SmartShunt zum BSC hergestellt werden kann, muss zwischen den VE.Direct Port (RS232/TTL) und dem BSC (RS485) ein entsprechender Wandler verwendet werden. Dazu empfehlen wir einen galvanisch getrennten zu verwenden.
 
+Der Konnektor ist vom Typ: JST PH 4Pin 2.0mm 
+
 ![image](https://github.com/user-attachments/assets/a01849d1-83ad-4d7f-aeca-aeb6b36d52c9)
 
 Aderfarben eines original VE.Direct Kabels. (Keine Gewähr das es immer so ist!)<br>
