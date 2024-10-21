@@ -406,6 +406,7 @@ Funktion der fünf verfügbaren States:<br>
 3) Start-Zellspannung erreicht; Autoblancing ist jetzt aktiv
 4) Celldif. fertig wurde erreicht, aber die Balance-Ladespannung ist noch nicht erreicht
 5) Balance-Ladespannung erreicht; warten bis Mindestzeit abgelaufen
+6) Autobalance beendet
 
 #### Charge-Current Cut-Off
 Diese Funktion unterbricht den Ladestrom, wenn er für eine bestimmte Zeitspanne unterhalb einem eingestellten Strom-Wert liegt.<br>
