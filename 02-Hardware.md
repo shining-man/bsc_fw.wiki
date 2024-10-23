@@ -42,7 +42,7 @@ Im oberen Beispiel wäre dies die Akku-Spannungsversorgung.
       * Hw-Rev >= 2.5
         * Beim Einsatz von Relais höherer Spannung, Widerstand R91 entfernen und Lötjumper JP25 setzen.
   * U19 ist für eine **höhere Versorgungsspannung** größer 5V mit einem DC-DC Wandler zu bestücken 
-    * bis 27V Eingangsspannung kann z.B. LMO78_05-1.0 verwendet werden. 
+    * bis 27V Eingangsspannung kann z.B. "LMO78_05-1.0" oder ein "Murata OKI-78SR-5/1.5-W36-C" verwendet werden. 
 	* ansonsten ist ein passender DC-DC Wandler abhängig von der Eingangsspannung zu verwenden
 	* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers. Auf Polarität achten!
     * Wenn 5V Relais verwendet werden, bitte beachten, dass diese durch den Spannungsregler U19 mitversorgt werden, daher >=1A DC-DC Wandler verwenden
