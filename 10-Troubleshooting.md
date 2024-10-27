@@ -60,7 +60,7 @@ Bei einer CAN-Schnittstelle müssen immer "CAN_H mit der Gegenseite CAN_H" und "
 Dies ist zu prüfen.<br>
 Weiterhin ist das GND-Signal beidseitig zu kontaktieren.
 
-### Serial 2 ohne Funktion
+### Serial 2 ohne Funktion / keine Datenverbindung möglich (Nur Timeouts im Log)
 Bitte schauen Sie, ob der Jumper J6 auf der Platine gesetzt wurde.<br>
 Weitere Infos [hier](https://github.com/shining-man/bsc_fw/wiki/02-Hardware#j6-f%C3%BCr-den-regul%C3%A4ren-betrieb).
 
