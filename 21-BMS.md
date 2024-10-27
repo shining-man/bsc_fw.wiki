@@ -67,7 +67,7 @@ Anbei die Auflösung der Statusmeldungen des NEEY:
 
 Der BSC unterstützt sowohl den Anschluss eines einzigen Seplos Gerätes als auch die Seplos Daisy-Chain, in der mehrere Systeme parallel geschaltet werden können. Dabei wird nur ein serieller Anschluss am BSC verbraucht. 
 
-Bedingungen / Tipps für einen MultiPack Daisy-Chain-Verbund:
+### Bedingungen / Tipps für einen MultiPack Daisy-Chain-Verbund:
 * In der Seplos Software ist die automatische Adressierung deaktiviert (Upload Parameter -> auf der rechten Seite ganz nach unten)
 * Die DIP Switch sind auf RS485 Konfiguration zu schalten
 * Serial 2 am BSC ist zu verwenden.<br>Für die Benutzung dieser Schnittstelle muss JP6 geschlossen sein.
@@ -76,7 +76,9 @@ Bedingungen / Tipps für einen MultiPack Daisy-Chain-Verbund:
 * Falls es zu einem Problem im Verbund mit plötzlich nicht mehr antwortenden Seplos-BMS kommt, kann die Firmware 16.06.04 (oder evtl auch neuere) evtl. Abhilfe schaffen. Bei dem teilweise vorkommenden Problem lassen die BMS keine serielle Verbindung mehr zu, was nur mit einem BMS-Reboot wieder zu beheben ist.
 * Jedes Seplos Pack erhält im BSC eine fortlaufende Nummer beginnend mit serial2(Pack1), serial3(Pack2) und so weiter.
 
-Nachfolgend werden die Anschlussmöglichkeiten grafisch dargestellt:
+### Anschlussmöglichkeiten grafisch dargestellt
+
+**Bei einer Kontaktierung über den RJ45 Anschluss muss [dieser](https://github.com/shining-man/bsc_fw/wiki/02-Hardware#j6-f%C3%BCr-den-regul%C3%A4ren-betrieb) Jumper gesetzt werden.**
 
 ![BSC-Seplos-Single-Config](https://github.com/shining-man/bsc_fw/assets/28876168/b2f719eb-5827-44ff-917c-3366956a5262)
 
@@ -107,7 +109,7 @@ Anschluss von mehreren Akkus über Serial 2 vom BSC ist möglich.
 * Jeder weitere Akku muss auch parallel an den jeweiligen RS485-1 angeklemmt werden. 
 * Beim RS485-1 wird immer Pin 4 und 5 verwendet. 
 * Beim RS485 Anfang und Ende des Bus mit einem 120Ohm Widerstand terminieren. 
-* J6 am BSC stecken (brücken)
+* Bei einer Kontaktierung über den RJ45 Anschluss muss [dieser](https://github.com/shining-man/bsc_fw/wiki/02-Hardware#j6-f%C3%BCr-den-regul%C3%A4ren-betrieb) Jumper gesetzt werden
 * Einstellen des Sylcin BMS unter Serial 2
 * Anzahl der Packs in den Einstellungen festlegen (siehe Bilder Seplos BMS)
 
