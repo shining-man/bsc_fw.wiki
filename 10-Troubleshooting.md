@@ -44,7 +44,7 @@ Bitte prüfen Sie nochmals alle angeschlossenen Verbindungen.<br>
 Jeder Stecker hat eine **auf der Leiterplatte aufgedruckte** Pin1 Markierung.<br>
 Diese muss mit der abgedruckten Signal-Information und der angeschlossenen Leitung überein stimmen!
 
-## CAN-Kontaktierung prüfen
+### CAN-Kontaktierung prüfen
 **1)**<br>
 Bei einer CAN-Verbindung sollte zwischen beiden Datenleitungen (L / H) pro angeschlossener Seite ein Widerstand von 120Ohm zu messen sein.<br>
 Dies kann man überprüfen, in dem man die Geräte beider Seiten stromlos schaltet und ohne angeschlossener Verbindung mit einem Multimeter den Widerstand zwischen CAN_L und CAN_H pro Seite misst.<br>
@@ -60,9 +60,9 @@ Bei einer CAN-Schnittstelle müssen immer "CAN_H mit der Gegenseite CAN_H" und "
 Dies ist zu prüfen.<br>
 Weiterhin ist das GND-Signal beidseitig zu kontaktieren.
 
-## Serial 2 ohne Funktion
+### Serial 2 ohne Funktion
 Bitte schauen Sie, ob der Jumper J6 auf der Platine gesetzt wurde.<br>
-Dieser Kontakt ist nur für einen kompletten Flash-Vorgang von Nöten und sollte sonst geschlossen sein.
+Weitere Infos [hier](https://github.com/shining-man/bsc_fw/wiki/02-Hardware#j6-f%C3%BCr-den-regul%C3%A4ren-betrieb).
 
 ## Sporadische CRC Fehler an den seriellen Schnittstellen (HW2.3 und HW2.4)
 Aufgrund fehlender Pullups an den RX-Signalen der seriellen Schnittstellen, kann es zu einem Floaten des Signals kommen. Abhilfe schafft hierbei das Einfügen von 10kOhm Pullup-Widerständen.<br>
