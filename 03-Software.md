@@ -53,9 +53,13 @@ Für das Flashen von Beta-Versionen gibt es zwei Möglichkeiten:
    Passwort: admin
 
 # Funktionsprinzip der Überwachungsfunktionen
-Für jeden zu überwachenden Wert, dies kann z.B. eine Temperatur, eine Spannung, ... sein, kann ein Trigger eingestellt werden, der im Gefahrenfall aktiv wird. Dieser Trigger löst erst einmal keine weitere Aktion aus. Es kann jetzt aber wiederum eingestellt werden, dass das Relais x schalten soll, wenn Trigger x aktiv wird, oder dass der Wechselrichter seinen Ladestrom auf 0 A einstellen soll, wenn Trigger x aktiv wird. Durch diese Logik lässt sich eine flexible Kombination von Trigger-Gebern und Trigger-Nehmern zu. Maximal stehen 10 interne Trigger zur Verfügung.
+Für jeden zu überwachenden Wert, dies kann z.B. eine Temperatur, eine Spannung, ... sein, kann ein Trigger eingestellt werden, der im Gefahrenfall aktiv wird. Dieser Trigger löst erst einmal keine weitere Aktion aus. Es kann jetzt aber wiederum eingestellt werden, dass das Relais x schalten soll, wenn Trigger x aktiv wird, oder dass der Wechselrichter seinen Ladestrom auf 0 A einstellen soll, wenn Trigger x aktiv wird. Durch diese Logik lässt sich eine flexible Kombination von Trigger-Gebern und Trigger-Nehmern zu. Maximal stehen 10 interne Trigger zur Verfügung.<br>
+<br>
+Wenn mehrere Quellen auf einen Trigger wirken, wird dieser aktiv geschaltet (high) sobald eine einzelne der verbundenen Quellen aktiv wird.<br>
+Deaktiv (low) wird dieser Trigger erst, wenn alle angeschlossenen Quellen wieder deaktiv sind.<br>
+Dies ist vor allem bei Verwendung von vTriggern wichtig zu verstehen, da diese durch eine Automation wieder deaktiv geschaltet werden müssen, um die Trigger-Funktionalität wieder frei zu geben.<br>
 
-Ein Beispiel:
+Ein Beispiel hierzu:<br>
 Wenn die Temperatursensoren 2 oder 3 eine Temperatur von 30 °C überschreiten, dann soll Trigger 1 aktiv werden. Für das Relais 1 wurde eingestellt, dass es schaltet, wenn Trigger 1 aktiv wird um einen Lüfter zu aktivieren. Gleichzeitig kann ich aber auch einstellen, dass bei Trigger 1 der Wechselrichter seinen Ladestrom reduziert, da er für die hohe Wärmebelastung verantwortlich ist.
 
 # Web UI
