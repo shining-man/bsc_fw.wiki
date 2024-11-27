@@ -1,12 +1,14 @@
 # Software
 
 ## Der SoC Wert des BMS und der zum Inverter übertragene Wert stimmen nicht überein
-Hier gibt es zwei Möglichkeiten, die dies "verursachen" können.<br>
+Hier gibt es drei Möglichkeiten, die dies "verursachen" können.<br>
 
 1) Die Einstellung der SoC-Quelle ist falsch definiert.<br>
 <img src="https://github.com/user-attachments/assets/aa7a7629-0025-440c-8ebd-13c526518440" width="400"><br>
 
-2) Der Betriebsmodus 2 der SoC-Value Adjustments ist aktiv geschaltet und linearisiert den SoC zwischen den eingestellten Spannungswerten.<br>
+2) Wenn die Masterquelle 5s ausgefallen ist, wird der SoC von einem noch verfügbaren Gerät übernommen. Sobald die Masterquelle wieder zur Verfügung steht, wird auf dieses wieder zurück geschaltet.
+
+3) Der Betriebsmodus 2 der SoC-Value Adjustments ist aktiv geschaltet und linearisiert den SoC zwischen den eingestellten Spannungswerten.<br>
 Bitte wechseln Sie im Menü auf /Einstellungen/Schnittstellen/Serial und scrollen zu den "Value adjustments".<br>
 Hier sollten keine zwei Werte pro Schnittstelle gesetzt sein, wenn ein BMS mit SoC-Kalkulation genutzt wird.<br>
 Weitere Informationen finden Sie [hier](https://github.com/shining-man/bsc_fw/wiki/03-Software#betriebsmodus-2-lineare-soc-berechnung-zwischen-zwei-zellspannungsschwellen).
