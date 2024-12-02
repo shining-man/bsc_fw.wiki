@@ -208,7 +208,7 @@ und zeigt die letzten 5 gefundenen am unteren Ende der Seite an.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/86ef95f1-2552-419d-9dd7-1c4cc6f75cf2" width="400"><br>
 
 ## Alarmregeln 
-In den Alarmregeln kann jetzt eingestellt werden, welche Daten von welchen Devices überwacht werden sollen.<br>
+In den Alarmregeln kann eingestellt werden, welche Daten von welchen Devices überwacht werden sollen.<br>
 
 **Allgemeine Informationen**<br>
 Bluetooth 0 bis 6 sind die sieben Bluetooth-Devices.<br>
@@ -218,6 +218,8 @@ Für Serial 3 bis 10 ist das Extension-Board notwendig.<br>
 ### Alarmregeln - BMS
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/bc729346-b291-4ecf-8054-04cfee69ba9e" width="950"><br><br>
 Hier können die Daten von den Bluetooth und Serial BMS/Balancer überwacht werden.<br>
+Wenn an einem seriellen Anschluss mehrere DaisyChain-Geräte angeschlossen sind, so gelten die getätigten Einstellungen für den kompletten Verbund.<br>
+<br>
 Der jeweilige Spannungs-Trigger wird aktiv, wenn die Spannung unterhalb "Min", oder oberhalb "Max" ist. Eine zusätzlich einstellbare Hysterese um den Trigger "zu beruhigen" ist bei Bedarf definierbar.<br>
 Folgende Überwachungsfunktionen sind vorhanden:<br><br>
 
