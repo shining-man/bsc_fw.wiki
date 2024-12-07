@@ -114,3 +114,12 @@ BMS Canbus enable -> aktiveren -> Save<br>
 
 ### Einstellungen Solis
 Advanced Settings -> Storage Energy Set -> Battery Select -> Battery Module -> Pylon auswählen<br>
+
+## Deye SUN-12K-SG04LP3-EU
+
+Anbindung BSC <> Wechselrichter über CAN-Bus am "BMS Port" siehe Manual Seite 10<br><br>
+Akku Einstellung am Wechselrichter: "Bat Set 1: Batt Mode "Lithium", Bat Set 3: "Lithium Mode 00"<br> 
+
+
+CANbus Inverter-Protokoll im BSC: "Deye"<br>
+
