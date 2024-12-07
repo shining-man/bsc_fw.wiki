@@ -117,7 +117,7 @@ Advanced Settings -> Storage Energy Set -> Battery Select -> Battery Module -> P
 
 ## Deye SUN-12K-SG04LP3-EU
 
-Anbindung BSC <> Wechselrichter über CAN-Bus am "BMS Port" siehe Manual Seite 10<br><br>
+Anbindung BSC <> Wechselrichter über CAN-Bus am "BMS Port" siehe Manual Seite 10 erfolgt über ein Netzwerkkabel mit RJ45 Stecker<br><br>
 ![DeyePorts](https://github.com/user-attachments/assets/9f816f01-8389-45df-8d83-0020c3daedcc)
 
 
