@@ -1,9 +1,17 @@
-# Handling einer vorprogrammierten Platine
-Der Hersteller Lilygo versendet die Platinen mit einer speziellen Firmware, die beim Kunden auf die aktuelle Release gebracht werden muss.<br>
-Die aktuellen Releases findet man [hier](https://github.com/shining-man/bsc_fw/releases).<br>
-Beim ersten Start der Firmware stellt der BSC einen WLAN-Accesspoint mit dem Namen "ESP-*" zur Verfügung.<br>
-Um dieses Release zu flashen verbinden Sie sich bitte mit dem BSC und rufen die Webadresse "http://192.168.4.1/update" auf.<br>
-Falls Sie ein Smartphone verwenden könnte es sein, dass die Webadresse nicht aufgelöst werden kann. Wenn es zu diesem Problem kommen sollte, bitte die mobilen Daten des Smartphones für den Prozess aus schalten.
+# Handling einer vorprogrammierten Platine von Lilygo
+Der BSC benötigt im Auslieferungszustand eine Versorgungsspannung von 5V. Diese wird an V IN1 (Pin 1) für + und GND (Pin 3) angelegt. Alternativen für die Spannungsversorgung werden auf https://github.com/shining-man/bsc_fw/wiki/02-Hardware#stromversorgung  beschrieben.
+
+Der Hersteller Lilygo versendet die Platinen mit einer speziellen Firmware, die beim Kunden auf die aktuelle Release gebracht werden muss.  Lade dazu zuerst das aktuelle Release von https://github.com/shining-man/bsc_fw/releases herunter. Die Datei "bsc_firmware.zip" wird benötigt.
+Das Upgraden der Firmwäre geschieht wie folgt:
+1. Beim ersten Start der Firmware stellt der BSC einen WLAN-Accesspoint mit dem Namen "ESP-*" (ohne WLAN-Passphrase) zur Verfügung. Auf dieses WLAN verbindet man sich.
+2. Rufe die Webadresse "http://192.168.4.1/update" auf (Achte auf die genaue Eingabe der URL, sonst wird ein Fehler gemeldet). Falls du ein Smartphone verwendest könnte es sein, dass die Webadresse nicht aufgelöst werden kann. Wenn es zu diesem Problem kommen sollte, bitte die mobilen Daten des Smartphones für den Prozess ausschalten.
+3. Lade die Datei "firmware.bin" aus dem heruntergeladenen Zip-Archiv mit der Release hoch. Weitere Dateien, wie z.B. das Dateisystem, werden nicht benötigt.
+4. Warte ein paar Sekunden, bis das Gerät neu gestartet hat.
+5. War der Prozess erfolgreich, blinkt nun eine rote LED auf der Platine.
+6. Es erscheint ein neues WLAN-Netz mit Namen "bsc_*". Auf dieses verbindest du dich.
+7. Rufe die Webadresse "http://192.168.4.1" auf. Nun sollte die Weboberfläche vom BSC erscheinen und es kann die weitere Konfiguration vorgenommen werden.
+
+
 
 # Flashen des ESP32-Moduls einer unprogrammierten Platine
 * Für die Erstinbetriebnahme einer unprogrammierten Platine müssen die vier herunterladbaren Dateien manuell geflasht werden.<br>
