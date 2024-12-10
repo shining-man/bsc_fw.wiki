@@ -1,7 +1,5 @@
-# Handling einer vorprogrammierten Platine von Lilygo
-Der BSC benötigt im Auslieferungszustand eine Versorgungsspannung von 5V. Diese wird an V IN1 (Pin 1) für + und GND (Pin 3) angelegt. Alternativen für die Spannungsversorgung werden auf https://github.com/shining-man/bsc_fw/wiki/02-Hardware#stromversorgung  beschrieben.
-
-Der Hersteller Lilygo versendet die Platinen mit einer speziellen Firmware, die beim Kunden auf die aktuelle Release gebracht werden muss.  Lade dazu zuerst das aktuelle Release von https://github.com/shining-man/bsc_fw/releases herunter. Die Datei "bsc_firmware.zip" wird benötigt.
+# Handling einer vorprogrammierten Platine
+Der derzeitige Platinen-Hersteller Lilygo versendet die Platinen mit einer speziellen Firmware, die beim Kunden auf die aktuelle Release gebracht werden muss.  Lade dazu zuerst das aktuelle Release von https://github.com/shining-man/bsc_fw/releases herunter. Die Datei "bsc_firmware.zip" wird benötigt.
 Das Upgraden der Firmwäre geschieht wie folgt:
 1. Beim ersten Start der Firmware stellt der BSC einen WLAN-Accesspoint mit dem Namen "ESP-*" (ohne WLAN-Passphrase) zur Verfügung. Auf dieses WLAN verbindet man sich.
 2. Rufe die Webadresse "http://192.168.4.1/update" auf (Achte auf die genaue Eingabe der URL, sonst wird ein Fehler gemeldet). Falls du ein Smartphone verwendest könnte es sein, dass die Webadresse nicht aufgelöst werden kann. Wenn es zu diesem Problem kommen sollte, bitte die mobilen Daten des Smartphones für den Prozess ausschalten.
