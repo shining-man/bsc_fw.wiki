@@ -19,9 +19,9 @@ Das folgende **Bild dient nur der Illustration**, bitte schauen Sie auf Ihrer Pl
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/96703cce-2974-48e6-b264-751960b0edba" height="250">
 
 ## Stromversorgung
+* Die jeweiligen zu nutzenden Pins finden Sie als "V IN1" für "+" und GND für "-" aufgedruckt auf Ihrer PCB.<br>
 * Der Betrieb der BSC-Hardware ist in der Standard-Auslieferung für 5V / >=1,5A ausgelegt.<br>
 Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).<br>
-Die jeweiligen zu nutzenden Pins finden Sie als "V IN1" für "+" und GND für "-" aufgedruckt auf Ihrer PCB.<br>
 Als stabile Lösung in Sachen Netzteile haben sich Hutschienen-Typen der Firma Meanwell bewährt (z.B. SDR- & DDR-Typen).
 * Die Spannungsversorgung sollte redundant erfolgen.<br>
 "Redundant" bedeutet, dass es eine Ausfallsicherheit der Versorgung gibt.<br>
