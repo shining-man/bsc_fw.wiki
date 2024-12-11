@@ -7,7 +7,7 @@ Das Upgraden der Firmware geschieht wie folgt:
 2. Nun die Webadresse "http://192.168.4.1/update" aufrufen. Achte Sie dabei auf die genaue Eingabe der URL.<br>Falls ein Smartphone verwendet wird, könnte es sein, dass die Webadresse nicht aufgelöst werden kann. Wenn es zu diesem Problem kommen sollte, bitte die mobilen Daten des Smartphones für den Prozess ausschalten.
 3. Laden Sie die zuvor entpackte Datei "firmware.bin" nun hoch. Weitere Dateien, wie z.B. das Dateisystem, werden nicht benötigt.
 4. Nun dauert es ein paar Sekunden, bis das Gerät neu gestartet hat.
-5. War der Prozess erfolgreich, blinkt nun eine LED auf der Platine. Sie können Sich nun wie [hier](https://github.com/shining-man/bsc_fw/wiki/03-Software#verbinden-mit-dem-bsc-bei-einer-programmierten-platine) beschrieben mit dem BSC verbinden um Ihre Konfigurationen vorzunehmen.
+5. War der Prozess erfolgreich, blinkt eine LED auf der Platine. Sie können Sich nun wie [hier](https://github.com/shining-man/bsc_fw/wiki/03-Software#verbinden-mit-dem-bsc-bei-einer-programmierten-platine) beschrieben mit dem BSC verbinden um Ihre Konfigurationen vorzunehmen.
 
 # Flashen des ESP32-Moduls einer unprogrammierten Platine
 * Für die Erstinbetriebnahme einer unprogrammierten Platine müssen die vier herunterladbaren Dateien manuell geflasht werden.<br>
