@@ -1,4 +1,5 @@
-# Handling einer vorprogrammierten Platine von Lilygo
+# Installation der Firmware
+## Handling einer vorprogrammierten Platine von Lilygo
 Der derzeitige Platinen-Lieferant versendet diese mit einer speziellen Firmware, die beim Kunden auf die aktuelle Release gebracht werden muss.<br>
 Laden Sie dazu zuerst das aktuelle Release (bsc_firmware.zip) von [hier](https://github.com/shining-man/bsc_fw/releases) herunter um dieses zu entpacken.  Nun findet man eine Datei namens "firmware.bin", die die zu flashende Firmware repräsentiert.<br>
 <br>
@@ -9,7 +10,7 @@ Das Upgraden der Firmware geschieht wie folgt:
 4. Nun dauert es ein paar Sekunden, bis das Gerät neu gestartet hat.
 5. War der Prozess erfolgreich, blinkt eine LED auf der Platine. Sie können Sich nun wie [hier](https://github.com/shining-man/bsc_fw/wiki/03-Software#verbinden-mit-dem-bsc-bei-einer-programmierten-platine) beschrieben mit dem BSC verbinden um Ihre Konfigurationen vorzunehmen.
 
-# Flashen des ESP32-Moduls einer unprogrammierten Platine
+## Flashen des ESP32-Moduls einer unprogrammierten Platine
 * Für die Erstinbetriebnahme einer unprogrammierten Platine müssen die vier herunterladbaren Dateien manuell geflasht werden.<br>
 Die aktuellen Releases findet man [hier](https://github.com/shining-man/bsc_fw/releases).<br>
 Bei der BSC-Hardware muss hierzu auf der dreipoligen Stiftleiste J2 (links oben auf dem Board; mit "Prog" beschriftet) ein USB-Seriell Konverter mit **3,3V-Pegel** angeschlossen werden.<br>
@@ -21,9 +22,9 @@ Bei den ESP32-Dev-Boards ist meistens direkt ein USB-Port vorhanden. Spätere Up
 * Als Baudrate können Sie 921600baud verwenden. Wenn dies zu Problemen führt, kann diese auch auf 230400baud herab gesetzt werden
 * Bitte löschen Sie den aktuellen Speicher des Moduls vor der Programmierung mit Hilfe der folgenden Tools.
 
-## Flash-Möglichkeiten
+### Flash-Möglichkeiten
 
-### Nutzen des Hersteller-Download-Tools (only Windows)
+#### Nutzen des Hersteller-Download-Tools (only Windows)
 * Die Software zum Flashen (Flash Download Tools) kann von der Hersteller-Webseite des ESP32 bezogen werden.<br>
 Link: https://www.espressif.com/en/support/download/other-tools
   * Die Einstellungen in dem Download-Tool wie in den folgenden Screenshot zu sehen vornehmen:<br>
@@ -31,10 +32,10 @@ Link: https://www.espressif.com/en/support/download/other-tools
 ![bsc](https://github.com/shining-man/bsc_fw/blob/main/doc/ESP32_DOWNLOAD_TOOL_02.png?raw=true)
   * Den Upload-Vorgang mit einem Klick auf "Start" starten
 
-## Flashen mit dem esptool (Linux, Windows) inkl. zuvorigen Löschen
+#### Flashen mit dem esptool (Linux, Windows) inkl. zuvorigen Löschen
 `esptool.py  --port /dev/ttyUSB0 --chip auto write_flash -e -ff 80m -fm dio 0x01000 bootloader.bin 0x08000 partitions.bin  0x0e000 boot_app0.bin 0x10000 firmware.bin`
 
-## Flashen über den Browser
+#### Flashen über den Browser
 Bei Verwendung eines Chrome Browsers kann auch das durch Adafruit zu Verfügung gestelltes [Online-Tool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/) zum Flashen verwendet werden.<br>
 <br>
 Nach erfolgreicher Verbindung zu dem Controller können die 4 Dateien der aktuellen Firmware mit den passenden Zieladressen geflashed werden:
@@ -44,7 +45,7 @@ Nach erfolgreicher Verbindung zu dem Controller können die 4 Dateien der aktuel
 * boot_app0.bin - 0xe000
 * firmware.bin - 0x10000
 
-## Beta-Versionen flashen
+#### Beta-Versionen flashen
 Für das Flashen von Beta-Versionen gibt es zwei Möglichkeiten:
 1. Sie können das einzelne Beta-Firmware-File "firmware.bin" direkt über den Web-Browser und der OTA-Funktionalität innerhalb des BSC-Webfrontend flashen.<br>Diese finden Sie im Menü /Einstellungen/Update.
 2. Andernfalls können Sie die jeweilige "firmware.bin" zusammen mit den drei weiteren Dateien aus dem Release hierzu verwenden.<br>Das weiter oben beschriebene Gesamt-Flash-Prozedere bleibt hierbei unverändert.
