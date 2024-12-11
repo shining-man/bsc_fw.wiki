@@ -1,13 +1,3 @@
-# Unterstützte Wechselrichter (getestet)
-| BMS | Bemerkung |
-| ------------ | ------------ |
-| Deye SUN-12K-SG04LP3-EU |  |
-| Solis RHI 5G |  |
-| Solis S5-EH1P |  |
-| Victron |  |
-| Growatt SPF5000ES |  |
-| Goodwe GW5048ES |  |
-
 # Anbindungs-Beispiele
 
 ## Victron MP2 48/5000/70 
@@ -92,7 +82,7 @@ BMS:<br>
 Angeschlossen an BSC über Serial2 Schnittstelle.
 
 
-## Solis S5-EH1P
+## Solis S5-EH1P & RHI 5G
 
 ### CAN-Verbindung
 * H auf H
@@ -117,17 +107,20 @@ Advanced Settings -> Storage Energy Set -> Battery Select -> Battery Module -> P
 
 ## Deye SUN-12K-SG04LP3-EU
 
-Anbindung BSC <> Wechselrichter über CAN-Bus am "BMS Port" siehe Manual Seite 10 erfolgt über ein Netzwerkkabel mit RJ45 Stecker<br><br>
-![DeyePorts](https://github.com/user-attachments/assets/9f816f01-8389-45df-8d83-0020c3daedcc)
-
-
-Einstellung am Wechselrichter: "Bat Set 1: Batt Mode "Lithium", Bat Set 3: "Lithium Mode 00"<br> 
+Die Anbindung BSC <> Wechselrichter (CAN-Bus) erfolgt über den "BMS Port" des Wechselrichters (siehe Manual Seite 10).<br>
+Dieser Port wird mit einem handelsüblichen Netzwerkkabel mit der RJ45 Buchse (Serial2) des BSC verbunden.<br>
+<br>
+<img src="https://github.com/user-attachments/assets/a7dc5a43-68b2-4915-bd36-e15b392ec44f" width="450">
+<br>
+### Einstellung am Wechselrichter
+"Bat Set 1: Batt Mode "Lithium", Bat Set 3: "Lithium Mode 00"<br> 
 ![SystemSetup](https://github.com/user-attachments/assets/b6d0a950-7b8d-4ba3-b32f-684c434cc2a3)
 ![BatterySettings](https://github.com/user-attachments/assets/2f70e1e6-abbc-4a79-ad54-8c51b0ccd489)
 ![BatterySettings3](https://github.com/user-attachments/assets/398d36da-6e6d-41e0-9f4f-f55d02535e3f)
 
-### Einstellungen BSC
-Einstellungen -> Wechselrichter & Laderegelung (Inverter) -> Allgemein<br>
-CANbus Inverter-Protokoll im BSC: "Pylontech Protocol"<br>
-
-![BSC-Settings](https://github.com/user-attachments/assets/c1ca485e-3d67-4823-8c2c-b1914cd17e9d)
+### Einstellungen im BSC
+Einstellungen -> Wechselrichter & Laderegelung -> Allgemein<br>
+BMS CANbus enable<br>
+CANbus-Protocol: "Pylontech"<br>
+Datenquelle (Master): "Serial 2"<br>
+<img src="https://github.com/user-attachments/assets/c1ca485e-3d67-4823-8c2c-b1914cd17e9d" width="450">
