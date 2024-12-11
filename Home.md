@@ -4,25 +4,28 @@
 
 # Systemüberblick
 
-Der BSC ist eine frei konfigurierbarer Controller, welcher eine Schnittstelle zwischen den verschiedenen Komponenten eines DIY Batteriesystems realisiert. Er kann eine Vielzahl an Kontroll- und Überwachungsaufgaben übernehmen, unter anderem die zentrale Ladesteuerung des Speichersystems oder die Realisierung einer zweiten Sicherheitsebene neben des BMS.
+Der BSC ist ein frei konfigurierbarer Controller, welcher eine Schnittstelle zwischen den verschiedenen Komponenten eines DIY Batteriesystems realisiert. Er kann eine Vielzahl an Kontroll- und Überwachungsaufgaben übernehmen, unter anderem die zentrale Ladesteuerung des Speichersystems oder die Realisierung einer zweiten Sicherheitsebene neben des BMS.
 
-![image](https://github.com/user-attachments/assets/2d774ade-1c84-4e55-8f24-91bdaff608ad)
+![2024-12-11 20_09_50-BSC_Overview drawio - draw io](https://github.com/user-attachments/assets/9fe324dd-0e14-46f3-8b75-ac8f7224dcf6)
 
-**Dargestellte Komponenten:**
+**Komponenten:**
 * **BSC:** das Gerät besteht aus einer Platine und der darauf laufenden Software. Er besitzt verschiedenste Schnittstellen, um mit den externen Komponenten kommunizieren zu können (WLAN, Bluetooth, RS485, CAN-Bus, Onewire, digitale Ein- und Ausgänge, sowie einen Analogeingang)
-* **Display:** optional kann an den BSC ein Display angeschlossen werden, welches über einen I2C-Bus mit dem BSC kommuniziert. Weitere Informationen finden sich unter https://github.com/shining-man/bsc_fw/wiki/02-Hardware#display-nutzung. Es bietet sich an, BSC und Display im folgenden Gehäuse zu betreiben: https://bsc-shop.com/produkt-kategorie/gehaeuse/
-* **Serial Extension:** der BSC besitzt 3 RS485 Schnittstellen für den Anschluss von BMS. Falls weitere benötigt werden, kann das Serial Extension Board an den BSC angeschlossen werden um 8 weitere RS485 Schnittstellen zu erhalten. Siehe https://github.com/shining-man/bsc_extension_serial 
-* **BMS:** Verschiedene BMS können über RS485, CAN, oder Bluetooth verbunden werden. Von diesen werden dann aktuelle Zustandsinformationen der Batterien, wie Zellspannungen, SOC oder Temperaturen abgerufen. Siehe https://github.com/shining-man/bsc_fw/wiki/21-BMS
-* **Temperatursensoren:** Es können zusätzliche Temperatursensoren über Onewire oder Digital- bzw. Analogeingänge angeschlossen werden, welche die Informationen des angeschlossenen BMS ergänzen. Siehe TODO
-* **Balancer:** Balancer von NEEY können vom BSC angesteuert werden, inklusive Abruf der aktuellen Zustandsinformationen und Steuerung des Balancers. Siehe TODO
-* **Inverter:** Der BSC kommuniziert mit verschiedenen Wechselrichtern über CAN-Bus, wie z.B. Victron, Solis oder DEYE. Dabei kann der aktuelle Batteriezustand gemeldet werden, und auch Konfigurationsparameter, wie z.B. zur Ladesteuerung, gesetzt werden. Siehe https://github.com/shining-man/bsc_fw/wiki/20-Wechselrichter
-* **MQTT Broker:** Alle Zustandsdaten können zusätzlich über WLAN an einen MQTT Broker gesendet werden, um diese langfristig zu speichern und zu visualisieren (z.B. über Grafana). Siehe https://github.com/shining-man/bsc_fw/wiki/30-MQTT
+* **Display:** optional kann an den BSC ein Display angeschlossen werden, welches über einen I2C-Bus mit dem BSC kommuniziert. Weitere Informationen finden sich [hier im Wiki](https://github.com/shining-man/bsc_fw/wiki/02-Hardware#display-nutzung). Es bietet sich an, BSC und Display in [diesem Gehäuse](https://bsc-shop.com/produkt-kategorie/gehaeuse/) zu betreiben. 
+* **Serial Extension:** der BSC besitzt 3 RS485 Schnittstellen für den Anschluss von BMS. Falls weitere benötigt werden, kann das Serial Extension Board an den BSC angeschlossen werden um 8 weitere RS485 Schnittstellen zu erhalten. Siehe [das entsprechende Github-Repo](https://github.com/shining-man/bsc_extension_serial)
+* **BMS:** Verschiedene BMS können über RS485, CAN, oder Bluetooth verbunden werden. Von diesen werden dann aktuelle Zustandsinformationen der Batterien, wie Zellspannungen, SOC oder Temperaturen abgerufen. Siehe [hier im Wiki](https://github.com/shining-man/bsc_fw/wiki/21-BMS)
+* **Temperatursensoren:** Es können zusätzliche Temperatursensoren über Onewire oder Digital- bzw. Analogeingänge angeschlossen werden, welche die Informationen des angeschlossenen BMS ergänzen. Siehe [hier im Wiki](https://github.com/shining-man/bsc_fw/wiki/03-Software#derzeit-aktive-inverter-drosselung)
+* **Balancer:** Balancer von NEEY können vom BSC angesteuert werden, inklusive Abruf der aktuellen Zustandsinformationen und Steuerung des Balancers. Siehe **TODO**
+* **Shunt:** Der BSC kann den SoC einer Batterie von einem externen Shunt abrufen. Derzeit wird ein Victron SmartShunt unterstützt. Da dieser nur über UART kommuniziert, wird ein zusätzlicher RS485/UART Konverter benötigt. Siehe [hier im Wiki](https://github.com/shining-man/bsc_fw/wiki/22-Externer-Shunt)
+* **Inverter:** Der BSC kommuniziert mit verschiedenen Wechselrichtern über CAN-Bus, wie z.B. Victron, Solis oder DEYE. Dabei kann der aktuelle Batteriezustand gemeldet werden, und auch Konfigurationsparameter, wie z.B. zur Ladesteuerung, gesetzt werden. Siehe [hier im Wiki](https://github.com/shining-man/bsc_fw/wiki/20-Wechselrichter)
+* **MQTT Broker:** Alle Zustandsdaten können zusätzlich über WLAN an einen MQTT Broker gesendet werden, um diese langfristig zu speichern und zu visualisieren (z.B. über Grafana). Siehe [hier im Wiki](https://github.com/shining-man/bsc_fw/wiki/30-MQTT)
+* **REST Client:** Zustandsdaten über die überwachten Batterien oder über den BSC können über eine HTTP REST API abgerufen werden. Siehe [hier im Wiki](https://github.com/shining-man/bsc_fw/wiki/03-Software#derzeit-aktive-inverter-drosselung)
 
 **Verfügbare Schnittstellen:**
 * **WLAN:** Zugriff auf das BSC-Webinterface, Übertragung von MQTT-Daten
 * **Bluetooth:** Abruf von BMS-Daten (JK), Kommunikation mit NEEY-Balancer
 * **RS485:** Abruf von BMS-Daten
 * **CAN Bus:** Abruf von BMS-Daten, Kommunikation mit Wechselrichtern
+* **HTTP REST:** Abruf von Batterie- und BSC-Zustandsinformationen
 * **Onewire:** Abruf von Sensordaten, wie z.B. Temperatursensoren
 * **Digitale Eingänge:** Empfang von digitalen Sensordaten über einen galvanisch getrennten Eingang
 * **Analoger Eingang:** Empfang von analogen Sensordaten  über einen galvanisch getrenten Eingang
