@@ -1,27 +1,26 @@
-# Hardware Voraussetzung 
-Um alle Funktionen nutzen zu können ist die zum BSC zugehörige Hardware erforderlich:<br>
-Links:<br>
-* [BSC Hardware](https://github.com/shining-man/bsc_hw)<br>
-* [Stromlaufplan](https://github.com/shining-man/bsc_hw/blob/main/circuit.pdf?raw=true "Stromlaufplan")
+# Hardwarevoraussetzungen
+Um alle Funktionen der Firmware nutzen zu können ist die zum BSC zugehörige Hardware erforderlich. Eine Beschreibung der Hardware ist auf einem weiteren [Github-Repo](https://github.com/shining-man/bsc_hw) inklusive [Stromlaufplan](https://github.com/shining-man/bsc_hw/blob/main/circuit.pdf?raw=true "Stromlaufplan") zu finden. 
 
-Zum erstmaligen Testen kann auch ein ESP32-Dev-Kit genutzt werden.<br>
-Weitere Infos hierüber finden Sie über folgenden [Link](https://github.com/shining-man/bsc_fw/wiki/40-BSC%E2%80%90Test-ohne-orig.-Hardware).
+Wir empfehlen, dass die originale BSC Hardware benutzt wird. Damit werden alle Funktionen getestet und Anschlüsse sind galvanisch getrennt, und somit ist ein stabilerer Betrieb möglich.
+Alternativ zur BSC Hardware kann zum erstmaligen Testen auch ein ESP32-Dev-Kit genutzt werden.
+Weitere Infos finden Sie über folgenden [Link](https://github.com/shining-man/bsc_fw/wiki/40-BSC%E2%80%90Test-ohne-orig.-Hardware).
 
-## Techtalk über mögliche Anschlussmöglichkeiten
-Zu finden über folgenden [Link](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph).
+# Anschlüsse
+Ein Techtalk über die Anschlussmöglichkeiten kann auf [Youtube](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph) angesehen werden.
 
 ## Korrektes Kontaktieren der Schraubklemmen
-Alle Schraubklemmen haben eine Pin1-Markierung.<br>
-Die daneben stehende Beschriftung repräsentiert die jeweiligen Funktionen der einzelnen Kontaktstellen.<br>
-Bitte achten Sie unbedingt auf richtiges Anschließen, da sonst der BSC oder extern angeschlossene Komponenten zu Schaden kommen können.<br>
-Das folgende **Bild dient nur der Illustration**, bitte schauen Sie auf Ihrer Platine nach der jeweiligen Stecker-Markierung.<br><br>
+Alle Schraubklemmen haben eine Markierung mit der Ziffer "1", welche den Pin 1 der entsprechenden Klemme kennzeichnet.
+Die daneben stehende Beschriftung repräsentiert die jeweiligen Funktionen der einzelnen Kontaktstellen.
+Bitte achten Sie unbedingt auf richtiges Anschließen, da sonst der BSC oder extern angeschlossene Komponenten zu Schaden kommen können.
+Das folgende **Bild dient nur der Illustration**, bitte schauen Sie auf Ihrer Platine nach der jeweiligen Stecker-Markierung.
+
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/b9570704-1c3a-4411-8434-e63a75aa4188" height="250">
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/96703cce-2974-48e6-b264-751960b0edba" height="250">
 
 ## Stromversorgung
 * Die jeweiligen zu nutzenden Pins finden Sie als "V IN1" für "+" und GND für "-" aufgedruckt auf Ihrer PCB.<br>
 * Der Betrieb der BSC-Hardware ist in der Standard-Auslieferung für 5V / >=1,5A ausgelegt.<br>
-Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).<br>
+Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).
 Als stabile Lösung in Sachen Netzteile haben sich Hutschienen-Typen der Firma Meanwell bewährt (z.B. SDR- & DDR-Typen).
 * Die Spannungsversorgung sollte redundant erfolgen.<br>
 "Redundant" bedeutet, dass es eine Ausfallsicherheit der Versorgung gibt.<br>
@@ -50,61 +49,61 @@ Im oberen Beispiel wäre dies die Akku-Spannungsversorgung.
     * Hier ein Beispiel der U19 Bestückung:<br>
 _<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ddfbbd90-d21a-4aec-afb4-b1d45bc185b6" width="600">
 
-## Temperaturmanagement
+# Temperaturmanagement
 Das BSC benötigt eine leichte Thermik zur Kühlung der Platinen-Oberseite.<br>
 Bitte packen Sie die Platine nicht unnötig ein und sorgen Sie für eine kontinuierliche Belüftung.
 
-## Datentransfer
-### CAN/RS485
+# Datentransfer
+## CAN/RS485
 Alle Schnittstellen sind galvanisch getrennt und können somit ohne jegliche Adapter direkt an ein BMS (RS485 -> Serial0-10) oder Inverter (CAN) angeschlossen werden.<br>
 Die Spannungs-Pegel der genannten Schnittstellen sind "genormt".<br>
 Ein Seplos-BMS kann direkt über die RJ45-Buchse kontaktiert werden.
 
-### OneWire
+## OneWire
 An die OneWire-Schnittstelle können, ohne zusätzliche weitere Hardware, Temperatursensoren angeschlossen werden.<br>
 Die dafür normalerweise notwendigen Pullup-Widerstände sind auf der BSC-Platine schon integriert.
 
-## Wie trennt man Lötjumper
+# Wie trennt man Lötjumper
 Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
 Dies geschieht am Besten mit einem "Dremel", der nur an der Oberfläche die Kupferschicht entfernt.<br>
 Vorsicht! Es gibt weitere Kupferschichten innerhalb der Platine, diese dürfen natürlich nicht verletzt werden.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/1f0440d4-860c-4d35-8ceb-fcb451247c42" width="600">
 
-## Jumper Konfiguration
+# Jumper Konfiguration
 
-### J6 für den regulären Betrieb
+## J6 für den regulären Betrieb
 Das Öffnen von Jumper J6 wird zur Programmierung einer unprogrammierten Platine benötigt.<br>
 Für den normalen Betrieb ist dieser zu setzen.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/5d95afbb-7cee-4d6a-9b7c-4e952b104eec" height="400">
 
-### J4 zur Programmierung
+## J4 zur Programmierung
 Das setzen von Jumper J4 wird zur Programmierung einer unprogrammierten Platine benötigt.<br>
 Für den normalen Betrieb bleibt dieser offen.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/a7520eb7-c805-4972-88ca-8dff41515bf8" height="400">
 
-### Mittelabgriffe der Relais mit Vin verbinden
+## Mittelabgriffe der Relais mit Vin verbinden
 Die Mittelabgriffe (COM) der Relais können durch setzen der jeweiligen Jumper mit dem Vin der Platine verbunden werden.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/ab7c52a3-7c6e-4bc8-b42b-d69931c0d058" width="600">
 
-### J14-J16 Aktivieren der Ausgänge
+## J14-J16 Aktivieren der Ausgänge
 Diese Relais haben weitere Funktionalitäten, die derzeit nicht mit der Firmware abgebildet sind.<br>
 Daher müssen die Jumper auf die blau markierten Positionen gesetzt werden.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/8a4659d5-7305-46d0-8cc2-1e6d8ae10a7d" width="600">
 
-## Display-Nutzung
-Das Display für den BSC wurde in ein [separates Projekt](https://github.com/shining-man/bsc_display) ausgegliedert in dem auch die Firmware zu finden ist.<br>
+# BSC Display
+Das Display für den BSC wurde in ein [separates Projekt](https://github.com/shining-man/bsc_display) ausgegliedert in dem auch die Firmware zu finden ist.
 
-### Unterstützes Display
+## Unterstützes Display
 Hardware-Version 3.3 des Displays wurde getestet.<br>
 Erhältlich beispielweise über Aliexpress von verschiedenen Versendern.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/b3f169a8-f706-4023-9c9d-c5dcd034a44d" width="500">
 
-### Anschluss an das BSC-Mainboard
+## Anschluss an das BSC-Mainboard
 Der Anschluss dessen erfolgt über den Extension-Port "J3":<br>
 * Die Datenverbindung über den hier kontaktierbaren I²C-Bus der Pins "SCL/SDA", welche 1:1 anzuschließen sind.<br>
 * Eine 5V Spannungsversorgung für das Display ist auch abgreifbar. Diese muss, zusammen mit GND, mit dem dazu passenden Anschluss Ihres Displays verbunden werden.<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/31edaf67-8e7a-4d88-80c2-6371076ab107" height="400"> 
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/e41c2ec0-eafe-4c0e-88cf-68ce901d09ce" height="400">
 
-### Pinout des Displays "WT32-SC01"<br>
+## Pinout des Displays "WT32-SC01"<br>
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/27cd0dcf-3937-4b2a-a403-f9f5884ee790" width="700">
