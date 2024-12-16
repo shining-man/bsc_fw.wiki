@@ -5,55 +5,50 @@ Wir empfehlen, dass die originale BSC Hardware benutzt wird. Damit werden alle F
 Alternativ zur BSC Hardware kann zum erstmaligen Testen auch ein ESP32-Dev-Kit genutzt werden.
 Weitere Infos finden Sie über folgenden [Link](https://github.com/shining-man/bsc_fw/wiki/40-BSC%E2%80%90Test-ohne-orig.-Hardware).
 
+
+
+
 # Anschlüsse
 Ein Techtalk über die Anschlussmöglichkeiten kann auf [Youtube](https://youtu.be/zwu_jJifkF4?si=2ktcM57JjkR39Dph) angesehen werden.
 
-## Korrektes Kontaktieren der Schraubklemmen
+**Korrektes Kontaktieren der Schraubklemmen:**
 Alle Schraubklemmen haben eine Markierung mit der Ziffer "1", welche den Pin 1 der entsprechenden Klemme kennzeichnet.
 Die daneben stehende Beschriftung repräsentiert die jeweiligen Funktionen der einzelnen Kontaktstellen.
 Bitte achten Sie unbedingt auf richtiges Anschließen, da sonst der BSC oder extern angeschlossene Komponenten zu Schaden kommen können.
-Das folgende **Bild dient nur der Illustration**, bitte schauen Sie auf Ihrer Platine nach der jeweiligen Stecker-Markierung.
+Die folgenden Bilder dienen nur der Illustration, bitte schauen Sie auf Ihrer Platine nach der jeweiligen Stecker-Markierung.
 
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/b9570704-1c3a-4411-8434-e63a75aa4188" height="250">
 <img src="https://github.com/shining-man/bsc_fw/assets/35748555/96703cce-2974-48e6-b264-751960b0edba" height="250">
 
-## Stromversorgung
-* Die jeweiligen zu nutzenden Pins finden Sie als "V IN1" für "+" und GND für "-" aufgedruckt auf Ihrer PCB.<br>
-* Der Betrieb der BSC-Hardware ist in der Standard-Auslieferung für 5V / >=1,5A ausgelegt.<br>
-Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V).
-Als stabile Lösung in Sachen Netzteile haben sich Hutschienen-Typen der Firma Meanwell bewährt (z.B. SDR- & DDR-Typen).
-* Die Spannungsversorgung sollte redundant erfolgen.<br>
-"Redundant" bedeutet, dass es eine Ausfallsicherheit der Versorgung gibt.<br>
-Wenn ein Netzteil keine Spannung mehr liefert, schreitet das zweite ein und versorgt die Platine ohne Unterbrechnung weiter.<br>
-Dies ist beispielsweise bei einem direkt aus dem Akku versorgten DC/DC Netzteil und einem an das EVU-Netz angeschlossenen AC/DC Netzteil eine sinnvolle Möglichkeit der Nutzung.<br>
-Hierfür bietet das BSC zwei separate Eingänge an.<br>
-Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte diese 0,1V/0,2V höher eingestellt werden.<br>
-Die Stromversorgung des BSCs übernimmt immer das Netzteil mit der höher eingestellten Spannung.<br>
-Im oberen Beispiel wäre dies die Akku-Spannungsversorgung.
 
-### Folgende Bedingungen sind zu erfüllen [HwRev < 2.5 / HwRev >= 2.5]
-  * JP28 / R61 [Versorgungsspannung für die BSC-Komponenten] ist gebrückt und muss **für höhere Versorgungsspannungen** größer 5V getrennt werden
-  * JP29 / R91 & JP25 [Relais-Spannungsversorgung]
-    * Beim Einsatz von 5V Relais ist keine Änderung an diesen Jumpern notwendig
-    * Wenn eine höhere Versorgungsspannung >5V ohne Belastung von U19 für die Relais gewünscht ist
-      * Hw-Rev < 2.5
-        * Beim Einsatz von Relais höherer Spannung, die Verbindung 2-1 trennen und 3-2 mit dem Lötkolben überbrücken<br>
-        Hinweis: Beim BSC V2.3 ist die Beschriftung der Jumper von JP29 falsch! Aufgedruckt ist 1 links, aber 1 ist auf der rechten Seite.
-      * Hw-Rev >= 2.5
-        * Beim Einsatz von Relais höherer Spannung, Widerstand R91 entfernen und Lötjumper JP25 setzen.
-  * U19 ist für eine **höhere Versorgungsspannung** größer 5V mit einem DC-DC Wandler zu bestücken 
-    * bis 27V Eingangsspannung kann z.B. "LMO78_05-1.0" oder ein "Murata OKI-78SR-5/1.5-W36-C" verwendet werden. 
-	* ansonsten ist ein passender DC-DC Wandler abhängig von der Eingangsspannung zu verwenden
-	* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers. Auf Polarität achten!
-    * Wenn 5V Relais verwendet werden, bitte beachten, dass diese durch den Spannungsregler U19 mitversorgt werden, daher >=1A DC-DC Wandler verwenden
-    * Hier ein Beispiel der U19 Bestückung:<br>
+## Stromversorgung
+Die jeweils zu nutzenden Pins finden Sie als "V IN1" für "+" und GND für "-" aufgedruckt auf Ihrer PCB. Der Betrieb der BSC-Hardware ist in der Standard-Auslieferung für 5V (>=1,5A) ausgelegt. Als stabile Lösung in Sachen Netzteile haben sich Hutschienen-Typen der Firma Meanwell bewährt (z.B. SDR- & DDR-Typen).
+
+Die Spannungsversorgung sollte redundant erfolgen, d.h. eine Ausfallsicherheit der Versorgung hergestellt werden. In diesem Fall wird, falls ein Netzteil keine Spannung mehr liefert, das Zweite einschreiten und die Platine ohne Unterbrechnung weiterversorgen. Somit könnte die Platine an ein direkt aus dem Akku versorgten DC/DC Netzteil und ein an das EVU-Netz angeschlossenen AC/DC Netzteil angeschlossen werden. Hierfür bietet das BSC zwei separate Eingänge an. Um zu definieren welche Spannungsquelle die Primärspannungsquelle ist, sollte diese 0,1V/0,2V höher eingestellt werden. Dann übernimmt die Stromversorgung des BSCs das Netzteil mit der höher eingestellten Spannung.
+
+**Erhöhung der Spannungsversorgung:** 
+
+Bei Bedarf ist es möglich die Spannungsversorgung auf mehr als 5V zu erweitern (z.B. 12V / 24V). Dabei sind folgende Bedingungen zu beachten (Achtung, die Platinenkennzeichnung hat sich zwischen verschiedenen Hardwarerevisionen geändert. Angegeben sind diese wie folgt immer als HwRev < 2.5 / HwRev >= 2.5):
+
+* JP28 / R61 (Versorgungsspannung für die BSC-Komponenten): ist im Normalfall gebrückt und muss für höhere Versorgungsspannungen größer 5V getrennt werden
+* JP29 / R91 & JP25 (Relais-Spannungsversorgung):
+  * Beim Einsatz von 5V Relais ist keine Änderung an diesen Jumpern notwendig
+  * Wenn eine höhere Versorgungsspannung > 5V ohne Belastung von U19 für die Relais gewünscht ist
+    * Hw-Rev < 2.5
+      * Beim Einsatz von Relais höherer Spannung, die Verbindung 2-1 trennen und 3-2 mit dem Lötkolben überbrücken<br>
+      Hinweis: Beim BSC V2.3 ist die Beschriftung der Jumper von JP29 falsch! Aufgedruckt ist 1 links, aber 1 ist auf der rechten Seite.
+    * Hw-Rev >= 2.5
+      * Beim Einsatz von Relais höherer Spannung, Widerstand R91 entfernen und Lötjumper JP25 setzen.
+* U19 ist für eine **höhere Versorgungsspannung** größer 5V mit einem DC-DC Wandler zu bestücken 
+  * bis 27V Eingangsspannung kann z.B. "LMO78_05-1.0" oder ein "Murata OKI-78SR-5/1.5-W36-C" verwendet werden. 
+* ansonsten ist ein passender DC-DC Wandler abhängig von der Eingangsspannung zu verwenden
+* Der viereckige Lötpunkt bei U19 ist der 5V Ausgang des DC/DC Wandlers. Auf Polarität achten!
+  * Wenn 5V Relais verwendet werden, bitte beachten, dass diese durch den Spannungsregler U19 mitversorgt werden, daher >=1A DC-DC Wandler verwenden
+  * Hier ein Beispiel der U19 Bestückung:<br>
 _<img src="https://github.com/shining-man/bsc_fw/assets/35748555/ddfbbd90-d21a-4aec-afb4-b1d45bc185b6" width="600">
 
-# Temperaturmanagement
-Das BSC benötigt eine leichte Thermik zur Kühlung der Platinen-Oberseite.<br>
-Bitte packen Sie die Platine nicht unnötig ein und sorgen Sie für eine kontinuierliche Belüftung.
 
-# Datentransfer
+
 ## CAN/RS485
 Alle Schnittstellen sind galvanisch getrennt und können somit ohne jegliche Adapter direkt an ein BMS (RS485 -> Serial0-10) oder Inverter (CAN) angeschlossen werden.<br>
 Die Spannungs-Pegel der genannten Schnittstellen sind "genormt".<br>
@@ -62,6 +57,12 @@ Ein Seplos-BMS kann direkt über die RJ45-Buchse kontaktiert werden.
 ## OneWire
 An die OneWire-Schnittstelle können, ohne zusätzliche weitere Hardware, Temperatursensoren angeschlossen werden.<br>
 Die dafür normalerweise notwendigen Pullup-Widerstände sind auf der BSC-Platine schon integriert.
+
+
+# Temperaturmanagement
+Das BSC benötigt eine leichte Thermik zur Kühlung der Platinen-Oberseite.<br>
+Bitte packen Sie die Platine nicht unnötig ein und sorgen Sie für eine kontinuierliche Belüftung.
+
 
 # Wie trennt man Lötjumper
 Hierzu müssen teilweise die in der Auslieferung gesetzten Lötjumper mechanisch entfernt werden.<br>
