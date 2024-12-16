@@ -6,7 +6,38 @@
 
 Der BSC ist ein frei konfigurierbarer Controller, welcher eine Schnittstelle zwischen den verschiedenen Komponenten eines DIY Batteriesystems realisiert. Er kann eine Vielzahl an Kontroll- und Überwachungsaufgaben übernehmen, unter anderem die zentrale Ladesteuerung des Speichersystems oder die Realisierung einer zweiten Sicherheitsebene neben des BMS.
 
-![2024-12-11 20_09_50-BSC_Overview drawio - draw io](https://github.com/user-attachments/assets/9fe324dd-0e14-46f3-8b75-ac8f7224dcf6)
+```mermaid
+%%{init: {
+    'theme': 'base', 
+    'themeVariables': { 'fontSize': '16px', 'fontFamily': 'Arial', 'edgeLabelBackground': 'white'}
+}}%%
+
+
+flowchart TD
+    BMS[BMS] -- "RS485,<br>CAN,<br>Bluetooth" --> BSC[Serial 0-2]
+    TEMP_SENSOR[Temperature<br>Sensors] -- Onewire --> BSC
+    NEEY[NEEY<br>Balancer] <-- Bluetooth --> BSC[Bluetooth]
+    VICTRON_SHUNT[Victron<br>SmartShunt] --> VICTRON_SHUNT_CONV[RS485<br>Converter] -- RS485 --> BSC
+    BSC -- CAN --> CAN[Inverter]
+    BSC[MQTT] <-- MQTT --> MQTT_BROKER[MQTT Broker]
+    BSC[REST API] -- REST --> REST[REST Client]
+
+    BSC[Extension<br>Interface] -.- E1[<a href='https://github.com/shining-man/bsc_fw/wiki/02-Hardware#display-nutzung'>Display</a>]
+    SE["Serial<br>Extension<br>(Serial 3-10)"] -.- BSC
+    BMS -- RS485 --> SE
+
+    BSC[**B**attery **S**afety **C**ontroller]:::wide
+    
+    subgraph Battery  
+        BMS
+        TEMP_SENSOR
+        NEEY
+        VICTRON_SHUNT
+    end
+
+classDef wide padding:200px
+style BSC fill:#ffdbaa 
+```
 
 **Komponenten:**
 * **BSC:** das Gerät besteht aus einer Platine und der darauf laufenden Software. Er besitzt verschiedenste Schnittstellen, um mit den externen Komponenten kommunizieren zu können (WLAN, Bluetooth, RS485, CAN-Bus, Onewire, digitale Ein- und Ausgänge, sowie einen Analogeingang)
