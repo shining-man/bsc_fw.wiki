@@ -1,0 +1,1 @@
+Die [neue Dokumentationsseite](https://bsc-org.github.io/bsc) ersetzt das bisherige Wiki.
